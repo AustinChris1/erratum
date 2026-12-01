@@ -16,6 +16,7 @@ type Snap = { psychiatry: { states: Record<string, number> } | null; psychology:
 const ease = [0.16, 1, 0.3, 1] as const;
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("");
 const title = (n: string) => n.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
+const address = (a: string) => title(a).replace(/, (\w\w) (\d{5})$/, (_, st: string, z: string) => `, ${st.toUpperCase()} ${z}`);
 
 export function CheckClient() {
   const router = useRouter();
@@ -136,7 +137,7 @@ export function CheckClient() {
                         <span className="block font-medium">{r.name ? title(r.name) : "Name not listed"}</span>
                         <span className="font-mono text-xs text-ink-2">NPI {r.npi ?? "none"}</span>
                       </span>
-                      <span className="text-sm text-ink-2">{r.address ? title(r.address) : ""}</span>
+                      <span className="text-sm text-ink-2">{r.address ? address(r.address) : ""}</span>
                       <span className="flex flex-wrap gap-1.5">
                         {r.undialable ? (
                           <span className="inline-flex items-center gap-1 rounded-full bg-problem/10 px-2.5 py-1 text-xs text-problem"><PhoneOff size={12} /> No dialable number</span>
