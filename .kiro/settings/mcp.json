@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "phantom-panel": {
+    "erratum": {
       "command": "node",
       "args": ["src/mcp/server.ts"],
       "env": {},

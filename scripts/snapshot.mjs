@@ -20,7 +20,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function fetchPage(url) {
   for (let attempt = 0; attempt < 8; attempt++) {
     try {
-      const res = await fetch(url, { headers: { Accept: "application/fhir+json", "User-Agent": "phantom-panel/0.1 (open-source directory checker)" }, signal: AbortSignal.timeout(90_000) });
+      const res = await fetch(url, { headers: { Accept: "application/fhir+json", "User-Agent": "erratum/0.1 (open-source directory checker)" }, signal: AbortSignal.timeout(90_000) });
       const body = await res.text();
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return { body, status: res.status, retrievedAt: new Date().toISOString() };

@@ -13,4 +13,4 @@ inclusion: always
 - Every fetched body gets a SHA-256 and a retrieval timestamp. Never show a number without its source.
 - Snapshots live in `data/snapshots/<payer>/<taxonomy>/<date>/` with a `manifest.json` holding the exact query and per-page hashes.
 - Property tests use fast-check under Vitest. New rules get a property, not just an example.
-- Use the `phantom-panel` MCP server to inspect real records before changing a rule.
+- Use the `erratum` MCP server to inspect real records before changing a rule.

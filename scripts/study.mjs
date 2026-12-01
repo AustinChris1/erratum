@@ -44,7 +44,7 @@ const topLines = [...phoneOwners.entries()].map(([d, s]) => ({ phone: d, clinici
 
 // Seeded sample of unique NPIs so anyone can rerun the same draw.
 const npis = [...new Set(listings.map((l) => l.npi).filter((n) => n && isValidNpi(n)))].sort();
-const rank = (n) => createHash("sha256").update("phantom-panel-seed-1:" + n).digest("hex");
+const rank = (n) => createHash("sha256").update("erratum-seed-1:" + n).digest("hex");
 const sample = npis.map((n) => [rank(n), n]).sort().slice(0, Number(sampleSize)).map(([, n]) => n);
 const rows = [];
 for (let i = 0; i < sample.length; i += 6) {
@@ -62,7 +62,7 @@ for (let i = 0; i < sample.length; i += 6) {
   process.stderr.write(`nppes ${rows.length}/${sample.length}\r`);
 }
 const tally = (k, v) => rows.filter((r) => r[k] === v).length;
-const sampleSummary = { size: rows.length, seed: "sha256('phantom-panel-seed-1:' + npi), lowest first", notFoundActive: tally("nppes", "not_found"), errors: tally("nppes", "error"), specialtyMatch: tally("specialty", "match"), otherMentalHealth: tally("specialty", "other_mental_health"), nonMentalHealth: tally("specialty", "non_mental_health") };
+const sampleSummary = { size: rows.length, seed: "sha256('erratum-seed-1:' + npi), lowest first", notFoundActive: tally("nppes", "not_found"), errors: tally("nppes", "error"), specialtyMatch: tally("specialty", "match"), otherMentalHealth: tally("specialty", "other_mental_health"), nonMentalHealth: tally("specialty", "non_mental_health") };
 examples.nonMentalHealth = rows.find((r) => r.specialty === "non_mental_health") ?? null;
 examples.notFound = rows.find((r) => r.nppes === "not_found") ?? null;
 

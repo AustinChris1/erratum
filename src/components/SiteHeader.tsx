@@ -12,13 +12,13 @@ export function SiteHeader() {
     setDark(next);
     document.documentElement.classList.toggle("dark", next);
     try {
-      localStorage.setItem("pp-theme", next ? "dark" : "light");
+      localStorage.setItem("erratum-theme", next ? "dark" : "light");
     } catch {}
   };
   return (
     <header className="no-print sticky top-0 z-30 border-b border-rule bg-paper/85 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
-        <Link href="/" aria-label="Phantom Panel home">
+        <Link href="/" aria-label="Erratum home">
           <Wordmark />
         </Link>
         <nav className="flex items-center gap-1 text-sm">

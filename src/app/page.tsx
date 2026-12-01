@@ -38,7 +38,8 @@ export default function Home() {
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">For ghost networks in health insurance</p>
           <h1 className="mt-4 font-serif text-5xl leading-[0.98] tracking-tight sm:text-7xl">Your plan lists them. Can you reach them?</h1>
-          <p className="mt-6 max-w-xl text-lg text-ink-2">Phantom Panel checks one listing from your insurer&apos;s directory against federal records and hands you an evidence packet for your plan or your state regulator.</p>
+          <p className="mt-6 max-w-xl text-lg text-ink-2">Erratum checks one listing from your insurer&apos;s directory against federal records and hands you an evidence packet for your plan or your state regulator.</p>
+          <p className="mt-3 max-w-xl text-sm text-ink-2"><span className="font-serif text-base italic text-ink">erratum</span> (eh-RAH-tum): the note that a published line is wrong. This is that note for one listing.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/check" className="group inline-flex items-center gap-2 rounded-md bg-ink px-5 py-3 text-paper transition-transform active:scale-[0.98]">Check a listing <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" /></Link>
             <Link href="/method" className="inline-flex items-center rounded-md border border-rule px-5 py-3 hover:border-ink-2">How we check</Link>
@@ -88,7 +89,7 @@ export default function Home() {
           <ul className="mt-4 space-y-3 text-ink-2">
             <li><span className="text-ink">Ghost Network Watch</span> grades plans by county from insurer files. It makes no claim about an individual listing.</li>
             <li><span className="text-ink">AINPI</span> audits the CMS National Provider Directory for people who work on directories.</li>
-            <li><span className="text-ink">Phantom Panel</span> is the patient path: one listing, its sources, and a packet.</li>
+            <li><span className="text-ink">Erratum</span> is the patient path: one listing, its sources, and a packet.</li>
           </ul>
         </div>
         <div>

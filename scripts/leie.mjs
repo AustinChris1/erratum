@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const url = "https://oig.hhs.gov/exclusions/downloadables/UPDATED.csv";
-const res = await fetch(url, { headers: { "User-Agent": "phantom-panel/0.1 (open-source directory checker)" } });
+const res = await fetch(url, { headers: { "User-Agent": "erratum/0.1 (open-source directory checker)" } });
 if (!res.ok) throw new Error(`LEIE HTTP ${res.status}`);
 const body = await res.text();
 const lines = body.split(/\r?\n/);

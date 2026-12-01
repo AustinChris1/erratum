@@ -1,4 +1,4 @@
-// Phantom Panel MCP server (stdio): the same src/core functions the web app calls.
+// Erratum MCP server (stdio): the same src/core functions the web app calls.
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
@@ -9,7 +9,7 @@ import { lookupNppes } from "../core/sources.ts";
 import { leie, manifest, searchListings } from "../core/store.ts";
 import { SPECIALTIES, type SpecialtyKey } from "../core/taxonomy.ts";
 
-const server = new McpServer({ name: "phantom-panel", version: "0.1.0" });
+const server = new McpServer({ name: "erratum", version: "0.1.0" });
 const json = (v: unknown) => ({ content: [{ type: "text" as const, text: JSON.stringify(v, null, 2) }] });
 const specialty = z.enum(Object.keys(SPECIALTIES) as [SpecialtyKey, ...SpecialtyKey[]]);
 

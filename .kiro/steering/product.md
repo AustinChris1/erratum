@@ -2,7 +2,9 @@
 inclusion: always
 ---
 
-# Phantom Panel: product steering
+# Erratum: product steering
+
+An erratum is the note that a published line is wrong. Erratum is that note for one directory listing.
 
 ## The problem, in one line
 A "ghost network" is an insurance directory full of listings a patient cannot use: wrong numbers, wrong specialty, retired or deactivated clinicians. In a JAMA Health Forum secret shopper study (Oct 2026, 5,822 calls, 5 states), 12.4% of calls produced an appointment and 55.6% of evaluable calls hit a directory error.
@@ -24,7 +26,7 @@ A person with a Cigna plan looking for a psychiatrist or psychologist, holding t
 ## Neighbors, and why we are different
 - Ghost Network Watch grades plans by county from insurer files; it makes no claim about an individual listing.
 - AINPI (FHIR IQ) audits the CMS National Provider Directory for directory professionals.
-- Phantom Panel is the patient path: one listing, its sources, and a packet.
+- Erratum is the patient path: one listing, its sources, and a packet.
 
 ## Dates to state precisely
 CMS-4214-P (Federal Register, Oct 20, 2026): 90-day verification starts contract year 2028; public accuracy scores are a contract year 2029 requirement. The packet is for the person who needs care now.

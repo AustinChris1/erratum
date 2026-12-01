@@ -1,4 +1,4 @@
-// The mark: a directory panel of three listings where the middle one is only an outline.
+// The mark: a directory panel of three lines where the middle one is set apart as the line that is wrong.
 export function Mark({ size = 28, className = "" }: { size?: number; className?: string }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" fill="none" className={className} aria-hidden>
@@ -13,7 +13,7 @@ export function Wordmark() {
   return (
     <span className="inline-flex items-center gap-2.5 text-ink">
       <Mark size={26} />
-      <span className="font-serif text-[1.45rem] leading-none tracking-tight">Phantom Panel</span>
+      <span className="font-serif text-[1.45rem] leading-none tracking-tight">Erratum</span>
     </span>
   );
 }

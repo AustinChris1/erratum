@@ -7,7 +7,7 @@ export const PAYERS = {
 export type PayerKey = keyof typeof PAYERS;
 
 export const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");
-const UA = "phantom-panel/0.1 (open-source directory checker)";
+const UA = "erratum/0.1 (open-source directory checker)";
 
 async function getText(url: string, accept: string, timeoutMs = 25_000) {
   const res = await fetch(url, { headers: { Accept: accept, "User-Agent": UA }, signal: AbortSignal.timeout(timeoutMs), cache: "no-store" });

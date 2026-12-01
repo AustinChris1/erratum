@@ -8,11 +8,11 @@ const serif = Instrument_Serif({ variable: "--font-instrument-serif", subsets: [
 const mono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"], weight: ["400", "500"] });
 
 export const metadata: Metadata = {
-  title: "Phantom Panel: check one insurance directory listing against federal records",
+  title: "Erratum: check one insurance directory listing against federal records",
   description: "A patient tool for ghost networks. Re-fetch a listing from the insurer's public directory, check it against NPPES and the OIG exclusion list, and save an evidence packet.",
 };
 
-const themeScript = `try{var t=localStorage.getItem('pp-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}`;
+const themeScript = `try{var t=localStorage.getItem('erratum-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
