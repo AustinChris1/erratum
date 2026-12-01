@@ -45,3 +45,5 @@ next-env.d.ts
 
 # crawl work files (resumable pages)
 data/work/
+
+.vercel
