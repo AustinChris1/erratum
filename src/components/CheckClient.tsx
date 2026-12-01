@@ -60,8 +60,8 @@ export function CheckClient() {
   return (
     <div className="mx-auto max-w-6xl px-6 pt-10">
       <Stepper current={0} />
-      <h1 className="mt-8 font-serif text-[clamp(2.6rem,5vw,4.2rem)] leading-none tracking-[-0.02em]">Find the listing you were given</h1>
-      <p className="mt-3 max-w-2xl text-ink-2">Search a dated copy of Cigna&apos;s public directory. Opening a listing checks it again, live.</p>
+      <h1 className="mt-8 font-serif text-[clamp(2.6rem,5vw,4.2rem)] leading-none tracking-[-0.02em]">Find the listing you saw</h1>
+      <p className="mt-3 max-w-2xl text-ink-2">Search a dated copy of Cigna&apos;s public directory. Opening a listing checks it again, live, and shows which Cigna networks it is listed in.</p>
 
       <form onSubmit={(e) => { e.preventDefault(); run(); }} className="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr]">
         <div>
@@ -106,7 +106,7 @@ export function CheckClient() {
               <Image src={medical} alt="A 1952 telephone directory listing" placeholder="blur" className="h-auto w-full mix-blend-multiply" sizes="400px" />
             </div>
             <figcaption>
-              <p className="font-serif text-3xl leading-tight">Start with the listing your plan gave you.</p>
+              <p className="font-serif text-3xl leading-tight">Start with a listing from Cigna&apos;s directory.</p>
               <p className="mt-2 text-ink-2">Pick a state on the map. Add a ZIP or a name to narrow it down.</p>
             </figcaption>
           </motion.figure>
@@ -131,7 +131,7 @@ export function CheckClient() {
               <AnimatePresence initial={false}>
                 {data.rows.map((r, i) => (
                   <motion.li key={r.roleId} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: Math.min(i % 40, 10) * 0.03, ease }}>
-                    <Link href={`/listing/${encodeURIComponent(r.roleId)}`} className="group grid items-center gap-3 px-5 py-4 transition-colors hover:bg-paper-2 sm:grid-cols-[2.5rem_minmax(0,1.3fr)_minmax(0,1.3fr)_minmax(0,1fr)_1.5rem]">
+                    <Link href={`/listing/${encodeURIComponent(r.roleId)}?sp=${form.specialty}&st=${form.state}`} className="group grid items-center gap-3 px-5 py-4 transition-colors hover:bg-paper-2 sm:grid-cols-[2.5rem_minmax(0,1.3fr)_minmax(0,1.3fr)_minmax(0,1fr)_1.5rem]">
                       <span className="hidden h-10 w-10 items-center justify-center rounded-full bg-paper-2 font-serif text-lg transition-colors group-hover:bg-ink group-hover:text-paper sm:flex">{initials(r.name || "?")}</span>
                       <span>
                         <span className="block font-medium">{r.name ? title(r.name) : "Name not listed"}</span>

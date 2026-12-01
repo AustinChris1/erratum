@@ -4,7 +4,7 @@ import { sha256 } from "@/core/sources.ts";
 
 export async function GET(req: NextRequest, ctx: RouteContext<"/api/packet/[roleId]">) {
   const { roleId } = await ctx.params;
-  const r = await checkListing("cigna", decodeURIComponent(roleId));
+  const r = await checkListing("cigna", decodeURIComponent(roleId), new Date(), { specialty: req.nextUrl.searchParams.get("sp"), state: req.nextUrl.searchParams.get("st") });
   if (!r) return Response.json({ error: "Listing not found." }, { status: 404 });
   const packet = packetFrom(r);
   const body = JSON.stringify(packet, null, 2);

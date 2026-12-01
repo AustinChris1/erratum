@@ -85,6 +85,18 @@ describe("Assessment invariants", () => {
     fc.assert(fc.property(listingArb, nppesArb, fc.option(fc.boolean(), { nil: null }), fc.nat(50), (l, n, ex, share) =>
       run(l, n, ex, share).filter((s) => s.id === "phone_in_registry" || s.id === "shared_phone").every((s) => s.level === "info")));
   });
+  it("a dialable phone on the office location is never reported as missing", () => {
+    const dial = fc.stringMatching(/^[2-9]\d{2}[2-9]\d{6}$/).filter((d) => !(d[1] === "1" && d[2] === "1") && !/^(\d){9}$/.test(d) && !/55501\d\d$/.test(d));
+    fc.assert(fc.property(listingArb, dial, (l, p) => {
+      const withLoc = { ...l, phones: [], locations: [{ id: "x", name: null, line: [], city: null, state: "CA", postalCode: null, phones: [p] }] };
+      return !run(withLoc, null, null).some((s) => s.id === "phone_dialable" && s.level === "problem");
+    }));
+  });
+  it("regression: San Diego listing d16-06893cbe with phones only on its location", () => {
+    const l: Listing = { roleId: "d16-06893cbe54f4b0699fd6c910241d2617", practitionerRef: null, npi: null, practitionerName: null, specialties: ["2084P0800X"], phones: [], acceptingPatients: null, active: true, lastUpdated: null, locations: [{ id: "loc", name: null, line: [], city: "SAN DIEGO", state: "CA", postalCode: "92121", phones: ["8585348019", "6199935995", "8585348052"] }] };
+    const s = run(l, null, null).find((x) => x.id === "phone_dialable");
+    expect(s?.level).toBe("ok");
+  });
   it("an OIG exclusion always yields contradicted", () => {
     fc.assert(fc.property(listingArb.filter((l) => !!l.npi), nppesArb, (l, n) => overall(run(l, n, true)) === "contradicted"));
   });

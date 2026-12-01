@@ -3,6 +3,7 @@ import { Download, Printer } from "lucide-react";
 import { Fragment, useEffect, useState } from "react";
 import type { EvidencePacket } from "@/core/packet.ts";
 import { Mark } from "@/components/brand/Mark";
+import { listingPhones } from "@/core/phone.ts";
 import { Stepper } from "@/components/Stepper";
 
 const LEVEL_NAME = { problem: "Conflict", caution: "Confirm", info: "Note", ok: "Matches" } as const;
@@ -14,7 +15,7 @@ export function PacketClient({ roleId }: { roleId: string }) {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch(`/api/packet/${encodeURIComponent(roleId)}`).then(async (r) => {
+    fetch(`/api/packet/${encodeURIComponent(roleId)}${window.location.search}`).then(async (r) => {
       if (!r.ok) return setError("Could not build the packet.");
       setHash(r.headers.get("X-Packet-SHA256"));
       setP(await r.json());
@@ -62,7 +63,8 @@ export function PacketClient({ roleId }: { roleId: string }) {
           <h2 className="text-sm font-semibold uppercase tracking-wider text-ink-2">What the insurer published</h2>
           <dl className="mt-2 grid grid-cols-[9rem_1fr] gap-y-1 text-sm">
             <dt className="text-ink-2">Specialty codes</dt><dd className="font-mono">{l.specialties.join(", ")}</dd>
-            <dt className="text-ink-2">Phones</dt><dd className="font-mono">{l.phones.join(", ") || "none"}</dd>
+            <dt className="text-ink-2">Phones</dt><dd className="font-mono">{listingPhones(l).join(", ") || "none"}</dd>
+            <dt className="text-ink-2">Networks</dt><dd>{l.networks?.length ? l.networks.join(", ") : "not returned"}</dd>
             <dt className="text-ink-2">New patients</dt><dd>{l.acceptingPatients ?? "not stated"}</dd>
             <dt className="text-ink-2">Record changed</dt><dd className="font-mono">{l.lastUpdated ?? "not stated"}</dd>
             {l.locations.map((x) => (<Fragment key={x.id}><dt className="text-ink-2">Location</dt><dd>{x.line.join(" ")}, {x.city}, {x.state} {x.postalCode}</dd></Fragment>))}

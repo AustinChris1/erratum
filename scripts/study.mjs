@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
-import { checkUsPhone } from "../src/core/phone.ts";
+import { checkUsPhone, listingPhones } from "../src/core/phone.ts";
 import { isValidNpi } from "../src/core/npi.ts";
 import { isMentalHealthCode, specialtyFamily } from "../src/core/taxonomy.ts";
 import { lookupNppes } from "../src/core/sources.ts";
@@ -24,22 +24,23 @@ const DAY = 86_400_000;
 const leie = existsSync("data/oig/leie-npis.json") ? new Set(JSON.parse(readFileSync("data/oig/leie-npis.json", "utf8")).npis) : new Set();
 
 const phoneOwners = new Map();
-for (const l of listings) for (const p of l.phones) {
+for (const l of listings) for (const p of listingPhones(l)) {
   const c = checkUsPhone(p);
   if (c.dialable) (phoneOwners.get(c.digits) ?? phoneOwners.set(c.digits, new Set()).get(c.digits)).add(l.npi ?? l.roleId);
 }
 const counts = { listings: listings.length, uniqueNpis: new Set(listings.map((l) => l.npi).filter(Boolean)).size, noNpi: 0, badCheckDigit: 0, noDialablePhone: 0, olderThan90: 0, olderThan365: 0, onSharedLine10: 0, leieMatches: 0, acceptingNew: 0, notAccepting: 0, acceptingUnstated: 0 };
 const examples = {};
+const leieNpis = new Set();
 for (const l of listings) {
   if (!l.npi) counts.noNpi++;
   else if (!isValidNpi(l.npi)) counts.badCheckDigit++;
-  const ph = l.phones.map(checkUsPhone);
-  if (!ph.some((p) => p.dialable)) { counts.noDialablePhone++; examples.noDialablePhone ??= { roleId: l.roleId, phones: l.phones, reasons: ph.map((p) => p.reason) }; }
+  const ph = listingPhones(l).map(checkUsPhone);
+  if (!ph.some((p) => p.dialable)) { counts.noDialablePhone++; examples.noDialablePhone ??= { roleId: l.roleId, phones: listingPhones(l), reasons: ph.map((p) => p.reason) }; }
   const age = l.lastUpdated ? Math.floor((now - new Date(l.lastUpdated).getTime()) / DAY) : null;
   if (age !== null && age > 90) counts.olderThan90++;
   if (age !== null && age > 365) { counts.olderThan365++; examples.old ??= { roleId: l.roleId, lastUpdated: l.lastUpdated, days: age }; }
   if (ph.some((p) => p.dialable && phoneOwners.get(p.digits).size >= 10)) counts.onSharedLine10++;
-  if (l.npi && leie.has(l.npi)) { counts.leieMatches++; examples.leie ??= { roleId: l.roleId, npi: l.npi }; }
+  if (l.npi && leie.has(l.npi)) { counts.leieMatches++; leieNpis.add(l.npi); examples.leie ??= { roleId: l.roleId, npi: l.npi }; }
   if (l.acceptingPatients === "newpt") counts.acceptingNew++; else if (l.acceptingPatients === "nopt") counts.notAccepting++; else if (!l.acceptingPatients) counts.acceptingUnstated++;
 }
 const topLines = [...phoneOwners.entries()].map(([d, s]) => ({ phone: d, clinicians: s.size })).sort((a, b) => b.clinicians - a.clinicians).slice(0, 5);
@@ -65,9 +66,12 @@ for (let i = 0; i < sample.length; i += 6) {
 }
 const tally = (k, v) => rows.filter((r) => r[k] === v).length;
 const sampleSummary = { size: rows.length, seed: "sha256('erratum-seed-1:' + npi), lowest first", notFoundActive: tally("nppes", "not_found"), errors: tally("nppes", "error"), specialtyMatch: tally("specialty", "match"), otherMentalHealth: tally("specialty", "other_mental_health"), nonMentalHealth: tally("specialty", "non_mental_health") };
-examples.nonMentalHealth = rows.find((r) => r.specialty === "non_mental_health") ?? null;
+// Prefer a physician specialty: PAs and NPs often work legitimately inside psychiatric practices.
+examples.nonMentalHealth = rows.find((r) => r.specialty === "non_mental_health" && !/assistant|nurse/i.test(r.primaryTaxonomy ?? "")) ?? rows.find((r) => r.specialty === "non_mental_health") ?? null;
+sampleSummary.nonMentalHealthPhysician = rows.filter((r) => r.specialty === "non_mental_health" && !/assistant|nurse/i.test(r.primaryTaxonomy ?? "")).length;
 examples.notFound = rows.find((r) => r.nppes === "not_found") ?? null;
 
+counts.leieUniqueNpis = leieNpis.size;
 const out = { taxonomy, snapshot: { query: manifest.query, startedAt: manifest.startedAt, finishedAt: manifest.finishedAt, complete: manifest.complete, pageCount: manifest.pageCount }, ranAt: new Date().toISOString(), counts, topSharedLines: topLines, sample: sampleSummary, examples };
 mkdirSync("data/study", { recursive: true });
 writeFileSync(join("data/study", `${taxonomy}-summary.json`), JSON.stringify(out, null, 2));

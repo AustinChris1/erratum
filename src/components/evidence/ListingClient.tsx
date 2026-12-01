@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { AlertTriangle, CheckCircle2, CircleDot, ExternalLink, FileText, Info, Download, Phone, Stamp, XCircle } from "lucide-react";
+import { AlertTriangle, CheckCircle2, CircleDot, MinusCircle, Network, ExternalLink, FileText, Info, Download, Phone, Stamp, XCircle } from "lucide-react";
 import { Stepper } from "@/components/Stepper";
 import { useEffect, useState } from "react";
 import type { CheckResult } from "@/core/check.ts";
@@ -33,7 +33,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch(`/api/listing/${encodeURIComponent(roleId)}`)
+    fetch(`/api/listing/${encodeURIComponent(roleId)}${window.location.search}`)
       .then(async (r) => {
         const j = await r.json();
         if (!r.ok) setError(j.error ?? "Could not load this listing.");
@@ -42,14 +42,15 @@ export function ListingClient({ roleId }: { roleId: string }) {
       .catch(() => setError("Network error while checking this listing."));
   }, [roleId]);
 
-  const laneState = (key: (typeof LANES)[number]["key"]) => {
+  const laneState = (key: (typeof LANES)[number]["key"]): { done: boolean; text: string; skipped?: boolean } => {
     if (!data) return { done: false, text: "requesting" };
     if (key === "directory") return { done: true, text: data.live ? `retrieved ${time(data.directoryProvenance?.retrievedAt)}` : "live fetch failed, using snapshot" };
     if (key === "registry") {
       const r = data.registry;
       return { done: true, text: !r ? "no NPI to look up" : r.status === "error" ? "registry unavailable" : `retrieved ${time(r.provenance.retrievedAt)}` };
     }
-    return { done: true, text: data.signals.some((s) => s.id === "oig_exclusion") ? "NPI listed" : "NPI not listed" };
+    if (!data.exclusionsChecked) return { done: true, skipped: true, text: data.listing.npi ? "check not run" : "no NPI to check" };
+    return { done: true, text: data.signals.some((s) => s.id === "oig_exclusion") ? "NPI appears on the list" : "NPI not on the list" };
   };
 
   const l = data?.listing;
@@ -68,7 +69,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
             <motion.li key={lane.key} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.08 }} className="relative overflow-hidden rounded-lg border border-rule bg-card px-4 py-3">
               {!s.done && <motion.span className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-ink/5 to-transparent" animate={{ x: ["-100%", "300%"] }} transition={{ repeat: Infinity, duration: 1.4, ease: "easeInOut", delay: i * 0.2 }} />}
               <div className="flex items-center gap-2">
-                {s.done ? <CheckCircle2 size={15} className="text-ok" /> : <CircleDot size={15} className="animate-pulse text-ink-2" />}
+                {s.skipped ? <MinusCircle size={15} className="text-ink-2" /> : s.done ? <CheckCircle2 size={15} className="text-ok" /> : <CircleDot size={15} className="animate-pulse text-ink-2" />}
                 <p className="text-sm font-medium">{lane.label}</p>
               </div>
               <p className="mt-1 font-mono text-[11px] text-ink-2">{lane.sub} · {s.text}</p>
@@ -86,6 +87,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
             <p className="mt-2 font-mono text-sm text-ink-2 break-words">NPI {l.npi ?? "none"} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
             <ul className="mt-4 space-y-1 text-sm text-ink-2">
               {l.locations.map((x) => <li key={x.id}>{x.line.join(" ")}, {x.city}, {x.state} {x.postalCode}</li>)}
+              {l.networks && l.networks.length > 0 && <li className="flex items-start gap-1.5 pt-1"><Network size={14} className="mt-0.5 shrink-0" /> Listed in Cigna network{l.networks.length > 1 ? "s" : ""}: {l.networks.join(", ")}. Confirm this matches your plan.</li>}
             </ul>
             {!data.live && <p className="mt-3 text-sm text-caution">The live directory did not return this listing ({data.liveError}). Showing the snapshot row.</p>}
           </section>
@@ -142,7 +144,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
               <h3 className="flex items-center gap-2 font-medium"><FileText size={16} /> Step 3: keep the evidence</h3>
               <p className="mt-1 text-sm text-ink-2">A printable packet with the directory row, registry result, retrieval times, SHA-256 hashes and a checklist of what the No Surprises Act covers.</p>
               <div className="mt-4 flex flex-wrap gap-2">
-                <Link href={`/packet/${encodeURIComponent(roleId)}`} className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-sm text-paper active:scale-[0.98]">Open evidence packet</Link>
+                <Link href={`/packet/${encodeURIComponent(roleId)}${typeof window === "undefined" ? "" : window.location.search}`} className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-sm text-paper active:scale-[0.98]">Open evidence packet</Link>
                 <a href={`/api/packet/${encodeURIComponent(roleId)}?download=1`} className="inline-flex items-center gap-2 rounded-md border border-rule px-4 py-2 text-sm hover:border-ink-2"><Download size={14} /> JSON</a>
               </div>
             </div>

@@ -5,9 +5,9 @@ export type Study = {
   taxonomy: string;
   snapshot: { query: string; startedAt: string; finishedAt: string; complete: boolean; pageCount: number };
   ranAt: string;
-  counts: { listings: number; uniqueNpis: number; noNpi: number; badCheckDigit: number; noDialablePhone: number; olderThan90: number; olderThan365: number; onSharedLine10: number; leieMatches: number; acceptingNew: number; notAccepting: number; acceptingUnstated: number };
+  counts: { listings: number; uniqueNpis: number; noNpi: number; badCheckDigit: number; noDialablePhone: number; olderThan90: number; olderThan365: number; onSharedLine10: number; leieMatches: number; acceptingNew: number; notAccepting: number; acceptingUnstated: number; leieUniqueNpis?: number };
   topSharedLines: { phone: string; clinicians: number }[];
-  sample: { size: number; seed: string; notFoundActive: number; errors: number; specialtyMatch: number; otherMentalHealth: number; nonMentalHealth: number };
+  sample: { size: number; seed: string; notFoundActive: number; errors: number; specialtyMatch: number; otherMentalHealth: number; nonMentalHealth: number; nonMentalHealthPhysician?: number };
   examples: Record<string, { roleId: string; [k: string]: unknown } | null>;
 };
 

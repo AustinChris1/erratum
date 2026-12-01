@@ -3,45 +3,46 @@
   "snapshot": {
     "query": "https://p-hi2.digitaledge.cigna.com/ProviderDirectory/v1/PractitionerRole?specialty=2084P0800X&_count=100&_include=PractitionerRole:practitioner&_include=PractitionerRole:location",
     "startedAt": "2026-12-01T06:27:12.011Z",
-    "finishedAt": "2026-12-01T07:25:22.695Z",
-    "complete": false,
-    "pageCount": 361
+    "finishedAt": "2026-12-01T07:48:21.551Z",
+    "complete": true,
+    "pageCount": 508
   },
-  "ranAt": "2026-12-01T07:25:57.551Z",
+  "ranAt": "2026-12-01T11:27:07.000Z",
   "counts": {
-    "listings": 36100,
-    "uniqueNpis": 21646,
+    "listings": 50723,
+    "uniqueNpis": 26618,
     "noNpi": 1,
     "badCheckDigit": 0,
-    "noDialablePhone": 19,
-    "olderThan90": 7890,
-    "olderThan365": 4003,
-    "onSharedLine10": 20715,
-    "leieMatches": 7,
-    "acceptingNew": 34371,
+    "noDialablePhone": 28,
+    "olderThan90": 11074,
+    "olderThan365": 5634,
+    "onSharedLine10": 31584,
+    "leieMatches": 9,
+    "acceptingNew": 48316,
     "notAccepting": 0,
-    "acceptingUnstated": 1
+    "acceptingUnstated": 1,
+    "leieUniqueNpis": 6
   },
   "topSharedLines": [
     {
       "phone": "8333518255",
-      "clinicians": 807
+      "clinicians": 1133
     },
     {
       "phone": "8328694818",
-      "clinicians": 175
+      "clinicians": 217
     },
     {
       "phone": "8559404867",
-      "clinicians": 142
+      "clinicians": 180
     },
     {
       "phone": "8886842779",
-      "clinicians": 131
+      "clinicians": 179
     },
     {
-      "phone": "4109383000",
-      "clinicians": 130
+      "phone": "8883745066",
+      "clinicians": 160
     }
   ],
   "sample": {
@@ -49,9 +50,10 @@
     "seed": "sha256('erratum-seed-1:' + npi), lowest first",
     "notFoundActive": 1,
     "errors": 0,
-    "specialtyMatch": 326,
+    "specialtyMatch": 319,
     "otherMentalHealth": 24,
-    "nonMentalHealth": 49
+    "nonMentalHealth": 56,
+    "nonMentalHealthPhysician": 17
   },
   "examples": {
     "old": {
@@ -60,7 +62,7 @@
       "days": 513
     },
     "noDialablePhone": {
-      "roleId": "d16-06893cbe54f4b0699fd6c910241d2617",
+      "roleId": "d16-0965599eb8cabbbfb01fea899016505a",
       "phones": [],
       "reasons": []
     },
@@ -74,7 +76,7 @@
       "nppes": "found",
       "specialty": "non_mental_health",
       "primaryTaxonomy": "Internal Medicine",
-      "retrievedAt": "2026-12-01T07:25:37.875Z",
+      "retrievedAt": "2026-12-01T11:26:49.613Z",
       "sha256": "bf21df5c9567e763c1480e284420ffdf3dee286a49a44d67ae727ef0486cc8b2"
     },
     "notFound": {
@@ -83,7 +85,7 @@
       "nppes": "not_found",
       "specialty": null,
       "primaryTaxonomy": null,
-      "retrievedAt": "2026-12-01T07:25:38.960Z",
+      "retrievedAt": "2026-12-01T11:26:50.526Z",
       "sha256": "d1d2693d18cee969861c1a7dc0b4023108b4a7567745f4a875ed0f8b0d8973ee"
     }
   }

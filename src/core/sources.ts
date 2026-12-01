@@ -59,7 +59,7 @@ export async function lookupNppes(npi: string): Promise<NppesLookup> {
 type Res = Record<string, any>;
 const phonesOf = (telecom: Res[] = []) => telecom.filter((t) => t.system === "phone").map((t) => String(t.value));
 
-export function normalizeRole(role: Res, practitioners: Map<string, Res>, locations: Map<string, Res>): Listing {
+export function normalizeRole(role: Res, practitioners: Map<string, Res>, locations: Map<string, Res>, orgs?: Map<string, Res>): Listing {
   const np = (role.extension ?? []).find((x: Res) => String(x.url ?? "").endsWith("newpatients"));
   const accepting = np?.extension?.find((x: Res) => x.url === "acceptingPatients")?.valueCodeableConcept?.coding?.[0]?.code ?? null;
   const pid = role.practitioner?.reference?.split("/")[1];
@@ -81,11 +81,20 @@ export function normalizeRole(role: Res, practitioners: Map<string, Res>, locati
     active: role.active ?? null,
     lastUpdated: role.meta?.lastUpdated ?? null,
     locations: locs,
+    ...(orgs ? { networks: networkNames(role, orgs) } : {}),
   };
 }
 
+// Plan-Net puts network membership in a network-reference extension pointing at an Organization.
+function networkNames(role: Res, orgs: Map<string, Res>): string[] {
+  const refs = (role.extension ?? []).filter((x: Res) => String(x.url ?? "").endsWith("network-reference")).map((x: Res) => String(x.valueReference?.reference ?? "").split("/")[1]);
+  const named = refs.map((id: string) => orgs.get(id)?.name).filter(Boolean) as string[];
+  if (named.length) return [...new Set(named)];
+  return [...orgs.values()].filter((o) => (o.type ?? []).some((t: Res) => (t.coding ?? []).some((c: Res) => c.code === "ntwk"))).map((o) => String(o.name));
+}
+
 export const roleUrl = (payer: PayerKey, roleId: string) =>
-  `${PAYERS[payer].base}/PractitionerRole?_id=${encodeURIComponent(roleId)}&_include=PractitionerRole:practitioner&_include=PractitionerRole:location`;
+  `${PAYERS[payer].base}/PractitionerRole?_id=${encodeURIComponent(roleId)}&_include=PractitionerRole:practitioner&_include=PractitionerRole:location&_include=PractitionerRole:network`;
 
 export type LiveListing = { listing: Listing | null; provenance: Provenance; rawBody: string } | { listing: null; error: string };
 
@@ -96,6 +105,7 @@ export async function fetchListingLive(payer: PayerKey, roleId: string): Promise
     if (!r.ok) return { listing: null, error: `Directory HTTP ${r.status}` };
     const bundle = JSON.parse(r.body);
     const prac = new Map<string, Res>();
+    const orgs = new Map<string, Res>();
     const locs = new Map<string, Res>();
     let role: Res | null = null;
     for (const e of bundle.entry ?? []) {
@@ -103,9 +113,10 @@ export async function fetchListingLive(payer: PayerKey, roleId: string): Promise
       if (res.resourceType === "PractitionerRole" && res.id === roleId) role = res;
       else if (res.resourceType === "Practitioner") prac.set(res.id, res);
       else if (res.resourceType === "Location") locs.set(res.id, res);
+      else if (res.resourceType === "Organization") orgs.set(res.id, res);
     }
     const provenance: Provenance = { source: `${PAYERS[payer].name} Plan-Net provider directory (FHIR R4)`, url, retrievedAt: r.retrievedAt, sha256: sha256(r.body) };
-    return { listing: role ? normalizeRole(role, prac, locs) : null, provenance, rawBody: r.body };
+    return { listing: role ? normalizeRole(role, prac, locs, orgs) : null, provenance, rawBody: r.body };
   } catch (e) {
     return { listing: null, error: e instanceof Error ? e.message : String(e) };
   }

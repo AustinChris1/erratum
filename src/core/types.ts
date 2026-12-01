@@ -19,6 +19,7 @@ export type Listing = {
   active: boolean | null;
   lastUpdated: string | null;
   locations: ListingLocation[];
+  networks?: string[];
 };
 
 export type NppesTaxonomy = { code: string; desc: string; primary: boolean; state?: string | null; license?: string | null };

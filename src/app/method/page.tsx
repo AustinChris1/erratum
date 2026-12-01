@@ -37,11 +37,11 @@ export default function Method() {
           <table className="mt-3 w-full text-left"><tbody className="divide-y divide-rule">
             <Row k="Listings / unique NPIs" v={`${s.counts.listings.toLocaleString()} / ${s.counts.uniqueNpis.toLocaleString()}`} />
             <Row k="NPI fails check digit" v={`${s.counts.badCheckDigit} (${pct(s.counts.badCheckDigit, s.counts.listings)}%)`} />
-            <Row k="No dialable phone" v={`${s.counts.noDialablePhone} (${pct(s.counts.noDialablePhone, s.counts.listings)}%)`} />
+            <Row k="No dialable phone (clinician or office record)" v={`${s.counts.noDialablePhone} (${pct(s.counts.noDialablePhone, s.counts.listings)}%)`} />
             <Row k="Record unchanged > 90 days" v={`${s.counts.olderThan90.toLocaleString()} (${pct(s.counts.olderThan90, s.counts.listings)}%)`} />
             <Row k="Record unchanged > 365 days" v={`${s.counts.olderThan365.toLocaleString()} (${pct(s.counts.olderThan365, s.counts.listings)}%)`} />
             <Row k="Number shared by 10+ clinicians" v={`${s.counts.onSharedLine10.toLocaleString()} (${pct(s.counts.onSharedLine10, s.counts.listings)}%)`} />
-            <Row k="NPI on OIG LEIE" v={s.counts.leieMatches} />
+            <Row k="NPI on OIG LEIE (listings / clinicians)" v={`${s.counts.leieMatches} / ${s.counts.leieUniqueNpis ?? "?"}`} />
             <Row k="Claims accepting new patients" v={`${s.counts.acceptingNew.toLocaleString()} (${pct(s.counts.acceptingNew, s.counts.listings)}%)`} />
           </tbody></table>
           <p className="mt-3 text-sm text-ink-2">A record timestamp is not a verification date. Plans can verify a listing without changing it, so record age is a reason to call, not a finding about the plan.</p>
@@ -52,6 +52,7 @@ export default function Method() {
             <Row k="Registry specialty matches psychiatry" v={`${s.sample.specialtyMatch} (${pct(s.sample.specialtyMatch, s.sample.size)}%)`} />
             <Row k="Other mental health profession" v={`${s.sample.otherMentalHealth} (${pct(s.sample.otherMentalHealth, s.sample.size)}%)`} />
             <Row k="Registered outside mental health" v={`${s.sample.nonMentalHealth} (${pct(s.sample.nonMentalHealth, s.sample.size)}%)`} />
+            <Row k="  of which physicians in another specialty" v={`${s.sample.nonMentalHealthPhysician ?? 0} (${pct(s.sample.nonMentalHealthPhysician ?? 0, s.sample.size)}%), the rest PAs and NPs`} />
             <Row k="No active registry record" v={s.sample.notFoundActive} />
             <Row k="Registry errors (excluded)" v={s.sample.errors} />
           </tbody></table>

@@ -24,3 +24,8 @@ export function checkUsPhone(raw: string): PhoneCheck {
     return bad("Reserved or placeholder number.");
   return { raw, digits, dialable: true, reason: null, display: fmt(digits) };
 }
+
+// Plan-Net may put phones on the clinician's role, the office location, or both; read all of them.
+export function listingPhones(l: { phones: string[]; locations: { phones: string[] }[] }): string[] {
+  return [...new Set([...(l.phones ?? []), ...(l.locations ?? []).flatMap((x) => x.phones ?? [])])];
+}

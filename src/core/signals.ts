@@ -1,5 +1,5 @@
 import { isValidNpi } from "./npi.ts";
-import { checkUsPhone } from "./phone.ts";
+import { checkUsPhone, listingPhones } from "./phone.ts";
 import { isMentalHealthCode, labelFor, specialtyFamily } from "./taxonomy.ts";
 import type { Listing, NppesLookup, Overall, Signal, SignalLevel } from "./types.ts";
 
@@ -46,7 +46,7 @@ export function assess(input: AssessInput): Signal[] {
       } else {
         out.push({ id: "nppes_specialty", level: "caution", title: "Registry specialty differs from the listing", detail: `Listed as ${listing.specialties.map(labelFor).join(", ")}. The registry records ${regDesc}. Ask the office whether this clinician provides the care you need.`, sources: [reg, dir] });
       }
-      const dialable = listing.phones.map(checkUsPhone).filter((p) => p.dialable).map((p) => p.digits);
+      const dialable = listingPhones(listing).map(checkUsPhone).filter((p) => p.dialable).map((p) => p.digits);
       const regPhones = new Set(r.phones);
       if (dialable.length && !dialable.some((d) => regPhones.has(d))) {
         out.push({ id: "phone_in_registry", level: "info", title: "Listed phone is not in the registry record", detail: "Registry phones are self-reported and often out of date, so this alone means little.", sources: [reg, dir] });
@@ -54,10 +54,10 @@ export function assess(input: AssessInput): Signal[] {
     }
   }
 
-  const checks = listing.phones.map(checkUsPhone);
+  const checks = listingPhones(listing).map(checkUsPhone);
   const good = checks.filter((c) => c.dialable);
   if (checks.length === 0) {
-    out.push({ id: "phone_dialable", level: "problem", title: "No phone number listed", detail: "The directory record has no phone number to call.", sources: [dir] });
+    out.push({ id: "phone_dialable", level: "problem", title: "No phone number listed", detail: "Neither the clinician record nor the office location record has a phone number.", sources: [dir] });
   } else if (good.length === 0) {
     out.push({ id: "phone_dialable", level: "problem", title: "No listed number can be dialed", detail: checks.map((c) => `"${c.raw}": ${c.reason}`).join(" "), sources: [dir] });
   } else if (good.length < checks.length) {

@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
 import { join } from "node:path";
-import { checkUsPhone } from "./phone.ts";
+import { checkUsPhone, listingPhones } from "./phone.ts";
 import { SPECIALTIES, type SpecialtyKey } from "./taxonomy.ts";
 import type { PayerKey } from "./sources.ts";
 import type { Listing } from "./types.ts";
@@ -43,7 +43,7 @@ export function stateListings(payer: PayerKey, specialty: SpecialtyKey, state: s
 export function phoneShareCounter(listings: Listing[]): (digits: string) => number {
   const byPhone = new Map<string, Set<string>>();
   for (const l of listings) {
-    for (const p of l.phones) {
+    for (const p of listingPhones(l)) {
       const c = checkUsPhone(p);
       if (!c.dialable) continue;
       if (!byPhone.has(c.digits)) byPhone.set(c.digits, new Set());
@@ -71,7 +71,14 @@ export function searchListings(payer: PayerKey, specialty: SpecialtyKey, q: Sear
   });
 }
 
-export function findInSnapshots(payer: PayerKey, roleId: string): { listing: Listing; specialty: SpecialtyKey; state: string } | null {
+export function findInSnapshots(payer: PayerKey, roleId: string, hint?: { specialty?: string | null; state?: string | null }): { listing: Listing; specialty: SpecialtyKey; state: string } | null {
+  const hs = hint?.specialty as SpecialtyKey | undefined;
+  if (hint?.state) {
+    for (const sp of hs && hs in SPECIALTIES ? [hs] : (Object.keys(SPECIALTIES) as SpecialtyKey[])) {
+      const hit = stateListings(payer, sp, hint.state).find((l) => l.roleId === roleId);
+      if (hit) return { listing: hit, specialty: sp, state: hint.state };
+    }
+  }
   for (const specialty of Object.keys(SPECIALTIES) as SpecialtyKey[]) {
     const m = manifest(payer, specialty);
     if (!m) continue;

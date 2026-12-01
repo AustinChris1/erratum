@@ -5,7 +5,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:36.538Z",
+    "retrievedAt": "2026-12-01T11:26:48.269Z",
     "sha256": "cbac7a1a5c17cacd2d06cee607b8b43b6fb1cfac60d739592724b45c44f4da01"
   },
   {
@@ -14,7 +14,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:36.772Z",
+    "retrievedAt": "2026-12-01T11:26:48.475Z",
     "sha256": "7a6e77885235394b407189665634e34397c815002aac35fa1b19db901ad85153"
   },
   {
@@ -23,7 +23,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:36.820Z",
+    "retrievedAt": "2026-12-01T11:26:48.473Z",
     "sha256": "e66e9b309b9061eea888cd810b64179847c48562f61c9b306b02871f4ab550b0"
   },
   {
@@ -32,7 +32,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:36.764Z",
+    "retrievedAt": "2026-12-01T11:26:48.474Z",
     "sha256": "1bf3120d4f056199b1e2935edc9788d746a681ec0ec9ace1abbaf34802b9c3dc"
   },
   {
@@ -41,7 +41,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:36.809Z",
+    "retrievedAt": "2026-12-01T11:26:48.476Z",
     "sha256": "7fa3d8fb3ac11c49ea2bf418bcfa807ee1aa28f410c02b2fb337ac7c11845bca"
   },
   {
@@ -50,8 +50,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:36.771Z",
+    "retrievedAt": "2026-12-01T11:26:48.491Z",
     "sha256": "5fea4ba18d6fb342b80da2151285eca0661b3e12ef1bbf44ef2f3251bca15048"
+  },
+  {
+    "npi": "1477195212",
+    "roleId": "d16-cdca01f6a002b8f2cb6834bfa070f13d",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:26:48.751Z",
+    "sha256": "8ea7cb25a0cd938f5e5af28a6353592475e9ea5ece30d665f2634f876e279bbe"
   },
   {
     "npi": "1083092134",
@@ -59,7 +68,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.150Z",
+    "retrievedAt": "2026-12-01T11:26:48.752Z",
     "sha256": "919ff7e76d13e1f7440ef34ec6a4a33d82467e2934711090e026c245a51350e2"
   },
   {
@@ -68,7 +77,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.159Z",
+    "retrievedAt": "2026-12-01T11:26:48.761Z",
     "sha256": "7d48d2023c02f6c8a5693b83655332002054933fde7fa0c5846bcf22e054862a"
   },
   {
@@ -77,7 +86,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.154Z",
+    "retrievedAt": "2026-12-01T11:26:48.762Z",
     "sha256": "21303cb8d2f2c7b1f59a5b08aeedb1cc62c269ac2d78319ea9bed7d4e7b366d2"
   },
   {
@@ -86,8 +95,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.164Z",
+    "retrievedAt": "2026-12-01T11:26:48.747Z",
     "sha256": "78c0906d11ac27879ac6e9fe84d8b55989cd076c655e9c53130340ebafe91b0b"
+  },
+  {
+    "npi": "1548892862",
+    "roleId": "d16-dffd642b5463265404e9ddf872d7d51b",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:26:48.762Z",
+    "sha256": "a2d9a77156a0165739542da1c8fe660b6dad31550f050e7b7a37c54f8a69e3a1"
+  },
+  {
+    "npi": "1588216824",
+    "roleId": "d16-e8c508dc645cdfee446e8701e7cdbf51",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:26:49.037Z",
+    "sha256": "64e341e4139946fc5b3935d3e2fecaaaf421013f068893cf3cb7833fd4bdcc05"
   },
   {
     "npi": "1790747673",
@@ -95,7 +122,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.168Z",
+    "retrievedAt": "2026-12-01T11:26:49.029Z",
     "sha256": "dd0f9305a8da2d31af008e156ab8e9480940cdea48b990e14cc55155eb002963"
   },
   {
@@ -104,7 +131,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.153Z",
+    "retrievedAt": "2026-12-01T11:26:49.037Z",
     "sha256": "398c629f3c994a808adc0cf4ae0e05f1671e87869d4afe5e00886c232723edfe"
   },
   {
@@ -113,7 +140,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.505Z",
+    "retrievedAt": "2026-12-01T11:26:49.038Z",
     "sha256": "a7203ab1dfa2166af3774403a682cf9604376319b6ecf6d0decd64954f71fc1d"
   },
   {
@@ -122,7 +149,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.514Z",
+    "retrievedAt": "2026-12-01T11:26:49.059Z",
     "sha256": "20ba4d53771d16ae6942c934140bac273f5a9c667630409ef307424a5d9cf3d9"
   },
   {
@@ -131,7 +158,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.459Z",
+    "retrievedAt": "2026-12-01T11:26:49.059Z",
     "sha256": "6026b4e5ac05d18bcf4123c17c073bc2b91f75aaceef29cb11fe14e7b626263b"
   },
   {
@@ -140,8 +167,17 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Nurse Practitioner, Psych/Mental Health",
-    "retrievedAt": "2026-12-01T07:25:37.469Z",
+    "retrievedAt": "2026-12-01T11:26:49.321Z",
     "sha256": "72a58c26c1aa3d50c7b777acd4d02c178881942215c8c91099b934bc7fd99e1f"
+  },
+  {
+    "npi": "1467898247",
+    "roleId": "d16-c92f2c2c3dfa9059f5e8a64c73cb4ce3",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:49.320Z",
+    "sha256": "adfdba3ec9cb3595522d795f1a92c7b6483841167ecf52607f5d7f3b468924eb"
   },
   {
     "npi": "1831977222",
@@ -149,7 +185,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Counselor, Professional",
-    "retrievedAt": "2026-12-01T07:25:37.491Z",
+    "retrievedAt": "2026-12-01T11:26:49.342Z",
     "sha256": "d0aeadf6eeefa897b1909a85dcaf4472231f5aa387302f1d8680abcc0f4789d7"
   },
   {
@@ -158,7 +194,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.527Z",
+    "retrievedAt": "2026-12-01T11:26:49.322Z",
     "sha256": "5be7b39ad5e27ccbced93e9238d8efa2c46e6a1732d2dcf15279e30022c634ae"
   },
   {
@@ -167,7 +203,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.822Z",
+    "retrievedAt": "2026-12-01T11:26:49.335Z",
     "sha256": "305d48022afbd8c97dc0df024957e979237cb7459de617a87d2dfcac5b6319a7"
   },
   {
@@ -176,8 +212,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.890Z",
+    "retrievedAt": "2026-12-01T11:26:49.315Z",
     "sha256": "58a5225f1f89dd30133f594a8e4b01a7e09a718d626377f22e1d01e77f3fea60"
+  },
+  {
+    "npi": "1598113615",
+    "roleId": "d16-defa7a0815376e1079bd2b00e016db24",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:49.602Z",
+    "sha256": "a4e486a888f1c7bfba05afb3f4df0c97e2a4708a002c0c1c3be4f811d1dc7385"
   },
   {
     "npi": "1437610433",
@@ -185,8 +230,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.889Z",
+    "retrievedAt": "2026-12-01T11:26:49.604Z",
     "sha256": "50eccb3785b81d053ad07047c8f9e78d9226b92c50278164e065b520d6eeec90"
+  },
+  {
+    "npi": "1972720761",
+    "roleId": "d16-e00a49620cc406208c165b608ad5c04b",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:49.624Z",
+    "sha256": "0d3ce9e769fc0834a62f81f754268dcb9115ffae1af3e4ae5327a12577d9b8cc"
   },
   {
     "npi": "1093821092",
@@ -194,7 +248,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.890Z",
+    "retrievedAt": "2026-12-01T11:26:49.603Z",
     "sha256": "2252f91af1452c94ee8a7b80cefd092dbbb3437755ac96a8a0f3f071ee97af30"
   },
   {
@@ -203,7 +257,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:37.876Z",
+    "retrievedAt": "2026-12-01T11:26:49.630Z",
     "sha256": "266cb428a995e48db0045182c1492252955e5b4167e2c77b340f6e921b47fa49"
   },
   {
@@ -212,8 +266,17 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Internal Medicine",
-    "retrievedAt": "2026-12-01T07:25:37.875Z",
+    "retrievedAt": "2026-12-01T11:26:49.613Z",
     "sha256": "bf21df5c9567e763c1480e284420ffdf3dee286a49a44d67ae727ef0486cc8b2"
+  },
+  {
+    "npi": "1336569599",
+    "roleId": "d16-fc13dec00d0edcca2ffca8ee773aba76",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:49.929Z",
+    "sha256": "a2fb39572190143bf0dbc507b94141c2f5cf07c5ff5211b781d80fc398c5ccbc"
   },
   {
     "npi": "1104926310",
@@ -221,7 +284,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.180Z",
+    "retrievedAt": "2026-12-01T11:26:49.922Z",
     "sha256": "59a44b20a2f30ae9f198b8084a445f958bc79ee5b6e56ee4a83464afea5b15ec"
   },
   {
@@ -230,7 +293,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:38.180Z",
+    "retrievedAt": "2026-12-01T11:26:49.895Z",
     "sha256": "dde9ba02d75c6bd014af2291ec700adbf943cda7100f2358010917c67c8b4d2a"
   },
   {
@@ -239,7 +302,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.246Z",
+    "retrievedAt": "2026-12-01T11:26:49.923Z",
     "sha256": "ebb93d19a60ff3ae93439ad9495f0177d45edb8f7a518ff511b67d99df076721"
   },
   {
@@ -248,7 +311,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.214Z",
+    "retrievedAt": "2026-12-01T11:26:49.924Z",
     "sha256": "ec836f7b0420dd33437863b3766f3ac0bdc7d0aad3a4d4dbce040a5dd8368ab6"
   },
   {
@@ -257,7 +320,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:38.247Z",
+    "retrievedAt": "2026-12-01T11:26:49.891Z",
     "sha256": "84184dd8433c13d42bdf4fb47ac51b5c21f6c9d176c233602a7d33b33e4fc801"
   },
   {
@@ -266,7 +329,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.169Z",
+    "retrievedAt": "2026-12-01T11:26:50.227Z",
     "sha256": "5f5cd5794c775cf19d886a4b0f08ee87c2bafaa1b60b7339e3d8635e5af765d3"
   },
   {
@@ -275,7 +338,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.566Z",
+    "retrievedAt": "2026-12-01T11:26:50.231Z",
     "sha256": "ed4592c436c7c862977c7653011be3235d6c40517d9c69e973f2f73755ba87e2"
   },
   {
@@ -284,7 +347,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.523Z",
+    "retrievedAt": "2026-12-01T11:26:50.232Z",
     "sha256": "99cbb3ec211b28cce42fb265f06a0249080e891b5fc7cf0f3a29560017b95bbb"
   },
   {
@@ -293,7 +356,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.524Z",
+    "retrievedAt": "2026-12-01T11:26:50.238Z",
     "sha256": "99f871adbc076175b4c2bb612c3d177ea2aac5bdf186b687ebf4b6dcec3f05a9"
   },
   {
@@ -302,7 +365,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.533Z",
+    "retrievedAt": "2026-12-01T11:26:50.232Z",
     "sha256": "959dc6d69590cb2c27261621f7696629b69714de3cf291f0de2d3cc59fecb761"
   },
   {
@@ -311,8 +374,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.593Z",
+    "retrievedAt": "2026-12-01T11:26:50.238Z",
     "sha256": "7fcf733435673377fd7ff389c0d608828653a7586e56cd16669b8614e3c526c5"
+  },
+  {
+    "npi": "1245850296",
+    "roleId": "d16-fc33a3b4b33b6915727b2765ba39e395",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:50.505Z",
+    "sha256": "e363376988546b949b1db9ba6e188a96b593eba2c15c8e1af3c46e56dc541878"
   },
   {
     "npi": "1518596329",
@@ -320,8 +392,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.524Z",
+    "retrievedAt": "2026-12-01T11:26:50.493Z",
     "sha256": "44b63db38d1c4849893daecce115f9fb74620639e424de3b3a5575502b61078c"
+  },
+  {
+    "npi": "1366828204",
+    "roleId": "d16-cd3cde935fb15bc4e29ed315d5c3ce78",
+    "nppes": "found",
+    "specialty": "other_mental_health",
+    "primaryTaxonomy": "Psychologist",
+    "retrievedAt": "2026-12-01T11:26:50.505Z",
+    "sha256": "15cdf0375966ffdbe8a6d8a93e5656b1264d818df4d9cfe3dfbcfbd95502f86e"
   },
   {
     "npi": "1568988574",
@@ -329,7 +410,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:38.959Z",
+    "retrievedAt": "2026-12-01T11:26:50.499Z",
     "sha256": "648b2a28548b5126ed11549332a73ac6cd44643f07e53311a0cf8320c628ed0b"
   },
   {
@@ -338,7 +419,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.961Z",
+    "retrievedAt": "2026-12-01T11:26:50.498Z",
     "sha256": "bfb5a8c54a2be5608ff4f749ddc3fbe2ead8f3ef817470e0ef44e15510be8538"
   },
   {
@@ -347,8 +428,17 @@
     "nppes": "not_found",
     "specialty": null,
     "primaryTaxonomy": null,
-    "retrievedAt": "2026-12-01T07:25:38.960Z",
+    "retrievedAt": "2026-12-01T11:26:50.526Z",
     "sha256": "d1d2693d18cee969861c1a7dc0b4023108b4a7567745f4a875ed0f8b0d8973ee"
+  },
+  {
+    "npi": "1376009126",
+    "roleId": "d16-e488f35818e5a18cfa2dac422da67353",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:50.784Z",
+    "sha256": "8d134a68d1d9323aaefc1e1ad35a64a91fe80e5546cdea90b14df7791a78fb18"
   },
   {
     "npi": "1023057890",
@@ -356,7 +446,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.966Z",
+    "retrievedAt": "2026-12-01T11:26:50.783Z",
     "sha256": "24dbf66d95b12065c3ad76dd7fee50bff0ccbf57ddda2546b0e6c79e6b343bec"
   },
   {
@@ -365,7 +455,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:38.958Z",
+    "retrievedAt": "2026-12-01T11:26:50.784Z",
     "sha256": "48547d34ad8b57df28eb4af7343e752555c2ef0440bef8bce0b7a1e2b8cd9c32"
   },
   {
@@ -374,7 +464,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:38.961Z",
+    "retrievedAt": "2026-12-01T11:26:50.793Z",
     "sha256": "e186ab0697dee06bb3c14202f9aaafb8054d70393f04c59475bb887bfbdbce82"
   },
   {
@@ -383,17 +473,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.249Z",
+    "retrievedAt": "2026-12-01T11:26:50.788Z",
     "sha256": "c8cf49350bf8fe6d309536aa2b8dbbe53a00a74b067a615d3bb34b88008eec3b"
   },
   {
     "npi": "1770043028",
-    "roleId": "d16-9a29498d64c0077638e3b25eec1a82d3",
+    "roleId": "d16-e9f2c99b0bb1ac58b398b374be3cf9a1",
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.306Z",
+    "retrievedAt": "2026-12-01T11:26:50.793Z",
     "sha256": "a0075213f0e78238b6b44ca049bdc59acacdfcd176045893dfc8f3af879b4a8b"
+  },
+  {
+    "npi": "1407069669",
+    "roleId": "d16-f02bccde593df289e74e0d4614613595",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:51.046Z",
+    "sha256": "24e4e0fe806fed3fb9d41781a2b0fcc72fe8eb8a9a1776661362a4c637de485b"
   },
   {
     "npi": "1568875193",
@@ -401,7 +500,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.307Z",
+    "retrievedAt": "2026-12-01T11:26:51.054Z",
     "sha256": "3fa3e83bf23ed407c5a799891f1d06ef08879b8f416e2a9ed15c0d4c01d8c2bd"
   },
   {
@@ -410,7 +509,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.307Z",
+    "retrievedAt": "2026-12-01T11:26:51.054Z",
     "sha256": "53899667e5180fb6323b09f14d19a5bbb978fd251f129d349e19a3387d5a837e"
   },
   {
@@ -419,7 +518,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:39.265Z",
+    "retrievedAt": "2026-12-01T11:26:51.076Z",
     "sha256": "cc86acf535eb302c63cda0993a9e1a42e14307a487d7d1aaeadf47f247d31a02"
   },
   {
@@ -428,7 +527,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.297Z",
+    "retrievedAt": "2026-12-01T11:26:51.050Z",
     "sha256": "975aa31f59b654297f9c44b6f3bc7b16ddaf72f8edda1a9e0ed7cf8b0a3acdbe"
   },
   {
@@ -437,7 +536,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.623Z",
+    "retrievedAt": "2026-12-01T11:26:51.078Z",
     "sha256": "b721e222af86f93d0e8a5ada145b0917ab1574ddd7b22412b2237253bf1e794d"
   },
   {
@@ -446,7 +545,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Preventive Medicine, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:39.611Z",
+    "retrievedAt": "2026-12-01T11:26:51.337Z",
     "sha256": "d24f7ab3016ba6e0fa7c3f702754807091cb9ca5e3f073160a95b2e0791f49e9"
   },
   {
@@ -455,7 +554,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:39.624Z",
+    "retrievedAt": "2026-12-01T11:26:51.357Z",
     "sha256": "da2946451709da553d8cbf499eb5555702b50269ffb69f5c5af7c849783cbbe0"
   },
   {
@@ -464,7 +563,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.607Z",
+    "retrievedAt": "2026-12-01T11:26:51.338Z",
     "sha256": "5fa0e458ec9cef3c51a9d1cf5d2c825ee4d6a25e0ae3f1fd84c6e2cc4bacddd8"
   },
   {
@@ -473,7 +572,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.611Z",
+    "retrievedAt": "2026-12-01T11:26:51.357Z",
     "sha256": "050e7b04c375237feeba9eef406489120f5ec9fed6ffe62fefed656cd61841df"
   },
   {
@@ -482,7 +581,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.616Z",
+    "retrievedAt": "2026-12-01T11:26:51.338Z",
     "sha256": "6387453090e61eaa4a43454beb23c0da85bfcfc6883f61655e71c70f70652c10"
   },
   {
@@ -491,7 +590,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.906Z",
+    "retrievedAt": "2026-12-01T11:26:51.358Z",
     "sha256": "7e385cf618e75c37f3b3e7dd71a2a1ffefa6d5b59ccc81b3b3b919161b62abe1"
   },
   {
@@ -500,7 +599,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.911Z",
+    "retrievedAt": "2026-12-01T11:26:51.619Z",
     "sha256": "dbdd9d240f78b1acb9f210baef083ae2dc250bbd09740e79797068fbaf83f87e"
   },
   {
@@ -509,7 +608,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.908Z",
+    "retrievedAt": "2026-12-01T11:26:51.610Z",
     "sha256": "b25d3cba3a98f6e93edae4cceb3b9eb5d2fc8612bed4d36e4083bdf467b173e4"
   },
   {
@@ -518,7 +617,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.918Z",
+    "retrievedAt": "2026-12-01T11:26:51.624Z",
     "sha256": "4f6cd8092da8e9ae3e89fad8985bcff3404d4441d1a68262983eb4d9ec5b4d4c"
   },
   {
@@ -527,7 +626,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.919Z",
+    "retrievedAt": "2026-12-01T11:26:51.610Z",
     "sha256": "4cb8c8a425694d5c2d904d9e35ad868733fb4310a67f54d82962042d8476641d"
   },
   {
@@ -536,7 +635,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:39.907Z",
+    "retrievedAt": "2026-12-01T11:26:51.633Z",
     "sha256": "6709308de4771a030c820e22646a1b568206bcf8c5635dbca66b3d5a1e52b8ca"
   },
   {
@@ -545,7 +644,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:40.240Z",
+    "retrievedAt": "2026-12-01T11:26:51.611Z",
     "sha256": "849e302411edc09fd95eaee1b2cb8c9e226a3962c281b1143649703faa2489a5"
   },
   {
@@ -554,7 +653,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.256Z",
+    "retrievedAt": "2026-12-01T11:26:51.885Z",
     "sha256": "f77516d1f8652982e9aa942b3b2d39c86f871d594dd402099648b7243f2dbdc0"
   },
   {
@@ -563,7 +662,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.240Z",
+    "retrievedAt": "2026-12-01T11:26:51.898Z",
     "sha256": "854be1d99b7f8ff0c04a3cf2013ba37f2b47fcdcc43b690b3fa52a952e69b3b3"
   },
   {
@@ -572,7 +671,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:40.251Z",
+    "retrievedAt": "2026-12-01T11:26:51.882Z",
     "sha256": "e5245e522005714aa35001ddd10bc55046cc230bd17a0f46f09f648f2927bc9f"
   },
   {
@@ -581,7 +680,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.241Z",
+    "retrievedAt": "2026-12-01T11:26:51.906Z",
     "sha256": "dacc8c0f908a155a1a55fd19a63706e5ced18f14a215a3be1e42f37bc6c50e00"
   },
   {
@@ -590,7 +689,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.251Z",
+    "retrievedAt": "2026-12-01T11:26:51.907Z",
     "sha256": "c61d8c27fc40eb51d950848b9cfc149b9c945213181ea1650e42fb74ac17dcf6"
   },
   {
@@ -599,7 +698,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.533Z",
+    "retrievedAt": "2026-12-01T11:26:51.885Z",
     "sha256": "17089eaeb54c09a885e054425716f4c62372f5a623dbdd64d161511ca8665271"
   },
   {
@@ -608,7 +707,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.529Z",
+    "retrievedAt": "2026-12-01T11:26:52.162Z",
     "sha256": "89abf0be8b5f3b255381f1bc392dc62bf2aede8cc18ae2f3bd98cfd91d9b7322"
   },
   {
@@ -617,7 +716,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.533Z",
+    "retrievedAt": "2026-12-01T11:26:52.174Z",
     "sha256": "a806afa160a5468952964118e6c935702a6e9dfe74b03b8e18cfbe683ef638e3"
   },
   {
@@ -626,7 +725,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.577Z",
+    "retrievedAt": "2026-12-01T11:26:52.173Z",
     "sha256": "eea745115270545799a5711af5ede5590cc8e588108b0d453f8df198a57d5100"
   },
   {
@@ -635,7 +734,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.539Z",
+    "retrievedAt": "2026-12-01T11:26:52.178Z",
     "sha256": "2cf8213da697a2790c9ee76fd3806ce230c53285262505b7137fddc1c1a956ef"
   },
   {
@@ -644,8 +743,35 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:40.582Z",
+    "retrievedAt": "2026-12-01T11:26:52.174Z",
     "sha256": "e1d23c9d67f7dba133bdebf43b0304f37e225fc6c04d3b05dc1257df0c77d902"
+  },
+  {
+    "npi": "1255787552",
+    "roleId": "d16-e49c5d001a36b014fcbebe97814d5b94",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:52.194Z",
+    "sha256": "0c9ed6e099d3a1915a2f80660a2000e82d6d7a5916a78e6ab192c009cb99a466"
+  },
+  {
+    "npi": "1184803116",
+    "roleId": "d16-d6549ad7dd2446d37df4e3413272bde3",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:52.458Z",
+    "sha256": "91ab90e34031f344024f797995c9775530f40271de3a09ea1d7d319bb816227d"
+  },
+  {
+    "npi": "1720174212",
+    "roleId": "d16-cb00f1bff94ebaecde68f0ca276eef5f",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:52.441Z",
+    "sha256": "4c315c87784ac4b64fb83ff596105b718351f49a4cc49c574f9f90e50590695f"
   },
   {
     "npi": "1124291885",
@@ -653,7 +779,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.860Z",
+    "retrievedAt": "2026-12-01T11:26:52.457Z",
     "sha256": "6d0fa0f0c64469c9469ddae189f00e0e7d5a58813e7751e5f52e64eeff899258"
   },
   {
@@ -662,7 +788,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.859Z",
+    "retrievedAt": "2026-12-01T11:26:52.446Z",
     "sha256": "93ab0f4fa9fe248096c0497624b8c5838bc29d03f3ec100adbadbf12e76597c7"
   },
   {
@@ -671,7 +797,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.855Z",
+    "retrievedAt": "2026-12-01T11:26:52.450Z",
     "sha256": "3054e012eeb20aedd4529d3e6f7cd41a8396b06bd4b1f52bb818cae66b0a0f96"
   },
   {
@@ -680,8 +806,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychosomatic Medicine",
-    "retrievedAt": "2026-12-01T07:25:40.855Z",
+    "retrievedAt": "2026-12-01T11:26:52.457Z",
     "sha256": "417ffb50fb3c3dea35ed2f78708f4570d75075269e8c1b8d9ba0482272bdd329"
+  },
+  {
+    "npi": "1972722643",
+    "roleId": "d16-ff87f516a12648a99e235da16fac0f67",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:52.720Z",
+    "sha256": "242aafdb679528c3624a61450660a4e2ceb52a5a9c046939b0c257009ab85284"
   },
   {
     "npi": "1164671038",
@@ -689,7 +824,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.865Z",
+    "retrievedAt": "2026-12-01T11:26:52.731Z",
     "sha256": "46aa98e92b74e7cc913c7708b6a684c78202fb0c89203aadb8d93b2802486edd"
   },
   {
@@ -698,7 +833,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:40.854Z",
+    "retrievedAt": "2026-12-01T11:26:52.720Z",
     "sha256": "3227aa35bbd0ddda88bc95014aa9cd1fef232b74f64a6f17fe02bce00f1bc0a9"
   },
   {
@@ -707,8 +842,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.177Z",
+    "retrievedAt": "2026-12-01T11:26:52.731Z",
     "sha256": "2f63a9e1b57e03385d8af538147b4e11348192154965a4d8c845db4e9789112b"
+  },
+  {
+    "npi": "1952311565",
+    "roleId": "d16-c0e229ece8080cd24e63941cee35b4e3",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:52.719Z",
+    "sha256": "d86126562e195b40a873fed1a408e7634efc961ef19bac5d8729e76cc2639968"
+  },
+  {
+    "npi": "1457932618",
+    "roleId": "d16-bc11d8a2f6567c30fb707692b53682d1",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:52.745Z",
+    "sha256": "310f5d529da35421a3cef2361523ab1f216b54560f1e90998fe9d20078f0b767"
   },
   {
     "npi": "1841777935",
@@ -716,7 +869,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:41.159Z",
+    "retrievedAt": "2026-12-01T11:26:53.018Z",
     "sha256": "74d8ec3072e2493daa807a410aa5dae0842f4231a5c384977bdb3f130bb02c68"
   },
   {
@@ -725,7 +878,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.159Z",
+    "retrievedAt": "2026-12-01T11:26:53.012Z",
     "sha256": "50ac17816dd470a269eb798e5e330f7c47b0dd972dc321ad24ca0994e405c956"
   },
   {
@@ -734,8 +887,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.158Z",
+    "retrievedAt": "2026-12-01T11:26:53.008Z",
     "sha256": "3233af64dd3abe027c1889e3fba60b37dfd6126db87775cbbb3c3aefcf6cde34"
+  },
+  {
+    "npi": "1912345562",
+    "roleId": "d16-c38702dfdc4deb7a31b1065740a1cc92",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:53.007Z",
+    "sha256": "fab1d226bd6155d26a2d411625ed4d2ff36e0646aa8f98c8b7e179e9860b2b33"
   },
   {
     "npi": "1235517913",
@@ -743,7 +905,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.179Z",
+    "retrievedAt": "2026-12-01T11:26:53.007Z",
     "sha256": "28715056d8579a19f7a2bb3cb286f9bf9adbf6ca74f454f67819e8bf42220ccb"
   },
   {
@@ -752,7 +914,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.178Z",
+    "retrievedAt": "2026-12-01T11:26:53.008Z",
     "sha256": "0a6128395426cf9d2ff5d753ec0906225e52c56027b2d5c5b36db459361ab17e"
   },
   {
@@ -761,8 +923,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.462Z",
+    "retrievedAt": "2026-12-01T11:26:53.287Z",
     "sha256": "488c75fa8cd9d5f137f4c764c5f1ef5a7ae4bfcb057078e2c15c42b883196421"
+  },
+  {
+    "npi": "1548359946",
+    "roleId": "d16-c5e4fd802d5eafb2a8e93b7170b1455e",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:53.280Z",
+    "sha256": "94058be11d8939b69a8b13ee497045a86f5eb57d118bd93b534af416f03308d2"
   },
   {
     "npi": "1043326333",
@@ -770,7 +941,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.480Z",
+    "retrievedAt": "2026-12-01T11:26:53.281Z",
     "sha256": "359c32381681496b548ee51b938bfaacddb9ca69c14ff9a7f29e67f9210e888d"
   },
   {
@@ -779,7 +950,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.458Z",
+    "retrievedAt": "2026-12-01T11:26:53.300Z",
     "sha256": "9f6e23bb99a9b3e53b2492bfe35f70f78e012c69851e5e56349a973725ab08ab"
   },
   {
@@ -788,8 +959,26 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Internal Medicine",
-    "retrievedAt": "2026-12-01T07:25:41.458Z",
+    "retrievedAt": "2026-12-01T11:26:53.288Z",
     "sha256": "634137221842b14479ec85777c91e274f3e3a7f906c40797de88466967b52e1f"
+  },
+  {
+    "npi": "1578641825",
+    "roleId": "d16-cf4db029da6339712851cd36b6b644d2",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:53.304Z",
+    "sha256": "bd54460a2c1780045926e3e31445d16c4fea623b24f65a609985e5c6c6bb5cec"
+  },
+  {
+    "npi": "1821481987",
+    "roleId": "d16-e179834c4c2c60e599592c152c8b3eab",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:53.581Z",
+    "sha256": "a5f81742129560a942c9c539be857351e59b7b5f2d4c126b648f1f1a0f80556c"
   },
   {
     "npi": "1780672964",
@@ -797,8 +986,17 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Internal Medicine",
-    "retrievedAt": "2026-12-01T07:25:41.457Z",
+    "retrievedAt": "2026-12-01T11:26:53.569Z",
     "sha256": "ca7420d39e406d1afe8da16a3e07f2891e8d700dd3aa98bd8c77b495bfd3f562"
+  },
+  {
+    "npi": "1841468741",
+    "roleId": "d16-e8e6f498ca548dc0856972ede60b21d8",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:53.569Z",
+    "sha256": "93060a06cfb1a27ac9f26eac82e61faece706092a4ab528994e7b70549461488"
   },
   {
     "npi": "1427547819",
@@ -806,7 +1004,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.481Z",
+    "retrievedAt": "2026-12-01T11:26:53.581Z",
     "sha256": "75b410637c6f0464b7531a3e9f3a9ee076a11a229e9c67d34a1535c95e3d52a6"
   },
   {
@@ -815,7 +1013,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.790Z",
+    "retrievedAt": "2026-12-01T11:26:53.570Z",
     "sha256": "2c1d4fe0fffb165bcde5c6d4c4fc49f55c8dbcf146a2ef89a3262472a8af6a85"
   },
   {
@@ -824,7 +1022,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.799Z",
+    "retrievedAt": "2026-12-01T11:26:53.577Z",
     "sha256": "3e42381f68abf439a40eb75f65f459d71455b4a022a69a87629c6b07d6d9819d"
   },
   {
@@ -833,7 +1031,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.783Z",
+    "retrievedAt": "2026-12-01T11:26:53.859Z",
     "sha256": "8abd3782510a752a6045bf76b8a90854f575dd3c7808bf1704cc6c1c7c35b993"
   },
   {
@@ -842,7 +1040,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.799Z",
+    "retrievedAt": "2026-12-01T11:26:53.861Z",
     "sha256": "c9b0356fe885b3ac5b8cfc13134b6bc6543c0cc5b6c220ae7d4560d465f0fbf3"
   },
   {
@@ -851,16 +1049,16 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:41.778Z",
+    "retrievedAt": "2026-12-01T11:26:53.849Z",
     "sha256": "4cc1c00c1bbec83a8b1525d5b4a52173d7d6450aa771c3fe63c20c1d4e5d9e9d"
   },
   {
     "npi": "1063529485",
-    "roleId": "d16-3d8c09c886d574d3b3eb968234a89f7f",
+    "roleId": "d16-f6bd2a8912f4e8344023eeb47d201d7c",
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:41.782Z",
+    "retrievedAt": "2026-12-01T11:26:53.861Z",
     "sha256": "031a4c81202834dffd547489927288f2c4c78b4d3d8f5fb39142eb834586b8ba"
   },
   {
@@ -869,7 +1067,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.096Z",
+    "retrievedAt": "2026-12-01T11:26:53.891Z",
     "sha256": "2287ebd1f1675581a6d1b8bababf46b8fe99afe5f4bf99608fa0ba02692bec41"
   },
   {
@@ -878,7 +1076,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.101Z",
+    "retrievedAt": "2026-12-01T11:26:53.882Z",
     "sha256": "4b8385df7484430a0faa3a57fa89eedb7f2e415250817c796cbb5893506abd9f"
   },
   {
@@ -887,7 +1085,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:42.091Z",
+    "retrievedAt": "2026-12-01T11:26:54.171Z",
     "sha256": "25ce1bff79a87106434f30e04f2bce2a6549eb6b5f170c610b392b4fb4940aaa"
   },
   {
@@ -896,7 +1094,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.087Z",
+    "retrievedAt": "2026-12-01T11:26:54.170Z",
     "sha256": "799a81cd0cb3fd6d73097bb002d48f71a67f9b1aba25dc3c5d0ead4730347512"
   },
   {
@@ -905,7 +1103,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.107Z",
+    "retrievedAt": "2026-12-01T11:26:54.169Z",
     "sha256": "cf19962164c602b8615744e4c3a511959e242b706673ca585d8718bfc8184a84"
   },
   {
@@ -914,7 +1112,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.096Z",
+    "retrievedAt": "2026-12-01T11:26:54.178Z",
     "sha256": "e364d93a2f081fc8ee4f244c27c3795e474c5d335f4f6c88e8d38f36f49d6728"
   },
   {
@@ -923,7 +1121,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.385Z",
+    "retrievedAt": "2026-12-01T11:26:54.188Z",
     "sha256": "80e25f7c0497142b3fe72448f94876612da310bb7bb3689a126ebb52b1a7584c"
   },
   {
@@ -932,7 +1130,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.395Z",
+    "retrievedAt": "2026-12-01T11:26:54.171Z",
     "sha256": "ea84d94b2fc9dee414a2db3ac0df46801421a140ab0b1efa08febe10ed4d7b32"
   },
   {
@@ -941,7 +1139,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.384Z",
+    "retrievedAt": "2026-12-01T11:26:54.467Z",
     "sha256": "95ba69da01cba6d29f4797c91214967190dc3a35169998ee4af3fa912d6e91a2"
   },
   {
@@ -950,7 +1148,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Pediatrics",
-    "retrievedAt": "2026-12-01T07:25:42.379Z",
+    "retrievedAt": "2026-12-01T11:26:54.456Z",
     "sha256": "40ab6161d094d32d40949500615002388753b623a7a0097703938d68d2ad8589"
   },
   {
@@ -959,7 +1157,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.391Z",
+    "retrievedAt": "2026-12-01T11:26:54.471Z",
     "sha256": "15e9f1f15cb1644cf6485ee1b3fdb12be6a42d08d200504b65c125bd627c3b2b"
   },
   {
@@ -968,7 +1166,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Internal Medicine",
-    "retrievedAt": "2026-12-01T07:25:42.391Z",
+    "retrievedAt": "2026-12-01T11:26:54.446Z",
     "sha256": "7ebb3b9a96e135e53bda65e419df3b0568a4fa1e6669bcafa03e2df8e9b3f1f5"
   },
   {
@@ -977,8 +1175,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.683Z",
+    "retrievedAt": "2026-12-01T11:26:54.456Z",
     "sha256": "6ddfcf9feb994c4720d23952b2dcaa2c26edaae34a258ca14429e67e381d1037"
+  },
+  {
+    "npi": "1922016294",
+    "roleId": "d16-b73b8eb6638cb3ebba02eccb2e9fdecb",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:54.451Z",
+    "sha256": "5cea0b56e9c2a64f376d7cd74f96a138427cbd3fa9611cbf086d4e6c9faeb409"
   },
   {
     "npi": "1497847149",
@@ -986,7 +1193,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.699Z",
+    "retrievedAt": "2026-12-01T11:26:54.743Z",
     "sha256": "4805e818deb1abe20686d648dffdd6293c99880a8a9d36322e3a858e1c588e7c"
   },
   {
@@ -995,8 +1202,17 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Family Medicine",
-    "retrievedAt": "2026-12-01T07:25:42.689Z",
+    "retrievedAt": "2026-12-01T11:26:54.734Z",
     "sha256": "1c03cced61f6dc03a7c463f386c4282774132918cf6951c46394a82e143c78c6"
+  },
+  {
+    "npi": "1356875736",
+    "roleId": "d16-ba49cc73c039cf2b6921830ce82cf515",
+    "nppes": "found",
+    "specialty": "other_mental_health",
+    "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
+    "retrievedAt": "2026-12-01T11:26:54.733Z",
+    "sha256": "13730af9c2ee89a2c1cea83824119332cae28c40ad90ebc2a8d5556e6c7b86bf"
   },
   {
     "npi": "1215184726",
@@ -1004,7 +1220,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.688Z",
+    "retrievedAt": "2026-12-01T11:26:54.746Z",
     "sha256": "b55a0595a5e274148d9000c8d17e79a375a4043d46ab9b580b4fa333e2312f50"
   },
   {
@@ -1013,7 +1229,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.706Z",
+    "retrievedAt": "2026-12-01T11:26:54.743Z",
     "sha256": "cdd6072825b3d4e3d92ecca70094f5f0543b693d35f9c968fcc84d93dbde33de"
   },
   {
@@ -1022,8 +1238,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.699Z",
+    "retrievedAt": "2026-12-01T11:26:54.734Z",
     "sha256": "a4b85b54bbb8ee42e046f932dbf30889d5c71e04eb9672ec88c6d7b6e680df06"
+  },
+  {
+    "npi": "1124605209",
+    "roleId": "d16-e0cd474dc6b1cd02444ea6ce8bb065bf",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:55.017Z",
+    "sha256": "b7e4be180b7ba28728afabc4459acb8a5d7e81769c6f1867d2886daf4ea6ab60"
   },
   {
     "npi": "1033371299",
@@ -1031,7 +1256,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Internal Medicine, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:43.003Z",
+    "retrievedAt": "2026-12-01T11:26:55.027Z",
     "sha256": "5ef435247f2be9468d03eacd370be729864ade2b9bb137b4851dad5d66d0b35b"
   },
   {
@@ -1040,8 +1265,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.993Z",
+    "retrievedAt": "2026-12-01T11:26:55.021Z",
     "sha256": "6aae6a1bafb12640c9d290ab25698a809e78b5dba58ce4cec224194f6522b2a1"
+  },
+  {
+    "npi": "1033772835",
+    "roleId": "d16-ee1c1cf07e67199bee44c3bb3854a457",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:55.040Z",
+    "sha256": "700803e7c37e10a21c134e373c8d780a57dcde3e3a3b6eba80456f684d38480c"
   },
   {
     "npi": "1992711071",
@@ -1049,7 +1283,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.010Z",
+    "retrievedAt": "2026-12-01T11:26:55.022Z",
     "sha256": "00c49fa3df2ac7bb9c3da9a94646d28ee9e8dac2816b347b78073a4ee1c76ed1"
   },
   {
@@ -1058,7 +1292,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.004Z",
+    "retrievedAt": "2026-12-01T11:26:55.040Z",
     "sha256": "a324cda99b0a37def9473f23134d535b8dc73b438102a04dde3e8903a98045c5"
   },
   {
@@ -1067,7 +1301,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:42.997Z",
+    "retrievedAt": "2026-12-01T11:26:55.300Z",
     "sha256": "e38d213a320bdaf52bf811dc193b264e048c5b26804a391e73c34e4517329341"
   },
   {
@@ -1076,7 +1310,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:43.010Z",
+    "retrievedAt": "2026-12-01T11:26:55.309Z",
     "sha256": "ac0d236aff9a75d9dec86b142afafa4071a48acee7ef5889b416639daa3d13cf"
   },
   {
@@ -1085,7 +1319,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.301Z",
+    "retrievedAt": "2026-12-01T11:26:55.320Z",
     "sha256": "1a803c51a70aede46749b6d5a21b9395a0eb3b6de6c69728195d1061d53e4e74"
   },
   {
@@ -1094,7 +1328,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.317Z",
+    "retrievedAt": "2026-12-01T11:26:55.304Z",
     "sha256": "e2c5f9cd5332f87f4c45fbc0bbf0cc1c29a648f95345a4368e04dea96026d6d1"
   },
   {
@@ -1103,7 +1337,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.307Z",
+    "retrievedAt": "2026-12-01T11:26:55.321Z",
     "sha256": "72668ca727b86da09180e5f37af27b4bfa7c3dd3c14a791f4627a09a704f726a"
   },
   {
@@ -1112,7 +1346,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.312Z",
+    "retrievedAt": "2026-12-01T11:26:55.305Z",
     "sha256": "4058ed6b6e127612165558f60bd4555c5283e62f6930177ba73c9fc26e729900"
   },
   {
@@ -1121,7 +1355,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.312Z",
+    "retrievedAt": "2026-12-01T11:26:55.580Z",
     "sha256": "6831fea5016697fa8e03abb3dd4328ccabf3d15f3ce60addddb02b7caf8abf72"
   },
   {
@@ -1130,7 +1364,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.317Z",
+    "retrievedAt": "2026-12-01T11:26:55.598Z",
     "sha256": "23a57054cdeaaae1bf56353762cc9966b75a601ba79c8042e92f0762e17fef5c"
   },
   {
@@ -1139,7 +1373,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.621Z",
+    "retrievedAt": "2026-12-01T11:26:55.598Z",
     "sha256": "a443b9d224bdd990724fb95b30d62f0537cb81eed162099780c617253d7bcb21"
   },
   {
@@ -1148,7 +1382,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.609Z",
+    "retrievedAt": "2026-12-01T11:26:55.585Z",
     "sha256": "73ced50df0cefc331b47e9f6a0f207eb6e267511f6fa4ec45e61c29fd918c1f5"
   },
   {
@@ -1157,7 +1391,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:43.608Z",
+    "retrievedAt": "2026-12-01T11:26:55.586Z",
     "sha256": "fee6105d6d3dce76524e8abcdbcbc1677486263d9ebabcc6589922757f22fef2"
   },
   {
@@ -1166,16 +1400,16 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:43.608Z",
+    "retrievedAt": "2026-12-01T11:26:55.581Z",
     "sha256": "97d436c80829321254a63fdec6986698370fa142ee0d23b7a072d57dd318e26e"
   },
   {
     "npi": "1235510405",
-    "roleId": "d16-13d2976d70107ac93113e5bc36919e50",
+    "roleId": "d16-e8c3826a60cd3543120233249b9e12e5",
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.616Z",
+    "retrievedAt": "2026-12-01T11:26:55.879Z",
     "sha256": "fac1222b5ea43334e931355cf9a776d17a0e4bfb6b20d80ec931075d91297b89"
   },
   {
@@ -1184,7 +1418,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.607Z",
+    "retrievedAt": "2026-12-01T11:26:55.879Z",
     "sha256": "aa174aa6be7a935d6c073ef1359ebdd2ff0322289ebc01468b9be56c8e6e92d5"
   },
   {
@@ -1193,7 +1427,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Internal Medicine",
-    "retrievedAt": "2026-12-01T07:25:43.927Z",
+    "retrievedAt": "2026-12-01T11:26:55.881Z",
     "sha256": "b4fe898e580a231e0d14cde674e11f424872ab1436da9d37403157bc3563e895"
   },
   {
@@ -1202,7 +1436,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
-    "retrievedAt": "2026-12-01T07:25:43.916Z",
+    "retrievedAt": "2026-12-01T11:26:55.880Z",
     "sha256": "55cb29da3796ba248fffc3a2879375d7c184b0ad0a760d423db98e726110bdf5"
   },
   {
@@ -1211,7 +1445,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Family Medicine",
-    "retrievedAt": "2026-12-01T07:25:43.917Z",
+    "retrievedAt": "2026-12-01T11:26:55.880Z",
     "sha256": "c2563b1676d9ab7cef3a083a90c25c4d3bb766075e347174b8051c9f84931b21"
   },
   {
@@ -1220,7 +1454,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.908Z",
+    "retrievedAt": "2026-12-01T11:26:55.879Z",
     "sha256": "8b28db1973d8cf0ccb261f5c2c5a84640d9c14659d9152d2269ac7e3fff524ae"
   },
   {
@@ -1229,7 +1463,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.907Z",
+    "retrievedAt": "2026-12-01T11:26:56.142Z",
     "sha256": "331735482dd281c846cf2a58fd0646537d44c13fa56e61faa325e4ea7679aa97"
   },
   {
@@ -1238,7 +1472,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:43.908Z",
+    "retrievedAt": "2026-12-01T11:26:56.136Z",
     "sha256": "42355cfaebf60d2a4fa75f9848e2f5bc6b09bb9ee561968f5a38b597b9cd260e"
   },
   {
@@ -1247,7 +1481,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.199Z",
+    "retrievedAt": "2026-12-01T11:26:56.137Z",
     "sha256": "1b7d52db1da36c9351e61955cd7547641e85c54c112d6bebe39e583d970db156"
   },
   {
@@ -1256,7 +1490,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.210Z",
+    "retrievedAt": "2026-12-01T11:26:56.141Z",
     "sha256": "86b31d131c3722a2734822e79518c493dff3d4f6e402f2ff0cae3c21df6b25b0"
   },
   {
@@ -1265,7 +1499,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Pediatrics",
-    "retrievedAt": "2026-12-01T07:25:44.211Z",
+    "retrievedAt": "2026-12-01T11:26:56.152Z",
     "sha256": "92ead7fd7fc965bc8cb3d60a60d75f9149b2cf50bbf884d449925877c25ecea4"
   },
   {
@@ -1274,7 +1508,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.200Z",
+    "retrievedAt": "2026-12-01T11:26:56.137Z",
     "sha256": "1c69407ace63592d61434e9b238ce17205611114f6c00a86cf0c7a5547ee05e0"
   },
   {
@@ -1283,8 +1517,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.211Z",
+    "retrievedAt": "2026-12-01T11:26:56.440Z",
     "sha256": "671a17fd3e90792b6669d9141b83e3bcd0e65de30dad85e263ebbfae104d845d"
+  },
+  {
+    "npi": "1265124788",
+    "roleId": "d16-dbd779c75367b8ef2cad2b0805f65a2c",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:26:56.428Z",
+    "sha256": "e61b12b08b8ef6490ee0d352afb0b4c8ea06240db4c36965fb0f065e92d02976"
+  },
+  {
+    "npi": "1437893278",
+    "roleId": "d16-be7d82fa818fde6d18cf3677012ec383",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:26:56.435Z",
+    "sha256": "237400b33c4a9ecf1678fb90530467b2c98b1a0dcecd0421787a0b9e1447f983"
   },
   {
     "npi": "1831129220",
@@ -1292,8 +1544,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.200Z",
+    "retrievedAt": "2026-12-01T11:26:56.424Z",
     "sha256": "22a25e0a0a4bc29ae9766b0dc792d4874f428283f6179b34d4c4e9901e69cfdd"
+  },
+  {
+    "npi": "1457913279",
+    "roleId": "d16-c0f1089317f25805cc297804e3469659",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:56.439Z",
+    "sha256": "a808ed046e9f546296944768fb595ebebe3ea67434aafc7018cddd5c23faac6e"
   },
   {
     "npi": "1669095733",
@@ -1301,8 +1562,17 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:44.492Z",
+    "retrievedAt": "2026-12-01T11:26:56.429Z",
     "sha256": "e0a233d3e4bad8dd40bc467964affc8b531ccbaa692a05c94134bccd449bbfb1"
+  },
+  {
+    "npi": "1902111388",
+    "roleId": "d16-d457744ae09d63b4b0aab15530caa7e1",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:56.691Z",
+    "sha256": "22ff83e9489857606f2a460cbd28d698bb5f1fdd12d891ad63eb3cd9777276e1"
   },
   {
     "npi": "1750422945",
@@ -1310,7 +1580,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Forensic Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.493Z",
+    "retrievedAt": "2026-12-01T11:26:56.687Z",
     "sha256": "96e7860777621c7c776d161eac07991a6432241f759836195f3fcf4ad250e2be"
   },
   {
@@ -1319,7 +1589,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.483Z",
+    "retrievedAt": "2026-12-01T11:26:56.709Z",
     "sha256": "1cf6996ccec6be90e6ca90cb5e2ad89be44b4fffbb63ed0067bd74e44961e570"
   },
   {
@@ -1328,8 +1598,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.482Z",
+    "retrievedAt": "2026-12-01T11:26:56.692Z",
     "sha256": "e1b950a3792c989766243dc609f934f6981623f1fd19d2392ee8d623746dfb44"
+  },
+  {
+    "npi": "1962428235",
+    "roleId": "d16-c396976d14ad4b0241529225be05b52e",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:56.708Z",
+    "sha256": "d9129f072fc99481da4f828445d18413f93e8513e4751f54975d96f27c37a347"
   },
   {
     "npi": "1699723205",
@@ -1337,7 +1616,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:44.765Z",
+    "retrievedAt": "2026-12-01T11:26:56.709Z",
     "sha256": "ef1e283617070dcf2108160f70d39875ebed56250031bf69ec0955f2fba5c4d0"
   },
   {
@@ -1346,7 +1625,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Family Medicine",
-    "retrievedAt": "2026-12-01T07:25:44.483Z",
+    "retrievedAt": "2026-12-01T11:26:56.997Z",
     "sha256": "1854e1062bf98040fefb66bbac667d2cc973d9f495e716ffe6fe6b0c1e3f8a2a"
   },
   {
@@ -1355,7 +1634,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.049Z",
+    "retrievedAt": "2026-12-01T11:26:56.997Z",
     "sha256": "a7ed230e1444a49c0e0738b71b092128a3201d119c926e57cf7710556f2cd6fa"
   },
   {
@@ -1364,7 +1643,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:45.048Z",
+    "retrievedAt": "2026-12-01T11:26:56.970Z",
     "sha256": "a5608d008cb9eecb801a95a1af960de38231a44ec74bd9381c869f0cd112d14c"
   },
   {
@@ -1373,7 +1652,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.050Z",
+    "retrievedAt": "2026-12-01T11:26:56.974Z",
     "sha256": "8ab6a852e1467c72e24ae511f1e78160f8c74cdf5cb47e4d6fef415f1ef857ae"
   },
   {
@@ -1382,7 +1661,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:45.037Z",
+    "retrievedAt": "2026-12-01T11:26:56.969Z",
     "sha256": "9d6bbec0fa92fcf930b9af8da456b1e36714c31bad838a35bc73afd7ac7e6ebf"
   },
   {
@@ -1391,7 +1670,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.049Z",
+    "retrievedAt": "2026-12-01T11:26:56.997Z",
     "sha256": "0810f869a7cf056ab0548b7a5d83ef8de4223087bb78a0fde9d5d0f32d41b1a9"
   },
   {
@@ -1400,7 +1679,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychologist, Clinical Child & Adolescent",
-    "retrievedAt": "2026-12-01T07:25:45.048Z",
+    "retrievedAt": "2026-12-01T11:26:57.277Z",
     "sha256": "7dc35375012b9ef764f4e7c268eacfbe89337eedad9793db25d5c9d085314c82"
   },
   {
@@ -1409,7 +1688,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.330Z",
+    "retrievedAt": "2026-12-01T11:26:57.274Z",
     "sha256": "5eeb34c1d501fe49306d59e00c2af6538388aaf91135208db71bb214dcac0424"
   },
   {
@@ -1418,7 +1697,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Internal Medicine, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:45.341Z",
+    "retrievedAt": "2026-12-01T11:26:57.268Z",
     "sha256": "4110f4e7f85b6b8d90f553829279f9e34cb41c5e4c5a469e10f8561edf1d45c4"
   },
   {
@@ -1427,7 +1706,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.331Z",
+    "retrievedAt": "2026-12-01T11:26:57.269Z",
     "sha256": "ea6c32df61a3a6285f8019e8b48e3486d6c55dbd55ab8fb45664cc20c96f8d6d"
   },
   {
@@ -1436,7 +1715,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.340Z",
+    "retrievedAt": "2026-12-01T11:26:57.261Z",
     "sha256": "406b31fb3c9c71a52f12d763848bc6fcb15566ec0371061179681c6eb13bb356"
   },
   {
@@ -1445,7 +1724,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physical Medicine & Rehabilitation",
-    "retrievedAt": "2026-12-01T07:25:45.331Z",
+    "retrievedAt": "2026-12-01T11:26:57.276Z",
     "sha256": "332794799c34b194c76c624c86912d34b2859f64d6d30aa5d0adc7b41df3d369"
   },
   {
@@ -1454,7 +1733,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.380Z",
+    "retrievedAt": "2026-12-01T11:26:57.541Z",
     "sha256": "d7a81b27be7582261e07053d6c2e8daa12e8b30a2c4bb795159bce5b157f23ac"
   },
   {
@@ -1463,8 +1742,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.663Z",
+    "retrievedAt": "2026-12-01T11:26:57.543Z",
     "sha256": "c4439865935daf6050eca2215486d37eae0d6a302282855e6caf7a6f44e4201c"
+  },
+  {
+    "npi": "1962933390",
+    "roleId": "d16-e42ba6889a080d0203bacd10740f3af1",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:57.548Z",
+    "sha256": "1be22ca8ce748e08684b403175a4d3dcdc6e1c38e3e26c0f25bb654f4156b619"
   },
   {
     "npi": "1790217131",
@@ -1472,7 +1760,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.673Z",
+    "retrievedAt": "2026-12-01T11:26:57.536Z",
     "sha256": "496e4004bb676701f682afee55b3c91bfc680ba47d704e7a33669197af4ccc29"
   },
   {
@@ -1481,7 +1769,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.673Z",
+    "retrievedAt": "2026-12-01T11:26:57.554Z",
     "sha256": "04303449ba271d70490a286e3db9166b298b9e11f58512944aa5f6feeafd5d7e"
   },
   {
@@ -1490,7 +1778,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Family Medicine, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:45.644Z",
+    "retrievedAt": "2026-12-01T11:26:57.528Z",
     "sha256": "a7ef9f4a9b575150767498aa66cc2b4fb3b0399b7e11ee47b9bef8846346b5d4"
   },
   {
@@ -1499,7 +1787,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.663Z",
+    "retrievedAt": "2026-12-01T11:26:57.841Z",
     "sha256": "6cf513b7a42d039da68c36081880fd2ee0cbe327b2e78595c6f0e12f02a8138e"
   },
   {
@@ -1508,7 +1796,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.663Z",
+    "retrievedAt": "2026-12-01T11:26:57.852Z",
     "sha256": "3c51dbf7b2194a255ff38645b593ffbada94daef2ba203621854380a3b62f0c1"
   },
   {
@@ -1517,7 +1805,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.954Z",
+    "retrievedAt": "2026-12-01T11:26:57.842Z",
     "sha256": "31b06597c1c0beb72aa8429076102906b89429a95712db64090ee7a771a7059e"
   },
   {
@@ -1526,7 +1814,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.946Z",
+    "retrievedAt": "2026-12-01T11:26:57.837Z",
     "sha256": "36688654e3e4a36cd1b7e394ed2bfd86644dc0d0b224bc5aa06fe1ea796c5eb1"
   },
   {
@@ -1535,7 +1823,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.946Z",
+    "retrievedAt": "2026-12-01T11:26:57.848Z",
     "sha256": "cf181232377be73e39671456df9d97f0a3ed43857a3def61c29309406beb853c"
   },
   {
@@ -1544,7 +1832,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.947Z",
+    "retrievedAt": "2026-12-01T11:26:57.857Z",
     "sha256": "8f2698b9c0567f6775c616b671595b37745d86ec2c5d18fdda43b68b2238a28d"
   },
   {
@@ -1553,7 +1841,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychologist",
-    "retrievedAt": "2026-12-01T07:25:45.996Z",
+    "retrievedAt": "2026-12-01T11:26:58.115Z",
     "sha256": "c5efc671f845702684838a686e0124adbb4d47df507cbf6b468fed62eb75675b"
   },
   {
@@ -1562,7 +1850,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:45.987Z",
+    "retrievedAt": "2026-12-01T11:26:58.120Z",
     "sha256": "59b6e02007b0f3f9150d527b369c7089c959df5542c62e3ca05c0b7356b95d39"
   },
   {
@@ -1571,7 +1859,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:46.285Z",
+    "retrievedAt": "2026-12-01T11:26:58.130Z",
     "sha256": "7103258956382570b324f566548256f23b01f4ae43d6eb5260aeafb176712ee6"
   },
   {
@@ -1580,8 +1868,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.275Z",
+    "retrievedAt": "2026-12-01T11:26:58.112Z",
     "sha256": "c3b065931b6330e9404e3b44097db68dbc9d106a6eef5a46baaa47e7483a48d6"
+  },
+  {
+    "npi": "1174513766",
+    "roleId": "d16-d4afb592bed9db03c48164dc3d6a837e",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Family Medicine, Addiction Medicine",
+    "retrievedAt": "2026-12-01T11:26:58.115Z",
+    "sha256": "3fee5451304e0ce71ce097feb377cafe4c5ff1e8d48d830691a8c3ba41fce850"
   },
   {
     "npi": "1821150129",
@@ -1589,7 +1886,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.280Z",
+    "retrievedAt": "2026-12-01T11:26:58.119Z",
     "sha256": "158551814a85da824a59c630546ace19b35863a39d20acfff44ad8b2655b65f2"
   },
   {
@@ -1598,7 +1895,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.270Z",
+    "retrievedAt": "2026-12-01T11:26:58.397Z",
     "sha256": "96960bdcbac565273a4646a3136b61fb9373f239a45d90c8ada19bcc0dd13d24"
   },
   {
@@ -1607,7 +1904,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.266Z",
+    "retrievedAt": "2026-12-01T11:26:58.402Z",
     "sha256": "653aecaba6600cdb2efdc9a60d0eed1f69d722c9df98734f99132fd210349c37"
   },
   {
@@ -1616,7 +1913,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.269Z",
+    "retrievedAt": "2026-12-01T11:26:58.403Z",
     "sha256": "837d9ddf27dc5c51f9841c5511f645db1e1bec5e23182f128f5f25eb95894088"
   },
   {
@@ -1625,7 +1922,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.564Z",
+    "retrievedAt": "2026-12-01T11:26:58.386Z",
     "sha256": "69ee4e77c0653788947b7ad48e3b795107d84dbf00ce06a8fa8d6547efa3a206"
   },
   {
@@ -1634,7 +1931,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.576Z",
+    "retrievedAt": "2026-12-01T11:26:58.392Z",
     "sha256": "7ae991861fd2a232d025d3293c2ca711e4149997048094e53fecc21fdf4a7c97"
   },
   {
@@ -1643,7 +1940,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.566Z",
+    "retrievedAt": "2026-12-01T11:26:58.391Z",
     "sha256": "9fbc3048e3a54ff8d6d0d75d09fdf368292e8897568c46fa164edf147efe7e14"
   },
   {
@@ -1652,8 +1949,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.565Z",
+    "retrievedAt": "2026-12-01T11:26:58.663Z",
     "sha256": "9130a6f15e6854fb754e6d572e9e03c271bfe12cf3b31b3e81a1f3a9b1ee5481"
+  },
+  {
+    "npi": "1871639682",
+    "roleId": "d16-d9634b654a7ce8a71e580e0727e49555",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:58.669Z",
+    "sha256": "51ef5552f4e2d430051cfab009f3945cc4e6d707c87034f9108f116ac48cf2d4"
   },
   {
     "npi": "1942429634",
@@ -1661,8 +1967,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.568Z",
+    "retrievedAt": "2026-12-01T11:26:58.674Z",
     "sha256": "8ad89f9e0cb98609e8bfe720a470bc0b56c06d2edcb6f4c4e2dd04c3e3d7ba5d"
+  },
+  {
+    "npi": "1689010373",
+    "roleId": "d16-d7d608f8794d5bb05690a67aad44cd53",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:58.674Z",
+    "sha256": "d0eb1b3612d38b96ad1fc15e213d868bdcca4170e285556c734d4df6c512456d"
+  },
+  {
+    "npi": "1881627867",
+    "roleId": "d16-c147afeab73c189c3081ec2600cb2d72",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:58.679Z",
+    "sha256": "37cb2ce63ae2eb766e23cba3385a00ed4dd248196fb1f5a07f1ed5244b56cc38"
   },
   {
     "npi": "1932273174",
@@ -1670,7 +1994,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.575Z",
+    "retrievedAt": "2026-12-01T11:26:58.669Z",
     "sha256": "d1bad06957da54d63fd7bbeb44fffb72b022ad44d107ee82dad26895259ce653"
   },
   {
@@ -1679,7 +2003,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.864Z",
+    "retrievedAt": "2026-12-01T11:26:58.932Z",
     "sha256": "6f058ef0e46ae18b7d6425e9295781ae9e3eccab42dfc1dcf83293d4217aa62a"
   },
   {
@@ -1688,7 +2012,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.864Z",
+    "retrievedAt": "2026-12-01T11:26:58.937Z",
     "sha256": "c1c92407c4b8e84ac874270a5387188990ceed0d76c83c21bb9f8f9535d43aef"
   },
   {
@@ -1697,7 +2021,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.874Z",
+    "retrievedAt": "2026-12-01T11:26:58.932Z",
     "sha256": "3ad88f243afeee290db08bc006a777b3d5e9e40d4e1ecd2ab3e281a1ace75042"
   },
   {
@@ -1706,7 +2030,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.863Z",
+    "retrievedAt": "2026-12-01T11:26:58.941Z",
     "sha256": "fa73e3ad8ac939b742cca3190d38318c7c31fcc2fcf1901011477d947f0520b8"
   },
   {
@@ -1715,7 +2039,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.851Z",
+    "retrievedAt": "2026-12-01T11:26:58.940Z",
     "sha256": "7bbfadf1aca6c89617930aa25004ccdf61988d48a26b197d4eeaa44c22388912"
   },
   {
@@ -1724,7 +2048,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:46.865Z",
+    "retrievedAt": "2026-12-01T11:26:58.946Z",
     "sha256": "eba6a430d92ccb4f67ec3690831dd7dd65922d301d22d290994f6f57d6383ff7"
   },
   {
@@ -1733,7 +2057,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.157Z",
+    "retrievedAt": "2026-12-01T11:26:59.204Z",
     "sha256": "263dc59247596d49975d7e8b7fc2907d673c31ac369d77dfdd0713f31231d335"
   },
   {
@@ -1742,8 +2066,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.146Z",
+    "retrievedAt": "2026-12-01T11:26:59.204Z",
     "sha256": "18fa6d482f7907c81575f3c17853f4ad8063f2b6d1b3f2dfcc4a3ede1093db34"
+  },
+  {
+    "npi": "1972735371",
+    "roleId": "d16-eea67b3e937bd1676a6c7511c9531738",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:59.221Z",
+    "sha256": "862b8d6258e5065fd3e1ab65996147e0206cfcd4509eb97255418a93f9fa14c3"
   },
   {
     "npi": "1205178522",
@@ -1751,8 +2084,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.157Z",
+    "retrievedAt": "2026-12-01T11:26:59.205Z",
     "sha256": "823c422bbc5a5206793b24c597bc49698755634196257a0d8f1e00dfcd7388e3"
+  },
+  {
+    "npi": "1528003712",
+    "roleId": "d16-c4624542b38cc6b7293f8fdc685ea78d",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:26:59.197Z",
+    "sha256": "13a816f0c6736445e2a568370801e275e40ac7e592465bba8b6bfac596631083"
   },
   {
     "npi": "1689007700",
@@ -1760,7 +2102,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Addiction Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.166Z",
+    "retrievedAt": "2026-12-01T11:26:59.208Z",
     "sha256": "1bbd1c4fa4d5ae839b63d37cabbcaa13dc8959852c91f6d956e583931d52a463"
   },
   {
@@ -1769,7 +2111,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.158Z",
+    "retrievedAt": "2026-12-01T11:26:59.486Z",
     "sha256": "a233bfb8701690b8f4456c84fdfec5f69e17136d9eedf5f453505c290d4efbc9"
   },
   {
@@ -1778,7 +2120,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.166Z",
+    "retrievedAt": "2026-12-01T11:26:59.490Z",
     "sha256": "8e4657a31ed9e6b6422ec012f0cab95926748b28bab58880ed45ecb2dede1dce"
   },
   {
@@ -1787,7 +2129,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.472Z",
+    "retrievedAt": "2026-12-01T11:26:59.498Z",
     "sha256": "2f1d8932fd5d84e5a5b59d736965739177e04bd1d9712d9049cac80ddb155b60"
   },
   {
@@ -1796,7 +2138,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Internal Medicine",
-    "retrievedAt": "2026-12-01T07:25:47.488Z",
+    "retrievedAt": "2026-12-01T11:26:59.505Z",
     "sha256": "9c7b3b2166a1f180c833fa5dba46ec2d990b70eb412b0f2c89cf0ca629b3ec3b"
   },
   {
@@ -1805,7 +2147,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
-    "retrievedAt": "2026-12-01T07:25:47.462Z",
+    "retrievedAt": "2026-12-01T11:26:59.489Z",
     "sha256": "e64a06c4d5ecb27559bf13d14d4665ad2cd69f1ad30df8eba5185334fcd6e219"
   },
   {
@@ -1814,7 +2156,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychologist, Clinical",
-    "retrievedAt": "2026-12-01T07:25:47.471Z",
+    "retrievedAt": "2026-12-01T11:26:59.498Z",
     "sha256": "132f8ba7a9a35741c4716194f89c0c64dbd26078198a5ff8248035c85739016a"
   },
   {
@@ -1823,7 +2165,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.473Z",
+    "retrievedAt": "2026-12-01T11:26:59.771Z",
     "sha256": "a054a2ea776afcce17712f6fcbfd431cecbbeaa2f904d01c284090af49149b0e"
   },
   {
@@ -1832,7 +2174,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.473Z",
+    "retrievedAt": "2026-12-01T11:26:59.772Z",
     "sha256": "c9950728b3113b4fd60e86d831124e6ceafed36d758ab6001ddd14253bd5458c"
   },
   {
@@ -1841,7 +2183,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.782Z",
+    "retrievedAt": "2026-12-01T11:26:59.750Z",
     "sha256": "e1438e957a70f572e05b9c0366a39557561bae83b34f039d7ed49e387d2035b3"
   },
   {
@@ -1850,7 +2192,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.763Z",
+    "retrievedAt": "2026-12-01T11:26:59.763Z",
     "sha256": "7a71c6ee20f63755d25e752d24c283b108b5a86db82682bdf050a360dda31016"
   },
   {
@@ -1859,7 +2201,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.783Z",
+    "retrievedAt": "2026-12-01T11:26:59.753Z",
     "sha256": "374c3b20f8b4c462f9086063cfc9c37be644e490a62fd1f3ffd85e619ddcd0e4"
   },
   {
@@ -1868,8 +2210,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.764Z",
+    "retrievedAt": "2026-12-01T11:26:59.754Z",
     "sha256": "e5d13ee68e15b6c0e000b61473ef1cc99cca8b72a0dc22978b2668033517cd85"
+  },
+  {
+    "npi": "1972132777",
+    "roleId": "d16-ea1f5dc54198e7b15264a09c924c38ed",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:00.032Z",
+    "sha256": "ab42846fa9882892a27b3abbcac6be959819dc5558a6608497a0ea6c586efd62"
   },
   {
     "npi": "1891807251",
@@ -1877,7 +2228,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:47.764Z",
+    "retrievedAt": "2026-12-01T11:27:00.061Z",
     "sha256": "afa363039239f9baf18a26d68f35d607d2d204cac525ec1fbb85d30dbbc50a07"
   },
   {
@@ -1886,7 +2237,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "2084N0600X",
-    "retrievedAt": "2026-12-01T07:25:47.772Z",
+    "retrievedAt": "2026-12-01T11:27:00.060Z",
     "sha256": "4063e82c94dbd4c5da515b86b5c51224c6f516c2fa2e044007bfffb665e23c0b"
   },
   {
@@ -1895,7 +2246,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.112Z",
+    "retrievedAt": "2026-12-01T11:27:00.045Z",
     "sha256": "6f6391015cd74cf0d74f4e613f449ecfd5e3fa3e9bb7ada3ab1a30c31df841a1"
   },
   {
@@ -1904,7 +2255,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.118Z",
+    "retrievedAt": "2026-12-01T11:27:00.041Z",
     "sha256": "4830f8ac0038ba641de18fbee96d28cc4c0b423b7d3777b91a657207497e39f8"
   },
   {
@@ -1913,7 +2264,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.096Z",
+    "retrievedAt": "2026-12-01T11:27:00.042Z",
     "sha256": "614e66e56d74ff66c55b5f48af8a5003ca4d83097641064d82bad2f53c8c70f0"
   },
   {
@@ -1922,7 +2273,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.096Z",
+    "retrievedAt": "2026-12-01T11:27:00.355Z",
     "sha256": "b8a54303347fed146302dfbf0d1d01c27a9e6d838fefe168b203891907392440"
   },
   {
@@ -1931,7 +2282,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.087Z",
+    "retrievedAt": "2026-12-01T11:27:00.372Z",
     "sha256": "530462e0a0c70b07b49578c9a4a14def58373706cef72bcca45a2a771617c048"
   },
   {
@@ -1940,8 +2291,17 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
-    "retrievedAt": "2026-12-01T07:25:48.101Z",
+    "retrievedAt": "2026-12-01T11:27:00.365Z",
     "sha256": "2e6d35e1280b7b50bc8cd8afe9fdff0b08a5e2edbacfade6db8df46afc676fe9"
+  },
+  {
+    "npi": "1699959635",
+    "roleId": "d16-b980f7a94b95a9990228b3cdd8d42687",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Family Medicine, Addiction Medicine",
+    "retrievedAt": "2026-12-01T11:27:00.376Z",
+    "sha256": "7cc626042d2bbe987e349e264ac5bba48ec2c150e63e4f1029e92af9f7cfcc71"
   },
   {
     "npi": "1215905252",
@@ -1949,8 +2309,17 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neuromuscular Medicine",
-    "retrievedAt": "2026-12-01T07:25:48.429Z",
+    "retrievedAt": "2026-12-01T11:27:00.311Z",
     "sha256": "cd7c0b72b8744400218596288aec6dfcf09c0cc7eda15f8616251d31cef04188"
+  },
+  {
+    "npi": "1386263887",
+    "roleId": "d16-dcb82d11b60eb53361d89d9a78e2bd3b",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:00.353Z",
+    "sha256": "62e29c53b8731d1067922be4aa2efe9ee655ee814f51825feed144f50a2a935c"
   },
   {
     "npi": "1336362185",
@@ -1958,7 +2327,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:48.421Z",
+    "retrievedAt": "2026-12-01T11:27:00.614Z",
     "sha256": "1ca82636785a5067db1ab113ea24b19446947a22e32df627eed19a30122eb9e2"
   },
   {
@@ -1967,8 +2336,26 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Social Worker, Clinical",
-    "retrievedAt": "2026-12-01T07:25:48.406Z",
+    "retrievedAt": "2026-12-01T11:27:00.629Z",
     "sha256": "ba1809db919c7eee4d566f19023c70f6063e33a5ff688981aaf9cba331e0a5ec"
+  },
+  {
+    "npi": "1770105041",
+    "roleId": "d16-ef2fe299946914f5fa95ae50bc99a91e",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:00.636Z",
+    "sha256": "281403c6fe55aa9c5bfc039d239ace0ab48c0f374f445d81959ae68fc181f64c"
+  },
+  {
+    "npi": "1477033496",
+    "roleId": "d16-d0903101c4fe838e3a1b0ed165b9ae34",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:27:00.619Z",
+    "sha256": "c1ca719785c23b0dcc0bf5bdf51c407170472e3df289276e3604fce326191256"
   },
   {
     "npi": "1871724302",
@@ -1976,7 +2363,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.419Z",
+    "retrievedAt": "2026-12-01T11:27:00.628Z",
     "sha256": "212d779bd9dd79681ca9d4c5b001f816cfce7921da6baaa8bfcdf521dbbf212b"
   },
   {
@@ -1985,7 +2372,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.401Z",
+    "retrievedAt": "2026-12-01T11:27:00.620Z",
     "sha256": "ddd7941dfeb49c48be3da9147fdeabbba6fbb8cf9c4c1697f52b084d51466393"
   },
   {
@@ -1994,7 +2381,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "2084P0805X",
-    "retrievedAt": "2026-12-01T07:25:48.429Z",
+    "retrievedAt": "2026-12-01T11:27:00.892Z",
     "sha256": "11547a89d83ae7dadc7c062e9d7dbf01c5116b01b317cfa3bbcca0279db6eece"
   },
   {
@@ -2003,8 +2390,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.744Z",
+    "retrievedAt": "2026-12-01T11:27:00.905Z",
     "sha256": "b3fe1dfed8fe881a828138e3e01f0d337e156b6e6a00cde81fdca437f8d76825"
+  },
+  {
+    "npi": "1215025986",
+    "roleId": "d16-bc4bc82497222d6c65c1ba8eac71b3f2",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:00.888Z",
+    "sha256": "d71f433fba1f75263878bffa2bc203766e15a65e7eb84d508499a80e05814a00"
   },
   {
     "npi": "1558687624",
@@ -2012,7 +2408,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology with Special Qualifications in Child Neurology",
-    "retrievedAt": "2026-12-01T07:25:48.743Z",
+    "retrievedAt": "2026-12-01T11:27:00.893Z",
     "sha256": "fc570eeb419222d158dddc32415cc3d709a4380d0ea76b106bcb2c8a5edeced2"
   },
   {
@@ -2021,7 +2417,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.733Z",
+    "retrievedAt": "2026-12-01T11:27:00.896Z",
     "sha256": "d6c1bf85357ac8576ddd599e1938698850577fa0956e254e9706b3bc9a135f61"
   },
   {
@@ -2030,7 +2426,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.744Z",
+    "retrievedAt": "2026-12-01T11:27:00.896Z",
     "sha256": "7531fb185aa08e3976766397790184040b1351b15d5f85d588538659aa02bae3"
   },
   {
@@ -2039,7 +2435,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:48.744Z",
+    "retrievedAt": "2026-12-01T11:27:01.148Z",
     "sha256": "c6b31231781d810bda2fa61f88a7d7c4fb97090dd397493bf323df5118ec51d7"
   },
   {
@@ -2048,7 +2444,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:48.744Z",
+    "retrievedAt": "2026-12-01T11:27:01.165Z",
     "sha256": "4efb46b6591d593fa85a7970c0c814b57d27586240855342493345bb54ac61d9"
   },
   {
@@ -2057,8 +2453,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.021Z",
+    "retrievedAt": "2026-12-01T11:27:01.154Z",
     "sha256": "f6f915173af42f2e4156dc4b5851cc64d907c52729f6033285ceb980f96cfa61"
+  },
+  {
+    "npi": "1982993481",
+    "roleId": "d16-bf4f31ef184e0afe774795552d5fe479",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:01.153Z",
+    "sha256": "9429775d3ce333cbce3fb5cf4b96d9e64516b2be7298ec878d601175f5195ff4"
   },
   {
     "npi": "1740635796",
@@ -2066,7 +2471,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.022Z",
+    "retrievedAt": "2026-12-01T11:27:01.160Z",
     "sha256": "bda40fab8dca849496b1e6afe37aaea2832143de9cea7dcd1f73cf8825083a59"
   },
   {
@@ -2075,7 +2480,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.022Z",
+    "retrievedAt": "2026-12-01T11:27:01.165Z",
     "sha256": "3c6cea865e07b584db98143bd37a4ba3ce54bc5503707f1845f3f0465a86b178"
   },
   {
@@ -2084,8 +2489,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.042Z",
+    "retrievedAt": "2026-12-01T11:27:01.462Z",
     "sha256": "d09fe2e4ed925b563b95b47c2a63395279f9aa6dbf22faaafbabc42f5568407d"
+  },
+  {
+    "npi": "1396617593",
+    "roleId": "d16-e244c9b3496ef7446b18ab69a7437894",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:27:01.476Z",
+    "sha256": "ce8e4ac9b4d18b7f14bb290f78e4eece93c11d04f726cd8f54fab6987aabc58d"
   },
   {
     "npi": "1427101856",
@@ -2093,7 +2507,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.032Z",
+    "retrievedAt": "2026-12-01T11:27:01.418Z",
     "sha256": "f7d73fcd8bb736fc54dc4b0216f1a8ee7aab11c9d15e7f394fe33b24f1e469d0"
   },
   {
@@ -2102,7 +2516,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.033Z",
+    "retrievedAt": "2026-12-01T11:27:01.452Z",
     "sha256": "b99ca3c5ddccedf9708158e6951bf0f797724b01f7986c9cc9fa33d683fe9e2d"
   },
   {
@@ -2111,7 +2525,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.324Z",
+    "retrievedAt": "2026-12-01T11:27:01.477Z",
     "sha256": "395e793c6b631c97936a7aae18c84919fa4b43be7614cf3e68c1ac3d360588ca"
   },
   {
@@ -2120,8 +2534,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.347Z",
+    "retrievedAt": "2026-12-01T11:27:01.476Z",
     "sha256": "65c4a4b70f5c24146c22db65943f3efd1f4a63575741e38dfac1cfaf8d4a413b"
+  },
+  {
+    "npi": "1407353881",
+    "roleId": "d16-e43130169f1ad60401766dfc8c41a948",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:01.742Z",
+    "sha256": "ef8020c2697345c582c2f849a24ba7c1def35cd8d408695cc2259b267e24ada1"
   },
   {
     "npi": "1356089643",
@@ -2129,7 +2552,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.318Z",
+    "retrievedAt": "2026-12-01T11:27:01.733Z",
     "sha256": "38338e5e82166e781b3471046d9f372a229952ad9b2e392852a3766d04d3797e"
   },
   {
@@ -2138,7 +2561,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.336Z",
+    "retrievedAt": "2026-12-01T11:27:01.732Z",
     "sha256": "bf3d54771cc6c0fbda27aa4beaef6d5646bde524931c09535e59326a558832da"
   },
   {
@@ -2147,7 +2570,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.331Z",
+    "retrievedAt": "2026-12-01T11:27:01.741Z",
     "sha256": "a2e41140a4fad1626772fd8bcad6170cbac6779ae42e6788c585d23f216964f0"
   },
   {
@@ -2156,8 +2579,17 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
-    "retrievedAt": "2026-12-01T07:25:49.330Z",
+    "retrievedAt": "2026-12-01T11:27:01.729Z",
     "sha256": "5930cf0753fbc6014275e7af991e3d1ae0529a74f008c435094cca65649f3c9d"
+  },
+  {
+    "npi": "1336388560",
+    "roleId": "d16-f54b3b9e1128562453861400806bdcf1",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:01.750Z",
+    "sha256": "427898d3b49d51970d020b8631c71aec555afd48711744725b8eca2ba6d4708d"
   },
   {
     "npi": "1124614433",
@@ -2165,8 +2597,35 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Social Worker, Clinical",
-    "retrievedAt": "2026-12-01T07:25:49.711Z",
+    "retrievedAt": "2026-12-01T11:27:02.006Z",
     "sha256": "1bd0cb487b5faffd8f8d15bcae09ea4be816951741a2cdd991022ca0fd6dd241"
+  },
+  {
+    "npi": "1922538008",
+    "roleId": "d16-edb4126dbe3515d8926ff006bf0a0c3b",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.018Z",
+    "sha256": "86f4933d8570d1e13ce649ef8d25b403fac48effc89fc2bba7623e9f2a00826e"
+  },
+  {
+    "npi": "1356782064",
+    "roleId": "d16-cb1327d089876980908b8ef6ba696cf3",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.017Z",
+    "sha256": "43aa75bdc39f67e34da438ee16e61941ca70eabf2c66d2f2e27cafaf9e597b78"
+  },
+  {
+    "npi": "1457926040",
+    "roleId": "d16-f4bbf75a506508fb6a97d89980122f1e",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.009Z",
+    "sha256": "3790af24f9cb8e514cd178228420029cb3e844b99fce38591920bc62406517aa"
   },
   {
     "npi": "1326676172",
@@ -2174,7 +2633,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.700Z",
+    "retrievedAt": "2026-12-01T11:27:02.009Z",
     "sha256": "0ad4862cd3307530c7ee16a8924b7cbf2a73c44d2a970c2799356f9300d7aeb2"
   },
   {
@@ -2183,8 +2642,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.697Z",
+    "retrievedAt": "2026-12-01T11:27:02.020Z",
     "sha256": "ab4f661f085a247cb02e5296a364607a24f97fed3d3ac371b15f2d544b310ce5"
+  },
+  {
+    "npi": "1285080986",
+    "roleId": "d16-d625548aa157cda371863807960cd7f2",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.265Z",
+    "sha256": "749b11a3f6371e9617c1f9398707923562a0f9d69d840b88efff30824c7e7777"
+  },
+  {
+    "npi": "1295206282",
+    "roleId": "d16-f7b4acdfdcf6c61128952162534ced8c",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:27:02.268Z",
+    "sha256": "0ff4c976ac5fd488790765ba4081f9a5ea240d908f7bc80ad7c5bbab19f47e27"
   },
   {
     "npi": "1851853899",
@@ -2192,8 +2669,35 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.700Z",
+    "retrievedAt": "2026-12-01T11:27:02.278Z",
     "sha256": "e57f2e3fb8c040e41b4888e73aaba5fe4f5520e047738cf88591b0a7f24735e6"
+  },
+  {
+    "npi": "1811949944",
+    "roleId": "d16-d278780813936ef98d93bfcd7d9e4302",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.278Z",
+    "sha256": "24107859c0cd5d05203ad82994f5b61858ee576b287e9f58f532a5932de7f426"
+  },
+  {
+    "npi": "1952495947",
+    "roleId": "d16-f25fe11d74f8ce76a74f3e0a3626a30f",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Neurological Surgery",
+    "retrievedAt": "2026-12-01T11:27:02.283Z",
+    "sha256": "e988d92fae76566ba3bc57fb7d6498a46b07d1e63da1492e5d996dbc33ac5068"
+  },
+  {
+    "npi": "1962676668",
+    "roleId": "d16-d9b76238d4261e4551d892aac7f375da",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.269Z",
+    "sha256": "556c633e327be24f719b2556c57d9117ff5dd5e0c32bb4c55feb17ac5f248291"
   },
   {
     "npi": "1518457753",
@@ -2201,7 +2705,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.706Z",
+    "retrievedAt": "2026-12-01T11:27:02.537Z",
     "sha256": "ba8eb3a9c3e26db848bf4efdb8c87e03ef21433bf4d8f91b1d230796b7f22c83"
   },
   {
@@ -2210,7 +2714,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.705Z",
+    "retrievedAt": "2026-12-01T11:27:02.617Z",
     "sha256": "cf6e7e03a43f97438289d4f4fcce8c78dcded1c1eab6f0e275df9d969fc80558"
   },
   {
@@ -2219,7 +2723,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:50.005Z",
+    "retrievedAt": "2026-12-01T11:27:02.541Z",
     "sha256": "289633e95b7bf828fa1647700435c3037d8294dc936e9a73d1d9931971a4adab"
   },
   {
@@ -2228,8 +2732,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.006Z",
+    "retrievedAt": "2026-12-01T11:27:02.550Z",
     "sha256": "f3e77d7a7746834cd48583ce525eebeb2772e859146c8c59d274f3fdcfe6399f"
+  },
+  {
+    "npi": "1821190950",
+    "roleId": "d16-b6826346bc6ef4cc06834703c5298ed6",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:02.561Z",
+    "sha256": "6df4bb2d32627d835d2193a07cb9bc89ca02c94acf99b15556f64fe78033335b"
   },
   {
     "npi": "1811935166",
@@ -2237,7 +2750,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.016Z",
+    "retrievedAt": "2026-12-01T11:27:02.555Z",
     "sha256": "4541762699f99eefd2d849195cd00dd2843e0965426b42a072e0889835e18dd3"
   },
   {
@@ -2246,7 +2759,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.015Z",
+    "retrievedAt": "2026-12-01T11:27:02.876Z",
     "sha256": "12065a6b1291a4e6adcd1d78b95dbcaff8e257a2fa261026d4e0aa70bb6e3b15"
   },
   {
@@ -2255,7 +2768,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.016Z",
+    "retrievedAt": "2026-12-01T11:27:02.868Z",
     "sha256": "466a67df8d1092d8e9fa6a9304525bd479ff56e5a4d6167d8fdb2c18b959890a"
   },
   {
@@ -2264,7 +2777,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:49.999Z",
+    "retrievedAt": "2026-12-01T11:27:02.868Z",
     "sha256": "73304599a458430e70b36780a35bb19c5855ad76e089490ac13abdf216dcb9c3"
   },
   {
@@ -2273,7 +2786,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychologist, Counseling",
-    "retrievedAt": "2026-12-01T07:25:50.289Z",
+    "retrievedAt": "2026-12-01T11:27:02.889Z",
     "sha256": "b6f3ce7544e33dafba33944e15ae0b610c56022157775e4fa637e374c19de817"
   },
   {
@@ -2282,7 +2795,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.298Z",
+    "retrievedAt": "2026-12-01T11:27:02.864Z",
     "sha256": "89076ccd0c5351aae9b4948df407eaa65b5cd98dcdb09aea9d66eece749d30d6"
   },
   {
@@ -2291,7 +2804,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.289Z",
+    "retrievedAt": "2026-12-01T11:27:02.880Z",
     "sha256": "c97100ad110aba941bc7a7f88cc0b5e3bc119ac4b3c5c43c6c000292ff181312"
   },
   {
@@ -2300,8 +2813,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.288Z",
+    "retrievedAt": "2026-12-01T11:27:03.148Z",
     "sha256": "93c9dce9ff300781e9e2616d350c5e77e865bbbd0cbb30bb54ad58abe54fcaa6"
+  },
+  {
+    "npi": "1043354095",
+    "roleId": "d16-ed76f36b4dac7a64e617cd8880cbc7b8",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:03.147Z",
+    "sha256": "4b00dd948d9998d93d5a0808048f11faa369df12d3878c9cbf66a5cc65a74593"
   },
   {
     "npi": "1760862528",
@@ -2309,16 +2831,16 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.277Z",
+    "retrievedAt": "2026-12-01T11:27:03.147Z",
     "sha256": "ea385188e8b5d7610e3d38928c21c8d5e21186f3f3d87ea47b6c9904dc40e304"
   },
   {
     "npi": "1063108231",
-    "roleId": "d16-76ec613d48b90ee268c103dd9a154158",
+    "roleId": "d16-e9c0c5ea31638a389774371d12b32266",
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:50.287Z",
+    "retrievedAt": "2026-12-01T11:27:03.148Z",
     "sha256": "5a1f92a4b4d06837c8b34c44a65fd4a8ec3a948765fdaf7859ca723ccd7aeb51"
   },
   {
@@ -2327,7 +2849,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:50.581Z",
+    "retrievedAt": "2026-12-01T11:27:03.148Z",
     "sha256": "8efe6c8f068ab671dd596e4b0e5cda9e03c9400b6c1c555d16b37cf68e76feb9"
   },
   {
@@ -2336,7 +2858,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychologist, Clinical",
-    "retrievedAt": "2026-12-01T07:25:50.592Z",
+    "retrievedAt": "2026-12-01T11:27:03.148Z",
     "sha256": "ca3c9217be1230d9bc4daa1495a9073c2d38708d07a28c99ee6418999cbddc31"
   },
   {
@@ -2345,7 +2867,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
-    "retrievedAt": "2026-12-01T07:25:50.609Z",
+    "retrievedAt": "2026-12-01T11:27:03.405Z",
     "sha256": "9232a482448f1ea12425eebea364c803738db923ba817c91c098b7c4bb3c0276"
   },
   {
@@ -2354,7 +2876,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.591Z",
+    "retrievedAt": "2026-12-01T11:27:03.404Z",
     "sha256": "cd4ed8e048912ebd12bc0cb72f4ff83da90f89b9e1fba63aebe52765d81333ba"
   },
   {
@@ -2363,7 +2885,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Nurse Practitioner, Psych/Mental Health",
-    "retrievedAt": "2026-12-01T07:25:50.581Z",
+    "retrievedAt": "2026-12-01T11:27:03.393Z",
     "sha256": "43225b523df6dd653e010eebe1eaaf4b69d7b74a7c7ad6c25339729be2a28ecb"
   },
   {
@@ -2372,7 +2894,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.581Z",
+    "retrievedAt": "2026-12-01T11:27:03.405Z",
     "sha256": "0d05758fde93fd70343bd3e0f673d2c418a1ba22595ac427bad13f19e4a51bcf"
   },
   {
@@ -2381,7 +2903,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.880Z",
+    "retrievedAt": "2026-12-01T11:27:03.414Z",
     "sha256": "c1e0817a9f76758f671749bd7930399355ee448c339dc6dfc85e5a918ac3d07d"
   },
   {
@@ -2390,7 +2912,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:50.893Z",
+    "retrievedAt": "2026-12-01T11:27:03.397Z",
     "sha256": "759d7ce0994ea4ddc3579b3851a8d5f130a15f9cb946dc2d6895a5606524e5ed"
   },
   {
@@ -2399,8 +2921,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.893Z",
+    "retrievedAt": "2026-12-01T11:27:03.689Z",
     "sha256": "5759e1bebea0a078bf76670c64399151c04be1ff8eca9315a8f04bb3beef7990"
+  },
+  {
+    "npi": "1578958831",
+    "roleId": "d16-d1608680e828087ee18df68f7d6fdb1c",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Pediatrics, Developmental - Behavioral Pediatrics",
+    "retrievedAt": "2026-12-01T11:27:03.690Z",
+    "sha256": "071ea703a753982d0c0360e81cfa20651479149b3975dbc84d07b8a20aea6cf7"
   },
   {
     "npi": "1427161942",
@@ -2408,7 +2939,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.880Z",
+    "retrievedAt": "2026-12-01T11:27:03.675Z",
     "sha256": "8e44bf26ec01f315e7b982ded3c595c3b9315c47fe9d31aaa6e6e8f9cd97c61a"
   },
   {
@@ -2417,7 +2948,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.888Z",
+    "retrievedAt": "2026-12-01T11:27:03.673Z",
     "sha256": "0fc2971f49beb7beed98f9aa56460ea07b82c66e85c55d03ece3ba77c7b1e6c5"
   },
   {
@@ -2426,7 +2957,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:50.879Z",
+    "retrievedAt": "2026-12-01T11:27:03.692Z",
     "sha256": "75e375e34e04f0d22aafa8b9e869071dc8c08f8d2c3c584e93fc44194284898e"
   },
   {
@@ -2435,7 +2966,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.174Z",
+    "retrievedAt": "2026-12-01T11:27:03.676Z",
     "sha256": "8786822058c83899052b7bd17470bbc24ff0462233c559dfdfce5838b5065f49"
   },
   {
@@ -2444,8 +2975,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.162Z",
+    "retrievedAt": "2026-12-01T11:27:03.976Z",
     "sha256": "fb824e7c50705e89b157fdd124c395f22d60b0468dceb4be6c4190b47eef5d75"
+  },
+  {
+    "npi": "1164738910",
+    "roleId": "d16-d1ded933dc892818cc75073b4c5f8036",
+    "nppes": "found",
+    "specialty": "other_mental_health",
+    "primaryTaxonomy": "Psychiatry & Neurology, Neurocritical Care",
+    "retrievedAt": "2026-12-01T11:27:03.965Z",
+    "sha256": "d62e1548f8641d5fddebeef024d9368e6900b43f4f00e8d732261cf581df0324"
   },
   {
     "npi": "1164451563",
@@ -2453,7 +2993,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.175Z",
+    "retrievedAt": "2026-12-01T11:27:03.976Z",
     "sha256": "e6e683735c3d3d0e963fa8efdc9c6b9be5ab1d5712bafbaa4e014e3b34f364de"
   },
   {
@@ -2462,7 +3002,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.184Z",
+    "retrievedAt": "2026-12-01T11:27:03.968Z",
     "sha256": "8c7b1905b9cb9945283f456714a0e866cdb2ca20a55f2affec2bf506a58c0a12"
   },
   {
@@ -2471,7 +3011,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant, Medical",
-    "retrievedAt": "2026-12-01T07:25:51.174Z",
+    "retrievedAt": "2026-12-01T11:27:03.956Z",
     "sha256": "cdbddcfe04afd77642a95f79d77dc5a667e7598c1e5d13c6ca608900230a3a2a"
   },
   {
@@ -2480,8 +3020,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.184Z",
+    "retrievedAt": "2026-12-01T11:27:03.972Z",
     "sha256": "f71f2ca48d0c310fd555fb8adf53fae887fcdfc7b148b9b8084248dc3fe573ee"
+  },
+  {
+    "npi": "1306911045",
+    "roleId": "d16-d89e3b8c9212defea918a0b08832bf61",
+    "nppes": "found",
+    "specialty": "other_mental_health",
+    "primaryTaxonomy": "Neurological Surgery",
+    "retrievedAt": "2026-12-01T11:27:04.239Z",
+    "sha256": "2b601d5f3a7de74ee2de1cced1f7db498f36f816035fe691d429fead700eda14"
   },
   {
     "npi": "1669534707",
@@ -2489,7 +3038,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.457Z",
+    "retrievedAt": "2026-12-01T11:27:04.236Z",
     "sha256": "fa7ffa925fa6c57d81e129249536dc2f8374ff68718c6dfb9145a84282059901"
   },
   {
@@ -2498,7 +3047,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.457Z",
+    "retrievedAt": "2026-12-01T11:27:04.257Z",
     "sha256": "9edc81afeb434631f08b3630faab9f2bd54999ffa252cb940e24053336258dce"
   },
   {
@@ -2507,7 +3056,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.467Z",
+    "retrievedAt": "2026-12-01T11:27:04.232Z",
     "sha256": "5913d0bb97a18bc5627186fd4a08f66a2e08169858c0a3d42538ccefa098c820"
   },
   {
@@ -2516,7 +3065,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Pediatrics",
-    "retrievedAt": "2026-12-01T07:25:51.457Z",
+    "retrievedAt": "2026-12-01T11:27:04.229Z",
     "sha256": "7983d812605cfdcd99f2e8e5e7c211319b5ef5c342ec57521de955421d855251"
   },
   {
@@ -2525,7 +3074,7 @@
     "nppes": "found",
     "specialty": "other_mental_health",
     "primaryTaxonomy": "Psychiatry & Neurology, Neurology",
-    "retrievedAt": "2026-12-01T07:25:51.467Z",
+    "retrievedAt": "2026-12-01T11:27:04.244Z",
     "sha256": "2226f0e7f0c9921aab4bab502db5d24d145b278d546ec2ad4f52e78d520220b5"
   },
   {
@@ -2534,7 +3083,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.467Z",
+    "retrievedAt": "2026-12-01T11:27:04.535Z",
     "sha256": "654f71f82d6ef762aaba59979f0002b03a8308266a2145a1e06a40a7fe64335a"
   },
   {
@@ -2543,7 +3092,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.743Z",
+    "retrievedAt": "2026-12-01T11:27:04.512Z",
     "sha256": "4b2b5c788d733465810f8da0ecef6abdf2827aa115f18796395520ed72b3e245"
   },
   {
@@ -2552,7 +3101,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.744Z",
+    "retrievedAt": "2026-12-01T11:27:04.515Z",
     "sha256": "668fc2edebfd073a4ffb6881b89b08bfafc4df8fd775688a8d9e2ac6f5a76de1"
   },
   {
@@ -2561,7 +3110,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:51.743Z",
+    "retrievedAt": "2026-12-01T11:27:04.521Z",
     "sha256": "2d23ccc3538cb7607e8e14d05f3f3512d631ec86ad1e8588d87b1b24250bad7d"
   },
   {
@@ -2570,8 +3119,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.744Z",
+    "retrievedAt": "2026-12-01T11:27:04.529Z",
     "sha256": "289b1c8fe4f408cc86ea8fb38ef59681beed77b5a4da6bce98e248f00edd5dd9"
+  },
+  {
+    "npi": "1093344194",
+    "roleId": "d16-bf17ba589842ef403b43dc112bd4498b",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:04.529Z",
+    "sha256": "dbb0829833d3f94a2463cf2ca60cdcaadde87053d740cf6aff1f052f6b7672a2"
+  },
+  {
+    "npi": "1134359573",
+    "roleId": "d16-dd76c0aba8ae96ccdbe9fb32f4fc2df6",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:04.805Z",
+    "sha256": "30a7c5d87e503de37873ceb6c6cd6a716ba8a4bbe61db2b6db9b80c8145fd210"
   },
   {
     "npi": "1699500751",
@@ -2579,7 +3146,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:51.727Z",
+    "retrievedAt": "2026-12-01T11:27:04.810Z",
     "sha256": "a6e129135a67d14ce84e5834c5dccd30f9d76fa2f70cfd45754d4c3e7f942ab5"
   },
   {
@@ -2588,7 +3155,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:51.749Z",
+    "retrievedAt": "2026-12-01T11:27:04.788Z",
     "sha256": "3f23f4ac7ef6b744182199326ff5e53cd24a2ace90f0c90f8de34c82545f693e"
   },
   {
@@ -2597,7 +3164,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.041Z",
+    "retrievedAt": "2026-12-01T11:27:04.793Z",
     "sha256": "c9ed14bfeb60fbd64b92cc864060d315275862f82f643a2d4aefc821dff06fd8"
   },
   {
@@ -2606,8 +3173,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.045Z",
+    "retrievedAt": "2026-12-01T11:27:04.795Z",
     "sha256": "3d451b7229261ec7c48ed9b0113b8b55dabe8e5d3170c6f108bb2bce5a28eafe"
+  },
+  {
+    "npi": "1750737706",
+    "roleId": "d16-f7c0e44541f71f3fdd67b9845ac6a143",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:04.805Z",
+    "sha256": "1a2463a493af44103351e89d55364b6ab25c4e0f2083fc9d4469a85fdceabb37"
   },
   {
     "npi": "1497707574",
@@ -2615,7 +3191,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.045Z",
+    "retrievedAt": "2026-12-01T11:27:05.089Z",
     "sha256": "a7ed4a636a876417b6573062c0cfa128b629fe702315bf2c2dbc623dd15564f0"
   },
   {
@@ -2624,8 +3200,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.041Z",
+    "retrievedAt": "2026-12-01T11:27:05.085Z",
     "sha256": "300d3d15b5df138b0aea880dd5781647f88e04a0f1664c395b87cba14f9f13ff"
+  },
+  {
+    "npi": "1295153492",
+    "roleId": "d16-dcb89aa7f7358cd099fae52c1e7bc999",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:05.096Z",
+    "sha256": "096bef0d3f14279cbefe8ba738fba2e0e2991a0ca15db6f90157382c34cab787"
   },
   {
     "npi": "1508872490",
@@ -2633,7 +3218,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.044Z",
+    "retrievedAt": "2026-12-01T11:27:05.100Z",
     "sha256": "3d4ef40b290bff133b1a9f333acec438c2b269e966668880e06144d56afb99e3"
   },
   {
@@ -2642,7 +3227,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.040Z",
+    "retrievedAt": "2026-12-01T11:27:05.081Z",
     "sha256": "5f5a90abeb38db5fb94cf8edf6d0c5dffe6fdeb3770c10a02145f85dfa3cdad9"
   },
   {
@@ -2651,7 +3236,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.326Z",
+    "retrievedAt": "2026-12-01T11:27:05.104Z",
     "sha256": "6498f20e002b64957ab9111d4c60026d7b20f819f164cc9efa23d51badf72b50"
   },
   {
@@ -2660,7 +3245,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.315Z",
+    "retrievedAt": "2026-12-01T11:27:05.361Z",
     "sha256": "38ef60ee893f8a58402e6627fc4828060f788faccb21c1edb26d0c9c3fa376ee"
   },
   {
@@ -2669,7 +3254,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.309Z",
+    "retrievedAt": "2026-12-01T11:27:05.356Z",
     "sha256": "5701fdab18741ca1240df4c8543fcfc2486131e03e672aa401d5d87b75b5b05a"
   },
   {
@@ -2678,7 +3263,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.315Z",
+    "retrievedAt": "2026-12-01T11:27:05.362Z",
     "sha256": "7c2747fbd9c192a99d1e3d349e864c503964334829c9924c1637cfab6f67e606"
   },
   {
@@ -2687,7 +3272,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.309Z",
+    "retrievedAt": "2026-12-01T11:27:05.382Z",
     "sha256": "c1e175722e1c465dc8b942d2b25de38859616469bfe0f889871668e5533bfa71"
   },
   {
@@ -2696,7 +3281,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.305Z",
+    "retrievedAt": "2026-12-01T11:27:05.373Z",
     "sha256": "b58f2479376b6ac653829771fa145187060056b42d0c34446634b290522b6427"
   },
   {
@@ -2705,7 +3290,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.588Z",
+    "retrievedAt": "2026-12-01T11:27:05.369Z",
     "sha256": "cd04a1680d692be7be65bdd6e0100f28c06a9b9ca30e204c1098043bef6710e5"
   },
   {
@@ -2714,7 +3299,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.592Z",
+    "retrievedAt": "2026-12-01T11:27:05.629Z",
     "sha256": "5b63ce22fb35f4e43ab470f5e35b3e3ed8db508db1d6a737efdc07714bca51aa"
   },
   {
@@ -2723,7 +3308,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.598Z",
+    "retrievedAt": "2026-12-01T11:27:05.653Z",
     "sha256": "49ac2c87fea2bda48b7ff3e75d3073469c88cdd2bbfb57a57f8742d1a6bf7a5e"
   },
   {
@@ -2732,7 +3317,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.609Z",
+    "retrievedAt": "2026-12-01T11:27:05.643Z",
     "sha256": "5ee2296eb5ebfd89b33e192a548c90d0db05d3ecf50c313cded315fa3da50ada"
   },
   {
@@ -2741,8 +3326,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.609Z",
+    "retrievedAt": "2026-12-01T11:27:05.649Z",
     "sha256": "bb68c440eb796b4de98ec46b35cb31da4027cbda1c3acc865d5103fd358c7c43"
+  },
+  {
+    "npi": "1578808358",
+    "roleId": "d16-c66b1fb200f5a1090af8395625fa68dc",
+    "nppes": "found",
+    "specialty": "other_mental_health",
+    "primaryTaxonomy": "Nurse Practitioner, Psych/Mental Health",
+    "retrievedAt": "2026-12-01T11:27:05.642Z",
+    "sha256": "aebfdc440352f800d54c99ceaf441ad75bb09a80b91e56265725980a80e3e21e"
   },
   {
     "npi": "1881776805",
@@ -2750,7 +3344,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.593Z",
+    "retrievedAt": "2026-12-01T11:27:05.643Z",
     "sha256": "698c0e1f1c9069747eebb0602b718a554fd6861fdea41b652dc9874e58f934ab"
   },
   {
@@ -2759,7 +3353,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.882Z",
+    "retrievedAt": "2026-12-01T11:27:05.902Z",
     "sha256": "d847762952e77c09a387398c33e59b001ee7bbdb0ba0730483897c7d659a36df"
   },
   {
@@ -2768,7 +3362,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.882Z",
+    "retrievedAt": "2026-12-01T11:27:05.909Z",
     "sha256": "d373cb1c0ba4a8925dc355020a5c67100e3b0aaf49a1eb7c692cb52f0cca54a6"
   },
   {
@@ -2777,7 +3371,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:52.882Z",
+    "retrievedAt": "2026-12-01T11:27:05.903Z",
     "sha256": "c3a6bf9571b7a789bb536ff50e8e8c16906efea70d80221fe59d99034c06bc8d"
   },
   {
@@ -2786,7 +3380,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.872Z",
+    "retrievedAt": "2026-12-01T11:27:05.903Z",
     "sha256": "a71b59ad57100040330eefd74c6fae9664ceb7ccaa40afb59308dbaea00ab5e1"
   },
   {
@@ -2795,7 +3389,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.881Z",
+    "retrievedAt": "2026-12-01T11:27:05.912Z",
     "sha256": "57cf590e3ec57fde0ccc51789311d35c7c0d4c4d0cb43c66d69ddc670e42c66e"
   },
   {
@@ -2804,7 +3398,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:52.881Z",
+    "retrievedAt": "2026-12-01T11:27:05.910Z",
     "sha256": "71fa17956a4e06f1f0a0b1e3bc4b9b7979d230db981d30278e35be6812acd821"
   },
   {
@@ -2813,7 +3407,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.418Z",
+    "retrievedAt": "2026-12-01T11:27:06.182Z",
     "sha256": "596fdabb2ee2aab48bee4bb8c9e62303f3c87ca75b33b84cc372e32b24b7fa3d"
   },
   {
@@ -2822,7 +3416,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.419Z",
+    "retrievedAt": "2026-12-01T11:27:06.173Z",
     "sha256": "3a71e8172525bc0c4c5e946b56b02ae32ae46f68555c8d216d1cdb8bd1ed8581"
   },
   {
@@ -2831,7 +3425,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.418Z",
+    "retrievedAt": "2026-12-01T11:27:06.181Z",
     "sha256": "f4833249cf523963e9a44234ff4f2274b1c5daff818cfcb718bc164bbf1e9240"
   },
   {
@@ -2840,8 +3434,17 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.419Z",
+    "retrievedAt": "2026-12-01T11:27:06.177Z",
     "sha256": "565fc63e0903c0cf780a9a28b1057fcb8af17923290ea529e62bdbcc8ca3fbf3"
+  },
+  {
+    "npi": "1154146025",
+    "roleId": "d16-fd60f1c49dbd3f81a65d01d00c8011a9",
+    "nppes": "found",
+    "specialty": "non_mental_health",
+    "primaryTaxonomy": "Physician Assistant",
+    "retrievedAt": "2026-12-01T11:27:06.168Z",
+    "sha256": "5863aba4f9da9e3e45af7a8fd990e04584dd3cef9179244cc13b164178c700b7"
   },
   {
     "npi": "1043871320",
@@ -2849,7 +3452,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.418Z",
+    "retrievedAt": "2026-12-01T11:27:06.173Z",
     "sha256": "9d7f03db3c9eeceb4d8726bf259fec15c2b0eb1e6efed9eb017a1a925508942f"
   },
   {
@@ -2858,7 +3461,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.417Z",
+    "retrievedAt": "2026-12-01T11:27:06.449Z",
     "sha256": "8671dea8cabb2225fa17be1a1baee019c7304bfa6ea35ac3ae2f7d0cb236bc51"
   },
   {
@@ -2867,7 +3470,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.701Z",
+    "retrievedAt": "2026-12-01T11:27:06.449Z",
     "sha256": "0fa7fe6abe375f67b4f95fa10d19424b70ae932f5345f60b80c5db0fc9e72426"
   },
   {
@@ -2876,7 +3479,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.719Z",
+    "retrievedAt": "2026-12-01T11:27:06.446Z",
     "sha256": "9c90d18b3ae2f06cfd50600dad52ce4dc9b2153eb5c95badb3616efd3e19ad91"
   },
   {
@@ -2885,8 +3488,17 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:53.701Z",
+    "retrievedAt": "2026-12-01T11:27:06.463Z",
     "sha256": "abab12145f74ba03f6ad4ddb7265377361f4146a55e899ad5f44c6b6de774afb"
+  },
+  {
+    "npi": "1033221502",
+    "roleId": "d16-c9e7ffe744d35f3e86f1188d56aefd35",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:06.457Z",
+    "sha256": "df2d2c53b9d566cf7cd8006a00cc63883a6469007db1169d373329c6d5b96457"
   },
   {
     "npi": "1659633709",
@@ -2894,7 +3506,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.721Z",
+    "retrievedAt": "2026-12-01T11:27:06.456Z",
     "sha256": "5b8fac27ecaad4157342c2b8a3a256bb6a35e057793157ca9f1658a5aa521872"
   },
   {
@@ -2903,8 +3515,17 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:53.706Z",
+    "retrievedAt": "2026-12-01T11:27:06.722Z",
     "sha256": "b2d1bea0fef836ee5371ab25e464c02793deb1541e9efc454174f644897a2f39"
+  },
+  {
+    "npi": "1154600294",
+    "roleId": "d16-e85dc05763ad00c55b26f31444bba4dd",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:06.723Z",
+    "sha256": "072218dc0bee78e9aeb45edcad5bef1bf8da8e42a4c7b51342fe85f3926b9ad9"
   },
   {
     "npi": "1831288752",
@@ -2912,7 +3533,7 @@
     "nppes": "found",
     "specialty": "non_mental_health",
     "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:53.705Z",
+    "retrievedAt": "2026-12-01T11:27:06.724Z",
     "sha256": "41562f71ce481b13c8ab10f375e3e580591a55dc7e867b1e64c6e69bfbda9759"
   },
   {
@@ -2921,8 +3542,26 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.002Z",
+    "retrievedAt": "2026-12-01T11:27:06.723Z",
     "sha256": "21f914ae76c66bdca0ef8ff241aad3a5b1fd695c1f11644ef317f9658dd4116c"
+  },
+  {
+    "npi": "1306469200",
+    "roleId": "d16-febfd77e4075cf25e38dc9c13e52b12d",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:06.724Z",
+    "sha256": "65d405064ac957ff0e2c613620b6e1b223a6f9d82672a63c2aa66c19e6440506"
+  },
+  {
+    "npi": "1992793384",
+    "roleId": "d16-c231460040fee6b6c546678366474bf5",
+    "nppes": "found",
+    "specialty": "match",
+    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "retrievedAt": "2026-12-01T11:27:06.729Z",
+    "sha256": "78d27e1a12f5501237e6b57216a436330f2d183a1a85bbc80e77e26dd4efdedf"
   },
   {
     "npi": "1770746232",
@@ -2930,7 +3569,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.001Z",
+    "retrievedAt": "2026-12-01T11:27:06.993Z",
     "sha256": "35a65434b8210a83f8b0ca8663aee5994ecbaaf1c3cca938cbb51ffe8b95ddc4"
   },
   {
@@ -2939,7 +3578,7 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:53.985Z",
+    "retrievedAt": "2026-12-01T11:27:06.976Z",
     "sha256": "0d7803a9205a963a16fa3b0ac6d5113b878e4c3f2c09658d9a9e3c8463066832"
   },
   {
@@ -2948,655 +3587,16 @@
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.012Z",
+    "retrievedAt": "2026-12-01T11:27:06.980Z",
     "sha256": "ba5d9ad7de48d414310d2669de28201a4e2ba2224b51501cd7e27682d6a22534"
   },
   {
     "npi": "1811983596",
-    "roleId": "d16-9c6ec190958952651eafc7bdea7cde68",
+    "roleId": "d16-da5597708529ae8d01323e36da9ac9c0",
     "nppes": "found",
     "specialty": "match",
     "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.001Z",
+    "retrievedAt": "2026-12-01T11:27:06.992Z",
     "sha256": "a56c18f1ff82a47f3e72550fb31f252abf33d47970bc8baef51cab0955e3835d"
-  },
-  {
-    "npi": "1790836104",
-    "roleId": "d16-3ff11c2d63bc59fa20e3c69e5c7d03b1",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.011Z",
-    "sha256": "3d6075b965ce3d13ed3dd6f718c6821fbbf68921ad1be5cfae83c8681e2c7aa6"
-  },
-  {
-    "npi": "1063737153",
-    "roleId": "d16-15e7207a60eb6414f98e1e60225bd665",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.294Z",
-    "sha256": "662219b9d933bfc959a9ca577a43aceab4a2ba68b969abb1557d529aeff22b49"
-  },
-  {
-    "npi": "1750489845",
-    "roleId": "d16-0aaf84bd4e31a5f12e7d5cdbd9175ae7",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.293Z",
-    "sha256": "7faec36b082a98aab6d1e94aab7530386a119a23a278052dcd40e650ea3fe13e"
-  },
-  {
-    "npi": "1235585233",
-    "roleId": "d16-003e0f2bffb6e4cbb42753bb7be4ecc4",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.284Z",
-    "sha256": "76bbdfd8567b0e5cd9efa6be1c285c67fb5d5340548fe7ae0512999efddf6ed3"
-  },
-  {
-    "npi": "1578023040",
-    "roleId": "d16-56cd7c7816b9362a09e528ca49a8ac8e",
-    "nppes": "found",
-    "specialty": "other_mental_health",
-    "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:54.284Z",
-    "sha256": "2591bf9e3d8b7228d6634ae31cd859ca3161a2ab04d6da427a80c5ce1b4b9d53"
-  },
-  {
-    "npi": "1821674516",
-    "roleId": "d16-901a51f002e0089c098f2105acbdbd2f",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.308Z",
-    "sha256": "14061d8fe807cc33c588c81255d1e910fcb33d748f77e1f95c09d32f998cc725"
-  },
-  {
-    "npi": "1306053285",
-    "roleId": "d16-922f92ad5aabdaa68b76fcba6313b9d6",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.307Z",
-    "sha256": "b7bc9b762138da25a3eec99ebed4b698796b4aeb122cc9b1b40a889be2659a16"
-  },
-  {
-    "npi": "1326235896",
-    "roleId": "d16-a505042c678caa86249c5f0b19c1e5ce",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.577Z",
-    "sha256": "cbafac05785176af75c34945edac0ecd3f3b140a336b030bab4db7cbdd77952e"
-  },
-  {
-    "npi": "1568475424",
-    "roleId": "d16-90bc92bdae5425fd8b6c5f3604b13494",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.597Z",
-    "sha256": "3425973e295dae623737edb11a9fcbd031d594046bc5d8393e839090f6edcaa1"
-  },
-  {
-    "npi": "1144206087",
-    "roleId": "d16-9b24896c70a32d7b78413b4da0ddadd3",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.577Z",
-    "sha256": "9d3f3a9e5f9f80b7ad08ccbc7fb5f57d94a26f84781ce25f42d9f85863ae437c"
-  },
-  {
-    "npi": "1881987071",
-    "roleId": "d16-5267bc1e6966a2c11ee899997079aa71",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.566Z",
-    "sha256": "dda4e5f6dcfbf60e4b3acd0e23e8b57f7bf1eabee85f10ccae070f02af948b8b"
-  },
-  {
-    "npi": "1710037593",
-    "roleId": "d16-3fdf760b4688a41beb8c1c91d97b45c0",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.587Z",
-    "sha256": "7089fdec367d0c6ad5320d8ab02752cedfd6fe62f6a20ea9f23cc8a853610edf"
-  },
-  {
-    "npi": "1336407790",
-    "roleId": "d16-1aca62674d1183852d8b627932935cd9",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.577Z",
-    "sha256": "0903158a4368dd1921e9edafd57d0570fab9819d8c1488a653d6a2d3320ac0d9"
-  },
-  {
-    "npi": "1114964327",
-    "roleId": "d16-010acbd4dc21f6c62503d25a6894e855",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.893Z",
-    "sha256": "50659d107fb828728b72ed6ea53fbe5fec2f1545f2467edd3334759498046e8f"
-  },
-  {
-    "npi": "1033799168",
-    "roleId": "d16-2265ac45eed4628b9009bbe4d99397d8",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.907Z",
-    "sha256": "38473ec92b6c5235d8d6073e16cb4acc55dc0a8a9ca0ee11ff9bf81ee88a23f5"
-  },
-  {
-    "npi": "1770823254",
-    "roleId": "d16-94a72593941eb6f567b27864217cd166",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.892Z",
-    "sha256": "7d806944fee527459082c9f01336c2c845376b6084801c31b32faec2c219cd0b"
-  },
-  {
-    "npi": "1942567185",
-    "roleId": "d16-015f157d7861fac15b59ffe5abb912ba",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.901Z",
-    "sha256": "ab97c1bd8dcd9c69d66157b8d60fbba7681da52e568ace7d5f8436711af72617"
-  },
-  {
-    "npi": "1891851648",
-    "roleId": "d16-09345f5d6d76785e1e6e75d6483ad3f5",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.880Z",
-    "sha256": "ee70a9318b815bcf7aa1e8665a989d225d8bd709042274a23c2cfc16ba97cba6"
-  },
-  {
-    "npi": "1275769762",
-    "roleId": "d16-9c26e7ba543e35f9d4fee40af40bcf09",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:54.893Z",
-    "sha256": "f5753e7a209b1829881c51d8f201b33177263b63603feecd364fd6ee20fe6b67"
-  },
-  {
-    "npi": "1255371894",
-    "roleId": "d16-60ea7730d1c9edcbf0ed875543ce021f",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.184Z",
-    "sha256": "f0aa0d20401e3844bef5a5882de949d1c96233ead6d605b1eb140e3aee214553"
-  },
-  {
-    "npi": "1215382114",
-    "roleId": "d16-23dab17b7ca3fb44d9677410efc75884",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.174Z",
-    "sha256": "584c29899d651575649bba95b478df2221c7e975e2d4dfff8b09714830e52cbf"
-  },
-  {
-    "npi": "1780843599",
-    "roleId": "d16-0f7066e56a3e9607b29fdf8599f61cd8",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.186Z",
-    "sha256": "06b9f204457326ad88c232e1c93860206e9919731a1d34ee68dab4237801e52a"
-  },
-  {
-    "npi": "1316301633",
-    "roleId": "d16-27d91c3b3b8964751fdcc1b5e2aa0f97",
-    "nppes": "found",
-    "specialty": "other_mental_health",
-    "primaryTaxonomy": "Psychiatry & Neurology, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:55.190Z",
-    "sha256": "c90a103b8be4abfa8cea704b292aa0ae8d3dca1e05b8020115a3d60b4181351d"
-  },
-  {
-    "npi": "1891889374",
-    "roleId": "d16-80f8b163d9150f873a6efafec2a5dd07",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.202Z",
-    "sha256": "d38238e894e40a6f6bba1ba07859f75182c940654d91e657e45e8aba7efbb960"
-  },
-  {
-    "npi": "1609491984",
-    "roleId": "d16-5f4773057c5714562255f2a6bda415cb",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.191Z",
-    "sha256": "5cd5f12e45e9c83c2be7baccbb10e4776cd32eff35bc6cdf70cc102a70209257"
-  },
-  {
-    "npi": "1386208023",
-    "roleId": "d16-6002dacb5018ad9d94016757c2db8b01",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.490Z",
-    "sha256": "a051daa5b2892c84d45ad5d2625b0b564fd9839c78f75ea301badb9405cff883"
-  },
-  {
-    "npi": "1487915237",
-    "roleId": "d16-7da6f943fc4fa33c1e6318d401ee0818",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.484Z",
-    "sha256": "b5f217dd7cbead991f48fee2553034b787457fbd132c10b731ef2d114555d455"
-  },
-  {
-    "npi": "1861805269",
-    "roleId": "d16-29441ebb0d77644920dc9ca342957e7d",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.472Z",
-    "sha256": "ed6fc12a949f788c47441442c13d5464e5c6fdd774b1b5da8fe45594a847d777"
-  },
-  {
-    "npi": "1861758518",
-    "roleId": "d16-1c7a0a57e2a72dbea6497cc7798a2763",
-    "nppes": "found",
-    "specialty": "non_mental_health",
-    "primaryTaxonomy": "Emergency Medicine",
-    "retrievedAt": "2026-12-01T07:25:55.485Z",
-    "sha256": "14adfc2ac84b8872692971d8101f39bd736aca3a15c74262d0939ca0ccb165b8"
-  },
-  {
-    "npi": "1780328377",
-    "roleId": "d16-64e433f63918158b49c4b01be9b4e159",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.485Z",
-    "sha256": "a2bfd071a207788c5e7a210d7a3a89c179533f3f56079fe0dcb123e362c8a2e4"
-  },
-  {
-    "npi": "1063876621",
-    "roleId": "d16-470fc01e78c7517cf337a37efcd98758",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.494Z",
-    "sha256": "139db38bb16cba3f430d94b97372f4df3f2d89ac252d828f0969e0f82047e99e"
-  },
-  {
-    "npi": "1215153275",
-    "roleId": "d16-7fa05da698d1cce248f184111c5a17ef",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.789Z",
-    "sha256": "38a7ca63ff26073f789173555b4661f6289f5e58f8db9d3d6667e7daa57dde5d"
-  },
-  {
-    "npi": "1245558105",
-    "roleId": "d16-9f66ca4f83bb5f6d0b92045130a4f6fb",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.799Z",
-    "sha256": "570ff7c7a7f88aa2c558def8996bf00b20838e9b9846f3d217b14d024c8d7cbb"
-  },
-  {
-    "npi": "1093748519",
-    "roleId": "d16-25ac947eb4a95309e10ab6559f02f811",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.799Z",
-    "sha256": "b3bb6d8317e55bf02cdbb19dc92811e73cb54e36fc833a189080bdf1293476f6"
-  },
-  {
-    "npi": "1043281678",
-    "roleId": "d16-0fac0365df8aa8fd1e6ea60ef5406207",
-    "nppes": "found",
-    "specialty": "non_mental_health",
-    "primaryTaxonomy": "Physician Assistant, Medical",
-    "retrievedAt": "2026-12-01T07:25:55.790Z",
-    "sha256": "86fc2569ca65107529550d0889395baac39725f1427cccad875a15e764e7d82f"
-  },
-  {
-    "npi": "1861620320",
-    "roleId": "d16-297fa1eb63791f99f28b1b6c40e8cf68",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.789Z",
-    "sha256": "3aca7ec121b1bc9e7f1e3f3fad144da60a1dd1070edebd2cb115ef2b4fe1b779"
-  },
-  {
-    "npi": "1295021012",
-    "roleId": "d16-062aeb4d23e3a671355dd549cd1b7956",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:55.788Z",
-    "sha256": "81e1557ee7bcef35d04335c50274ae939b3ac68f02c27d959bca2d34018d5795"
-  },
-  {
-    "npi": "1861544405",
-    "roleId": "d16-29c343b366131af93706d8d0c47e3a07",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.082Z",
-    "sha256": "a4b096706d5a97cdde87e51f79dfa2f42486ad7bdb24dfa90e89942f1e0286ee"
-  },
-  {
-    "npi": "1831123066",
-    "roleId": "d16-3e28516be14210a18b375661d3a50455",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.072Z",
-    "sha256": "ccd9a6cbf4d4ccc3248af144f38c7d539a54cab0305d234735c78d3497b5eeb1"
-  },
-  {
-    "npi": "1487622437",
-    "roleId": "d16-4296b640d7ad0930a58e4d0be8d25f03",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.092Z",
-    "sha256": "5c7909eec9cb3faf2a0638d4b978dc56db7b2d3c21b0b09fe79aff9c4b3bf0c7"
-  },
-  {
-    "npi": "1265213169",
-    "roleId": "d16-5103fb42b3a79afe101004a0b9926f6a",
-    "nppes": "found",
-    "specialty": "non_mental_health",
-    "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:56.082Z",
-    "sha256": "217010dc53a7837d3d06f42057e553f06b226aff2bc36b32b41171022ad8ec10"
-  },
-  {
-    "npi": "1871754036",
-    "roleId": "d16-7784632ecaeff509fc8fa3951b2ff2c3",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.083Z",
-    "sha256": "13de0056cec8302f1715fb299ef79bccf2b94909f2b6061f81e4d5d77eb5f90a"
-  },
-  {
-    "npi": "1497719132",
-    "roleId": "d16-6cf8c1c14ca210aa8f81fbfb72b61e71",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.083Z",
-    "sha256": "81674e5b3666d6f76029cc7096a84f24b48874d743e6fca69a400d820516fb96"
-  },
-  {
-    "npi": "1932455854",
-    "roleId": "d16-1bdd4c732dd78336fceb61b28201505b",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.359Z",
-    "sha256": "2dc82c10817371814cc462700ce19d65e552bad6d5aeb058e5861d229a4d8f87"
-  },
-  {
-    "npi": "1790742419",
-    "roleId": "d16-026ebfbf8257fb68374e291e84c4ae60",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.363Z",
-    "sha256": "6114f28705941d299a9deecb2571d54c06134198ea4664ca4e2b093d3f8c2590"
-  },
-  {
-    "npi": "1487031373",
-    "roleId": "d16-1685c5bfc2193672984096a7b7720bd9",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Addiction Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.380Z",
-    "sha256": "f011722465ef71920df4122101db2f12622fd868debb6a149b2ed3ecea873eff"
-  },
-  {
-    "npi": "1578981494",
-    "roleId": "d16-2a27db3dc544ed16227adef38af6d8ba",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.380Z",
-    "sha256": "620217042e2c8171debb4a5d02733bf0876fcc1e941f5f41c5e31bcd7a1a296c"
-  },
-  {
-    "npi": "1508259730",
-    "roleId": "d16-25377edd7e78ad2ab8604bc5f79f8d8f",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.364Z",
-    "sha256": "cf4868f0dba05b2720bdd29eb5590f3a0e10ff1b237145f792c5276301d99f9f"
-  },
-  {
-    "npi": "1700984580",
-    "roleId": "d16-60442f7f8793e49bccc803c581e65d14",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.375Z",
-    "sha256": "749a235226193c28aec16bb06d32ec58f8fd6627e62f8582ec743916440ba871"
-  },
-  {
-    "npi": "1669166096",
-    "roleId": "d16-88bf2f79fe0c1588b7c074196d11c9bd",
-    "nppes": "found",
-    "specialty": "non_mental_health",
-    "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:56.658Z",
-    "sha256": "750ce350c29af26b4dfb4b521d26bbac62f216637d17dd06bf8098e7eb7f4f73"
-  },
-  {
-    "npi": "1932745585",
-    "roleId": "d16-4fa5ffaa8adb7208a2a28ee03127b015",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.647Z",
-    "sha256": "f9acdaf2601acaa662a96bb3ee13feac4ef09f3ff5e6a58db2d692c6674bce9c"
-  },
-  {
-    "npi": "1376685354",
-    "roleId": "d16-72910995f887249b029f2cfdd5d29a8b",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.658Z",
-    "sha256": "d653683cc78053a38e64d94b437378b16ea6e1bce48131f6f539314c6d2df228"
-  },
-  {
-    "npi": "1902212426",
-    "roleId": "d16-4237a02d6b9428d58870e53d5f6d007c",
-    "nppes": "found",
-    "specialty": "non_mental_health",
-    "primaryTaxonomy": "Physician Assistant",
-    "retrievedAt": "2026-12-01T07:25:56.668Z",
-    "sha256": "fd227df7da340a69c5ff826dfc8411ddfe442e31c44375db653b6432729a7540"
-  },
-  {
-    "npi": "1750393237",
-    "roleId": "d16-48498f056fc476ca93aacea8fd2a03e5",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.659Z",
-    "sha256": "2af3c36b882d298dbac2b87b069c0fe16c7ed178a9c74e427b6b7a002f93cbb9"
-  },
-  {
-    "npi": "1649981655",
-    "roleId": "d16-709a642f6c5e4a3fdf7162f83304e429",
-    "nppes": "found",
-    "specialty": "other_mental_health",
-    "primaryTaxonomy": "Nurse Practitioner, Psych/Mental Health",
-    "retrievedAt": "2026-12-01T07:25:56.658Z",
-    "sha256": "147db257dfe3ea38724c4c1d12751f5d1e4222a4ba9667c3830af54e1bc347e0"
-  },
-  {
-    "npi": "1639829328",
-    "roleId": "d16-77ff4ce23e341f4e5a56a12931369bb7",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.946Z",
-    "sha256": "1ff7aa376031dbb1acd5a90b8d312479603d29648c645d80c0283c646e81d7b0"
-  },
-  {
-    "npi": "1982993960",
-    "roleId": "d16-5b0a94cb89e2f14a16a83c0be8430e3e",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.946Z",
-    "sha256": "c67c507f3eef074711071c6a8180b2299ec8df0973d78e516d373e33c7fd6f84"
-  },
-  {
-    "npi": "1699839746",
-    "roleId": "d16-26737ae2f162d4114662392cfa20f914",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.945Z",
-    "sha256": "a619458c72281c0c7d1deedbfcf778cf4c58dd0cfa78263904bc7713b89fda23"
-  },
-  {
-    "npi": "1619067212",
-    "roleId": "d16-195f1e8d0c5460b8226ddf3113d4fa84",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:56.958Z",
-    "sha256": "535ee0768780c5fea711438440b56929e646c26fe068f67af6869e4e3eb5d94c"
-  },
-  {
-    "npi": "1326021551",
-    "roleId": "d16-aa304b04fc161d227ad36452ce69df01",
-    "nppes": "found",
-    "specialty": "other_mental_health",
-    "primaryTaxonomy": "Psychologist, Clinical",
-    "retrievedAt": "2026-12-01T07:25:56.931Z",
-    "sha256": "f6e4594ed0cb5c36d3d6a5804ef19f1ec6280ab733f6d766d40b6edeb04f31e9"
-  },
-  {
-    "npi": "1215728191",
-    "roleId": "d16-69444f71ad362a6adc7c971e18137620",
-    "nppes": "found",
-    "specialty": "other_mental_health",
-    "primaryTaxonomy": "Psychologist, Clinical",
-    "retrievedAt": "2026-12-01T07:25:56.946Z",
-    "sha256": "55687421d6ff57d5541bdaa8b34ecd0438c4cd838515c2ca0b5e4286964e398d"
-  },
-  {
-    "npi": "1962997908",
-    "roleId": "d16-8033c50c996fdf6b43bb2aea017b7aa3",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.251Z",
-    "sha256": "74cda4ef2b1248769156e81022c598291e55eaccf012f8f3104ebd66977423b2"
-  },
-  {
-    "npi": "1295704393",
-    "roleId": "d16-180b1ed58c2ecd03b04d83d7fb6b2c9d",
-    "nppes": "found",
-    "specialty": "non_mental_health",
-    "primaryTaxonomy": "Preventive Medicine, Addiction Medicine",
-    "retrievedAt": "2026-12-01T07:25:57.239Z",
-    "sha256": "c222e57de875823f432201c330278adc35885dc7900669133301adf0dbd84978"
-  },
-  {
-    "npi": "1922201409",
-    "roleId": "d16-73f8db374fb3fc0745d25e26d8a3365b",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.233Z",
-    "sha256": "c9fdcd6586691d244af0598e6562015b3332e42e40578d2042a574089ccb8bce"
-  },
-  {
-    "npi": "1275273930",
-    "roleId": "d16-52ab26c437c0dec44d2c8b29f6c4900a",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.234Z",
-    "sha256": "841ada0523bcf183baf9ab34217c02fc9b93ef1253581dbfb354100d2edd7c0a"
-  },
-  {
-    "npi": "1336675396",
-    "roleId": "d16-1aab4b96eaf0db03a19a581bbcdec38a",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.240Z",
-    "sha256": "3cdd282f208132b1421969c7b0f0a30881fa1408c671c027cae058149ca60e03"
-  },
-  {
-    "npi": "1487677787",
-    "roleId": "d16-2dceb9df6cb3ec9865b1815bbb2637d8",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.234Z",
-    "sha256": "d7f818ca1426a568e55895742fd7dc189f621f806e5fa08164c5aba99d9ec773"
-  },
-  {
-    "npi": "1598076705",
-    "roleId": "d16-ac39f7cba0c142878bdfb20baea7ffec",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.549Z",
-    "sha256": "9a647332527e37af49cc656bf98cea33128542144e85423c543d89ccd72bbf59"
-  },
-  {
-    "npi": "1164781241",
-    "roleId": "d16-1d04094d674b1ca8f3ec7a8063a52bdd",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.548Z",
-    "sha256": "666cd942dd76b6b6d1b8b38332a1ac84bf9fd2beb506ab8d96ffde51358d317c"
-  },
-  {
-    "npi": "1912402900",
-    "roleId": "d16-7a7526e28a9a367763554d75e8b121bc",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.549Z",
-    "sha256": "aaa0c8e23df0ed6bf54e74f75deb9a6a76565acad133a849e19313dbe597faa2"
-  },
-  {
-    "npi": "1144411844",
-    "roleId": "d16-6c0b4deb80a4192159fa5fe889ffe666",
-    "nppes": "found",
-    "specialty": "match",
-    "primaryTaxonomy": "Psychiatry & Neurology, Psychiatry",
-    "retrievedAt": "2026-12-01T07:25:57.544Z",
-    "sha256": "7dfb0b7cd91528159e905f6eadbbe5295bd831f80fa20230843160a5a0cae6a7"
   }
 ]

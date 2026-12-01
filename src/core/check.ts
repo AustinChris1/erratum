@@ -15,11 +15,14 @@ export type CheckResult = {
   directoryProvenance: Provenance | null;
   state: string | null;
   snapshot: { query: string; finishedAt: string } | null;
+  exclusionsChecked: boolean;
 };
 
 // Re-fetches the listing live; falls back to the dated snapshot row and says so.
-export async function checkListing(payer: PayerKey, roleId: string, now = new Date()): Promise<CheckResult | null> {
-  const [live, snap] = await Promise.all([fetchListingLive(payer, roleId), Promise.resolve(findInSnapshots(payer, roleId))]);
+export async function checkListing(payer: PayerKey, roleId: string, now = new Date(), hint?: { specialty?: string | null; state?: string | null }): Promise<CheckResult | null> {
+  const live = await fetchListingLive(payer, roleId);
+  const liveState = live.listing?.locations.find((l) => l.state)?.state ?? null;
+  const snap = findInSnapshots(payer, roleId, { specialty: hint?.specialty, state: hint?.state ?? liveState });
   const listing = live.listing ?? snap?.listing ?? null;
   if (!listing) return null;
   const registry = listing.npi ? await lookupNppes(listing.npi) : null;
@@ -46,6 +49,7 @@ export async function checkListing(payer: PayerKey, roleId: string, now = new Da
     directoryProvenance: "provenance" in live ? live.provenance : null,
     state,
     snapshot: m ? { query: m.query, finishedAt: m.finishedAt } : null,
+    exclusionsChecked: Boolean(ex && listing.npi),
   };
 }
 

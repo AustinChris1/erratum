@@ -69,16 +69,20 @@ export default function Home() {
         <section className="mx-auto max-w-6xl px-6 pb-24">
           <h2 className={H2}>What Cigna&apos;s public file shows</h2>
           <p className="mt-4 max-w-2xl text-ink-2">{s.counts.listings.toLocaleString()} psychiatry listings ({s.counts.uniqueNpis.toLocaleString()} clinicians), {s.snapshot.complete ? "crawled" : `the first ${s.snapshot.pageCount} pages of a crawl still running on`} {new Date(s.snapshot.finishedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. These describe directory records, not clinicians.</p>
+          <h3 className="mt-12 font-serif text-2xl">What the directory claims</h3>
+          <FileBars rows={[{ label: "Office listed as accepting new patients", value: pct(s.counts.acceptingNew, s.counts.listings), note: `${s.counts.acceptingNew.toLocaleString()} of ${s.counts.listings.toLocaleString()} listings` }]} />
+          <h3 className="mt-12 font-serif text-2xl">What the records show</h3>
           <FileBars
             rows={[
-              { label: "Listing says the office accepts new patients", value: pct(s.counts.acceptingNew, s.counts.listings), note: "the directory's own claim, beside 12.4% of calls that booked" },
-              { label: "Record unchanged for more than a year", value: pct(s.counts.olderThan365, s.counts.listings), note: `${s.counts.olderThan365.toLocaleString()} listings` },
-              { label: "Number shared by 10 or more clinicians", value: pct(s.counts.onSharedLine10, s.counts.listings), note: s.topSharedLines[0] ? `one number is listed for ${s.topSharedLines[0].clinicians.toLocaleString()} psychiatrists` : "central scheduling lines" },
-              { label: "Registered outside mental health", value: pct(s.sample.nonMentalHealth, s.sample.size), note: `seeded sample of ${s.sample.size} NPIs` },
-              { label: "No listed number can be dialed", value: pct(s.counts.noDialablePhone, s.counts.listings), note: `${s.counts.noDialablePhone.toLocaleString()} listings` },
+              { label: "Record unchanged for more than a year", value: pct(s.counts.olderThan365, s.counts.listings), note: "a reason to call, not proof the plan never checked" },
+              { label: "Physician registered in another specialty", value: pct(s.sample.nonMentalHealthPhysician ?? 0, s.sample.size), note: `${s.sample.nonMentalHealthPhysician ?? 0} of a seeded sample of ${s.sample.size} NPIs, e.g. Internal Medicine` },
             ]}
           />
-          {s.counts.leieMatches > 0 && <p className="mt-6 max-w-2xl text-ink-2"><span className="font-serif text-2xl text-ink">{s.counts.leieMatches}</span> listings carry an NPI that appears on the HHS OIG exclusion list of providers barred from federal health programs. Erratum flags this on the listing and links to the official search.</p>}
+          <ul className="mt-8 grid max-w-4xl gap-4 text-ink-2 md:grid-cols-2">
+            <li><span className="font-serif text-2xl text-ink">{s.counts.noDialablePhone}</span> listings have no phone number at all, on the clinician or the office record.</li>
+            {s.counts.leieMatches > 0 && <li><span className="font-serif text-2xl text-ink">{s.counts.leieUniqueNpis ?? s.counts.leieMatches}</span> listed clinicians have an NPI and name matching a current HHS OIG exclusion entry with no reinstatement date. Each listing links to the official search.</li>}
+            {s.topSharedLines[0] && <li className="md:col-span-2">One phone number appears on {s.topSharedLines[0].clinicians.toLocaleString()} psychiatry listings. That is usually a central scheduling line, not an error, so Erratum notes it and tells you to ask for the clinician by name.</li>}
+          </ul>
           <Link href="/method" className="mt-6 inline-flex items-center gap-1.5 text-sm underline decoration-rule hover:decoration-ink">Query, hashes and raw sample rows <ArrowRight size={14} /></Link>
         </section>
       )}

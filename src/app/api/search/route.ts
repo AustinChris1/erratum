@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { checkUsPhone } from "@/core/phone.ts";
+import { checkUsPhone, listingPhones } from "@/core/phone.ts";
 import { manifest, searchListings } from "@/core/store.ts";
 import { SPECIALTIES, type SpecialtyKey } from "@/core/taxonomy.ts";
 
@@ -17,13 +17,14 @@ export async function GET(req: NextRequest) {
   const now = Date.now();
   const rows = all.slice(offset, offset + 40).map((l) => {
     const loc = l.locations.find((x) => x.state === state) ?? l.locations[0];
-    const phones = l.phones.map(checkUsPhone);
+    const all = listingPhones(l);
+    const phones = all.map(checkUsPhone);
     return {
       roleId: l.roleId,
       name: l.practitionerName?.text ?? [...(l.practitionerName?.given ?? []), l.practitionerName?.family].filter(Boolean).join(" "),
       npi: l.npi,
       address: loc ? `${loc.line.join(" ")}, ${loc.city ?? ""}, ${loc.state ?? ""} ${(loc.postalCode ?? "").slice(0, 5)}` : null,
-      phone: phones.find((x) => x.dialable)?.display ?? l.phones[0] ?? null,
+      phone: phones.find((x) => x.dialable)?.display ?? all[0] ?? null,
       undialable: phones.length === 0 || phones.every((x) => !x.dialable),
       recordAgeDays: l.lastUpdated ? Math.floor((now - new Date(l.lastUpdated).getTime()) / DAY) : null,
       acceptingPatients: l.acceptingPatients,
