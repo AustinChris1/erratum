@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import type { CheckResult } from "@/core/check.ts";
 import type { Signal, SignalLevel } from "@/core/types.ts";
 import { checkUsPhone } from "@/core/phone.ts";
+import { labelFor } from "@/core/taxonomy.ts";
 
 type Resp = CheckResult & { overallCopy: { label: string; line: string }; error?: string };
 
@@ -82,7 +83,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}>
           <section className="mt-8">
             <h1 className="font-serif text-5xl leading-[1.05] tracking-tight">{name || "Name not listed"}</h1>
-            <p className="mt-2 font-mono text-sm text-ink-2">NPI {l.npi ?? "none"} · listed as {l.specialties.join(", ")} · {data.payer}</p>
+            <p className="mt-2 font-mono text-sm text-ink-2">NPI {l.npi ?? "none"} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
             <ul className="mt-4 space-y-1 text-sm text-ink-2">
               {l.locations.map((x) => <li key={x.id}>{x.line.join(" ")}, {x.city}, {x.state} {x.postalCode}</li>)}
             </ul>

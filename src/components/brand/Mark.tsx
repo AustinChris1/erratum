@@ -6,8 +6,8 @@ export function Mark({ variant = "missing-row", size = 28, className = "" }: { v
   if (variant === "dashed-p") {
     return (
       <svg {...common}>
-        <path d="M9 28V4h8.5a7.5 7.5 0 0 1 0 15H9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="0" />
-        <path d="M17.5 4a7.5 7.5 0 0 1 0 15" stroke="var(--accent)" strokeWidth="3" strokeLinecap="round" strokeDasharray="3.2 3.6" />
+        <path d="M17 4H9v24M9 19h8" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M17 4a7.5 7.5 0 0 1 0 15" stroke="var(--accent)" strokeWidth="3.2" strokeLinecap="round" strokeDasharray="4.2 3.6" />
       </svg>
     );
   }
@@ -24,7 +24,7 @@ export function Mark({ variant = "missing-row", size = 28, className = "" }: { v
     <svg {...common}>
       <rect x="3" y="3" width="26" height="26" rx="5" stroke="currentColor" strokeWidth="2.5" />
       <path d="M8.5 10h15" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-      <rect x="8.5" y="14.5" width="15" height="3" rx="1.5" stroke="var(--accent)" strokeWidth="1.6" strokeDasharray="2.4 2" />
+      <rect x="8.5" y="14" width="15" height="4" rx="2" stroke="var(--accent)" strokeWidth="1.8" />
       <path d="M8.5 22h15" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
     </svg>
   );
