@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { AlertTriangle, CheckCircle2, CircleDot, ExternalLink, FileText, Info, Download, Phone, XCircle } from "lucide-react";
+import { AlertTriangle, CheckCircle2, CircleDot, ExternalLink, FileText, Info, Download, Phone, Stamp, XCircle } from "lucide-react";
+import { Stepper } from "@/components/Stepper";
 import { useEffect, useState } from "react";
 import type { CheckResult } from "@/core/check.ts";
 import type { Signal, SignalLevel } from "@/core/types.ts";
@@ -17,7 +18,7 @@ const LEVEL: Record<SignalLevel, { icon: typeof Info; cls: string; name: string 
   ok: { icon: CheckCircle2, cls: "text-ok", name: "Matches" },
 };
 const ORDER: SignalLevel[] = ["problem", "caution", "info", "ok"];
-const BANNER = { contradicted: "border-problem bg-problem/8 text-problem", call_first: "border-caution bg-caution/8 text-caution", clear: "border-ok bg-ok/8 text-ok" } as const;
+const STAMP = { contradicted: { cls: "border-[#b0301c] text-[#b0301c]", word: "Contradicted" }, call_first: { cls: "border-[#9a5f05] text-[#9a5f05]", word: "Call first" }, clear: { cls: "border-[#2f6b4f] text-[#2f6b4f]", word: "No conflicts" } } as const;
 
 const LANES = [
   { key: "directory", label: "Cigna directory, live", sub: "FHIR PractitionerRole by id" },
@@ -58,8 +59,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
 
   return (
     <div className="mx-auto max-w-4xl px-6 pt-10">
-      <Link href="/check" className="no-print text-sm text-ink-2 hover:text-ink">← Back to search</Link>
-      <p className="mt-6 font-mono text-xs uppercase tracking-[0.18em] text-ink-2">Step 2 of 3 · Listing check</p>
+      <Stepper current={1} hrefs={{ 0: "/check" }} />
 
       <ol className="mt-4 grid gap-2 sm:grid-cols-3" aria-label="Sources checked">
         {LANES.map((lane, i) => {
@@ -90,9 +90,13 @@ export function ListingClient({ roleId }: { roleId: string }) {
             {!data.live && <p className="mt-3 text-sm text-caution">The live directory did not return this listing ({data.liveError}). Showing the snapshot row.</p>}
           </section>
 
-          <motion.section initial={{ scale: 0.98, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ type: "spring", stiffness: 260, damping: 24, delay: 0.1 }} className={`mt-8 rounded-xl border-l-4 px-5 py-4 ${BANNER[data.overall]}`}>
-            <p className="text-lg font-semibold">{data.overallCopy.label}</p>
-            <p className="mt-1 text-ink-2">{data.overallCopy.line}</p>
+          <motion.section initial={{ y: -40, rotate: -6, opacity: 0 }} animate={{ y: 0, rotate: -1, opacity: 1 }} transition={{ type: "spring", stiffness: 200, damping: 18, delay: 0.15 }} className="paper-slip relative mt-10 rounded-sm px-6 py-5 text-[#2a2620] sm:pr-44">
+            <p className="font-serif text-xl italic leading-none">Erratum</p>
+            <p className="mt-2 text-lg font-semibold">{data.overallCopy.label}</p>
+            <p className="mt-1 text-[#5a5446]">{data.overallCopy.line}</p>
+            <motion.span initial={{ scale: 2.2, opacity: 0, rotate: -24, filter: "blur(4px)" }} animate={{ scale: 1, opacity: 1, rotate: -9, filter: "blur(0px)" }} transition={{ delay: 0.75, duration: 0.28, ease: [0.7, 0, 0.84, 0] }} className={`absolute right-5 top-5 hidden items-center gap-1.5 rounded-md border-[3px] px-3 py-1 font-mono text-sm font-bold uppercase tracking-widest mix-blend-multiply sm:inline-flex ${STAMP[data.overall].cls}`}>
+              <Stamp size={15} /> {STAMP[data.overall].word}
+            </motion.span>
           </motion.section>
 
           <section className="mt-8">

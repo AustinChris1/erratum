@@ -28,7 +28,7 @@ export default function Method() {
           <Row key={x!.taxonomy} k={x!.taxonomy === "2084P0800X" ? "Psychiatry" : "Psychologist"} v={<><span className="break-all">{x!.query}</span><br />{x!.listingCount.toLocaleString()} listings, {x!.pageCount} pages, {x!.complete ? "complete" : "partial"}, finished {x!.finishedAt}</>} />
         ))}
       </tbody></table>
-      <p className="mt-2 text-sm text-ink-2">Each page&apos;s URL, HTTP status, retrieval time and SHA-256 are in <code className="font-mono">data/snapshots/cigna/&lt;taxonomy&gt;/&lt;date&gt;/manifest.json</code>.</p>
+      <p className="mt-2 text-sm text-ink-2">Each page&apos;s URL, HTTP status, retrieval time and SHA-256 are in <code className="break-all font-mono">data/snapshots/cigna/&lt;taxonomy&gt;/&lt;date&gt;/manifest.json</code>.</p>
 
       {s && (
         <>
@@ -47,7 +47,7 @@ export default function Method() {
           <p className="mt-3 text-sm text-ink-2">A record timestamp is not a verification date. Plans can verify a listing without changing it, so record age is a reason to call, not a finding about the plan.</p>
 
           <h3 className="mt-8 font-serif text-2xl">Registry sample</h3>
-          <p className="mt-2 text-sm text-ink-2">{s.sample.size} unique NPIs, chosen by {s.sample.seed}. Raw rows with retrieval times and hashes: <code className="font-mono">data/study/2084P0800X-nppes-sample.json</code>.</p>
+          <p className="mt-2 text-sm text-ink-2">{s.sample.size} unique NPIs, chosen by {s.sample.seed}. Raw rows with retrieval times and hashes: <code className="break-all font-mono">data/study/2084P0800X-nppes-sample.json</code>.</p>
           <table className="mt-3 w-full text-left"><tbody className="divide-y divide-rule">
             <Row k="Registry specialty matches psychiatry" v={`${s.sample.specialtyMatch} (${pct(s.sample.specialtyMatch, s.sample.size)}%)`} />
             <Row k="Other mental health profession" v={`${s.sample.otherMentalHealth} (${pct(s.sample.otherMentalHealth, s.sample.size)}%)`} />

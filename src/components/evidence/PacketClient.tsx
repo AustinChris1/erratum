@@ -1,9 +1,9 @@
 "use client";
-import Link from "next/link";
 import { Download, Printer } from "lucide-react";
 import { Fragment, useEffect, useState } from "react";
 import type { EvidencePacket } from "@/core/packet.ts";
 import { Mark } from "@/components/brand/Mark";
+import { Stepper } from "@/components/Stepper";
 
 const LEVEL_NAME = { problem: "Conflict", caution: "Confirm", info: "Note", ok: "Matches" } as const;
 const OVERALL = { contradicted: "Public records contradict this listing", call_first: "Confirm before you rely on it", clear: "No conflicts in public records" } as const;
@@ -31,7 +31,7 @@ export function PacketClient({ roleId }: { roleId: string }) {
   return (
     <div className="mx-auto max-w-3xl px-6 pt-8 print:pt-0">
       <div className="no-print mb-6 flex flex-wrap items-center justify-between gap-3">
-        <Link href={`/listing/${encodeURIComponent(roleId)}`} className="text-sm text-ink-2 hover:text-ink">← Back to listing</Link>
+        <Stepper current={2} hrefs={{ 0: "/check", 1: `/listing/${encodeURIComponent(roleId)}` }} />
         <div className="flex gap-2">
           <button onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-sm text-paper"><Printer size={14} /> Print or save as PDF</button>
           <a href={`/api/packet/${encodeURIComponent(roleId)}?download=1`} className="inline-flex items-center gap-2 rounded-md border border-rule px-4 py-2 text-sm"><Download size={14} /> JSON</a>

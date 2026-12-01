@@ -74,3 +74,37 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+html {
+  scrollbar-color: color-mix(in oklab, var(--ink-2) 45%, transparent) var(--paper);
+  scrollbar-width: thin;
+}
+
+input, select, textarea {
+  caret-color: var(--accent);
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+.photo-ink {
+  filter: grayscale(1) contrast(1.08) brightness(1.02);
+  mix-blend-mode: multiply;
+}
+
+.dark .photo-ink {
+  filter: grayscale(1) brightness(0.78) contrast(1.12);
+  mix-blend-mode: normal;
+}
+
+.paper-slip {
+  background: color-mix(in oklab, var(--card) 92%, #f5e9c8);
+  box-shadow: 0 1px 0 color-mix(in oklab, var(--rule) 80%, transparent), 0 18px 32px -18px rgba(20, 18, 12, 0.45);
+}
