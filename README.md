@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Phantom Panel
 
-## Getting Started
+Check one insurance directory listing against federal records, and keep the evidence.
 
-First, run the development server:
+A **ghost network** is an insurer directory full of listings a patient cannot use: wrong numbers, wrong specialty, deactivated clinicians. In a JAMA Health Forum secret shopper study (October 2026), 5,822 calls to psychiatrists and psychologists listed in commercial directories produced an appointment 12.4% of the time, and 55.6% of evaluable calls hit a directory error.
+
+Phantom Panel is the patient path through that problem:
+
+1. **Find** the listing in a dated snapshot of Cigna's public provider directory (psychiatrists and psychologists, all states).
+2. **Check** it: the listing is re-fetched live, then compared with the CMS NPI registry, the HHS OIG exclusion list and US phone numbering rules. Every finding links to its source.
+3. **Keep** an evidence packet: the directory row, retrieval times, SHA-256 hashes, the registry result, and a checklist of what the No Surprises Act directory rule covers and what it does not.
+
+It never labels a clinician, stores nothing, places no calls, and gives no legal advice.
+
+## Data sources (public, no keys)
+
+| Source | Use |
+| --- | --- |
+| Cigna Plan-Net FHIR R4 `p-hi2.digitaledge.cigna.com/ProviderDirectory/v1` | Directory listings, snapshot and live re-fetch |
+| CMS NPPES NPI Registry API v2.1 | Active status, taxonomy, registry phones |
+| HHS OIG LEIE `UPDATED.csv` | Exclusion check by NPI |
+
+Snapshots live in `data/snapshots/cigna/<NUCC code>/<date>/` with a `manifest.json` that records the exact query and each page's URL, time and SHA-256. The scan behind the numbers on the site is `scripts/study.mjs`; its seeded NPPES sample rows are in `data/study/`.
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
+pnpm leie                                # OIG exclusion NPIs
+pnpm snapshot cigna 2084P0800X           # psychiatry (about 20 minutes)
+pnpm snapshot cigna 103T00000X           # psychologists
+node scripts/study.mjs 2084P0800X 400    # scan + seeded registry sample
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tests: `pnpm test` (fast-check properties), `pnpm check:wording`, `pnpm typecheck`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+MCP server: `pnpm mcp` (stdio). Tools: `snapshot_info`, `search_listings`, `check_listing`, `evidence_packet`, `nppes_lookup`, `oig_exclusion_check`. Configured for Kiro in `.kiro/settings/mcp.json`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How Kiro is used
 
-## Learn More
+See `.kiro/`:
 
-To learn more about Next.js, take a look at the following resources:
+- `steering/` product scope, evidence language rules (file-matched to listing code), tech conventions.
+- `specs/listing-evidence/` EARS requirements, design with 8 correctness properties, tasks.
+- `hooks/` property tests on every agent save under `src/core`, a wording guard on listing surfaces, an agent hook that keeps properties in step with requirements, and a typecheck plus test gate when the agent stops.
+- `settings/mcp.json` the project's own MCP server, used to inspect real records before changing a rule.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## The mark
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+A directory panel with three listings, where the middle one is only an outline: a listing with nothing behind it.
 
-## Deploy on Vercel
+## Limits
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+One insurer and two specialties. Phone checks test numbering rules, not whether a line is connected. Registry data is self-reported. Record timestamps are not verification dates. Not legal advice.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+MIT

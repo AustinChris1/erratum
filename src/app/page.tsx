@@ -1,69 +1,102 @@
-import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { CountUp } from "@/components/landing/CountUp";
+import { DirectoryDemo, type DemoRow } from "@/components/landing/DirectoryDemo";
+import { HowItWorks } from "@/components/landing/HowItWorks";
+import { pct, loadStudy } from "@/core/study.ts";
+import { findInSnapshots } from "@/core/store.ts";
+import { checkUsPhone } from "@/core/phone.ts";
+
+const JAMA = "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2855163";
+const FR = "https://www.govinfo.gov/content/pkg/FR-2026-10-20/html/2026-21420.htm";
+
+function demoRows(): DemoRow[] {
+  const s = loadStudy();
+  if (!s) return [];
+  const where = (roleId?: string) => {
+    const hit = roleId ? findInSnapshots("cigna", roleId) : null;
+    const loc = hit?.listing.locations[0];
+    return loc ? `${loc.city}, ${loc.state}` : "location on file";
+  };
+  const rows: DemoRow[] = [];
+  const e = s.examples;
+  if (e.noDialablePhone) rows.push({ label: `Listing in ${where(e.noDialablePhone.roleId)}`, sub: `phone "${(e.noDialablePhone.phones as string[])[0] ?? ""}"`, finding: "No listed number can be dialed", level: "problem" });
+  if (e.nonMentalHealth) rows.push({ label: `Listing in ${where(e.nonMentalHealth.roleId)}`, sub: `registry: ${e.nonMentalHealth.primaryTaxonomy}`, finding: "Registry specialty differs", level: "caution" });
+  if (e.old) rows.push({ label: `Listing in ${where(e.old.roleId)}`, sub: `record changed ${String(e.old.lastUpdated).slice(0, 10)}`, finding: `${e.old.days} days since change`, level: "caution" });
+  const line = s.topSharedLines[0];
+  if (line) rows.push({ label: "Many listings, one number", sub: checkUsPhone(line.phone).display, finding: `Shared by ${line.clinicians} clinicians`, level: "info" });
+  if (e.notFound) rows.push({ label: `Listing in ${where(e.notFound.roleId)}`, sub: `NPI ${e.notFound.npi}`, finding: "No active registry record", level: "problem" });
+  return rows;
+}
 
 export default function Home() {
+  const s = loadStudy();
+  const rows = demoRows();
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-16 pt-16 lg:grid-cols-[1.1fr_1fr] lg:pt-24">
+        <div>
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">For ghost networks in health insurance</p>
+          <h1 className="mt-4 font-serif text-6xl leading-[0.98] tracking-tight sm:text-7xl">Your plan lists them. Can you reach them?</h1>
+          <p className="mt-6 max-w-xl text-lg text-ink-2">Phantom Panel checks one listing from your insurer&apos;s directory against federal records and hands you an evidence packet for your plan or your state regulator.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/check" className="group inline-flex items-center gap-2 rounded-md bg-ink px-5 py-3 text-paper transition-transform active:scale-[0.98]">Check a listing <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" /></Link>
+            <Link href="/method" className="inline-flex items-center rounded-md border border-rule px-5 py-3 hover:border-ink-2">How we check</Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        {rows.length > 0 && <DirectoryDemo rows={rows} />}
+      </section>
+
+      <section className="border-y border-rule bg-paper-2">
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 py-12 sm:grid-cols-3">
+          <div><p className="font-serif text-6xl"><CountUp to={5822} /></p><p className="mt-1 text-ink-2">secret shopper calls to psychiatrists and psychologists in commercial directories, five states</p></div>
+          <div><p className="font-serif text-6xl"><CountUp to={12.4} decimals={1} suffix="%" /></p><p className="mt-1 text-ink-2">of calls produced an appointment</p></div>
+          <div><p className="font-serif text-6xl"><CountUp to={55.6} decimals={1} suffix="%" /></p><p className="mt-1 text-ink-2">of evaluable calls hit a directory error</p></div>
+          <p className="text-xs text-ink-2 sm:col-span-3">JAMA Health Forum, October 2026. <a className="underline decoration-rule underline-offset-2" href={JAMA}>Mental Health Ghost Networks in Commercial Insurance Plans</a></p>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-20">
+        <h2 className="font-serif text-5xl tracking-tight">Three steps, every one sourced</h2>
+        <HowItWorks />
+      </section>
+
+      {s && (
+        <section className="mx-auto max-w-6xl px-6 pb-20">
+          <h2 className="font-serif text-5xl tracking-tight">What the public file shows</h2>
+          <p className="mt-3 max-w-2xl text-ink-2">Cigna psychiatry listings, crawled {new Date(s.snapshot.finishedAt).toLocaleDateString()}. These describe directory records, not clinicians.</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { n: s.counts.listings, label: "listings in the snapshot", fmt: "n" },
+              { n: pct(s.counts.olderThan365, s.counts.listings), label: "of records unchanged for over a year", fmt: "%" },
+              { n: pct(s.counts.onSharedLine10, s.counts.listings), label: "list a number shared by 10 or more clinicians", fmt: "%" },
+              { n: pct(s.sample.nonMentalHealth, s.sample.size), label: `of a seeded sample of ${s.sample.size} NPIs are registered outside mental health`, fmt: "%" },
+            ].map((x) => (
+              <div key={x.label} className="rounded-xl border border-rule bg-card p-5">
+                <p className="font-serif text-5xl">{x.fmt === "%" ? <CountUp to={x.n} decimals={1} suffix="%" /> : <CountUp to={x.n} />}</p>
+                <p className="mt-2 text-sm text-ink-2">{x.label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-4 text-sm"><Link href="/method" className="underline decoration-rule underline-offset-2">Method, query, hashes and raw sample rows</Link></p>
+        </section>
+      )}
+
+      <section className="mx-auto grid max-w-6xl gap-10 px-6 pb-8 lg:grid-cols-2">
+        <div>
+          <h2 className="font-serif text-4xl tracking-tight">Where this fits</h2>
+          <ul className="mt-4 space-y-3 text-ink-2">
+            <li><span className="text-ink">Ghost Network Watch</span> grades plans by county from insurer files. It makes no claim about an individual listing.</li>
+            <li><span className="text-ink">AINPI</span> audits the CMS National Provider Directory for people who work on directories.</li>
+            <li><span className="text-ink">Phantom Panel</span> is the patient path: one listing, its sources, and a packet.</li>
+          </ul>
+        </div>
+        <div>
+          <h2 className="font-serif text-4xl tracking-tight">Why now</h2>
+          <p className="mt-4 text-ink-2">CMS proposed rule CMS-4214-P starts 90-day directory verification for Medicare Advantage in contract year 2028, and public accuracy scores in contract year 2029. <a className="underline decoration-rule underline-offset-2" href={FR}>Federal Register, Oct 20, 2026</a>.</p>
+          <p className="mt-3 text-ink">The packet is for the person who needs an appointment this week.</p>
+        </div>
+      </section>
+    </>
   );
 }
