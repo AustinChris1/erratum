@@ -82,8 +82,8 @@ export function ListingClient({ roleId }: { roleId: string }) {
       {data && l && (
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}>
           <section className="mt-8">
-            <h1 className="font-serif text-5xl leading-[1.05] tracking-tight">{name || "Name not listed"}</h1>
-            <p className="mt-2 font-mono text-sm text-ink-2">NPI {l.npi ?? "none"} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
+            <h1 className="font-serif text-4xl leading-[1.05] tracking-tight break-words sm:text-5xl">{name || "Name not listed"}</h1>
+            <p className="mt-2 font-mono text-sm text-ink-2 break-words">NPI {l.npi ?? "none"} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
             <ul className="mt-4 space-y-1 text-sm text-ink-2">
               {l.locations.map((x) => <li key={x.id}>{x.line.join(" ")}, {x.city}, {x.state} {x.postalCode}</li>)}
             </ul>

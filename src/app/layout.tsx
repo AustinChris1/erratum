@@ -20,7 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-full flex flex-col bg-paper text-ink">
+      <body className="min-h-full flex flex-col overflow-x-clip bg-paper text-ink">
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <footer className="no-print border-t border-rule mt-24">

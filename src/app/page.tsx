@@ -37,7 +37,7 @@ export default function Home() {
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-16 pt-16 lg:grid-cols-[1.1fr_1fr] lg:pt-24">
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">For ghost networks in health insurance</p>
-          <h1 className="mt-4 font-serif text-6xl leading-[0.98] tracking-tight sm:text-7xl">Your plan lists them. Can you reach them?</h1>
+          <h1 className="mt-4 font-serif text-5xl leading-[0.98] tracking-tight sm:text-7xl">Your plan lists them. Can you reach them?</h1>
           <p className="mt-6 max-w-xl text-lg text-ink-2">Phantom Panel checks one listing from your insurer&apos;s directory against federal records and hands you an evidence packet for your plan or your state regulator.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/check" className="group inline-flex items-center gap-2 rounded-md bg-ink px-5 py-3 text-paper transition-transform active:scale-[0.98]">Check a listing <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" /></Link>
