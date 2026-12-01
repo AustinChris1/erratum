@@ -6,7 +6,7 @@ import { Stepper } from "@/components/Stepper";
 import { useEffect, useState } from "react";
 import type { CheckResult } from "@/core/check.ts";
 import type { Signal, SignalLevel } from "@/core/types.ts";
-import { checkUsPhone } from "@/core/phone.ts";
+import { checkUsPhone, listingPhones } from "@/core/phone.ts";
 import { labelFor } from "@/core/taxonomy.ts";
 
 type Resp = CheckResult & { overallCopy: { label: string; line: string }; error?: string };
@@ -42,12 +42,12 @@ export function ListingClient({ roleId }: { roleId: string }) {
       .catch(() => setError("Network error while checking this listing."));
   }, [roleId]);
 
-  const laneState = (key: (typeof LANES)[number]["key"]): { done: boolean; text: string; skipped?: boolean } => {
+  const laneState = (key: (typeof LANES)[number]["key"]): { done: boolean; text: string; skipped?: boolean; failed?: boolean } => {
     if (!data) return { done: false, text: "requesting" };
-    if (key === "directory") return { done: true, text: data.live ? `retrieved ${time(data.directoryProvenance?.retrievedAt)}` : "live fetch failed, using snapshot" };
+    if (key === "directory") return { done: true, failed: !data.live, text: data.live ? `retrieved ${time(data.directoryProvenance?.retrievedAt)}` : "live fetch failed, using snapshot" };
     if (key === "registry") {
       const r = data.registry;
-      return { done: true, text: !r ? "no NPI to look up" : r.status === "error" ? "registry unavailable" : `retrieved ${time(r.provenance.retrievedAt)}` };
+      return { done: true, skipped: !r, failed: r?.status === "error", text: !r ? "no NPI to look up" : r.status === "error" ? "registry unavailable" : `retrieved ${time(r.provenance.retrievedAt)}` };
     }
     if (!data.exclusionsChecked) return { done: true, skipped: true, text: data.listing.npi ? "check not run" : "no NPI to check" };
     return { done: true, text: data.signals.some((s) => s.id === "oig_exclusion") ? "NPI appears on the list" : "NPI not on the list" };
@@ -56,7 +56,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
   const l = data?.listing;
   const name = l?.practitionerName?.text ?? [...(l?.practitionerName?.given ?? []), l?.practitionerName?.family].filter(Boolean).join(" ");
   const sorted = data ? [...data.signals].sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)) : [];
-  const dialable = l?.phones.map(checkUsPhone).filter((p) => p.dialable) ?? [];
+  const dialable = (l ? listingPhones(l) : []).map(checkUsPhone).filter((p) => p.dialable) ?? [];
 
   return (
     <div className="mx-auto max-w-4xl px-6 pt-10">
@@ -69,7 +69,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
             <motion.li key={lane.key} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.08 }} className="relative overflow-hidden rounded-lg border border-rule bg-card px-4 py-3">
               {!s.done && <motion.span className="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-ink/5 to-transparent" animate={{ x: ["-100%", "300%"] }} transition={{ repeat: Infinity, duration: 1.4, ease: "easeInOut", delay: i * 0.2 }} />}
               <div className="flex items-center gap-2">
-                {s.skipped ? <MinusCircle size={15} className="text-ink-2" /> : s.done ? <CheckCircle2 size={15} className="text-ok" /> : <CircleDot size={15} className="animate-pulse text-ink-2" />}
+                {s.failed ? <AlertTriangle size={15} className="text-caution" /> : s.skipped ? <MinusCircle size={15} className="text-ink-2" /> : s.done ? <CheckCircle2 size={15} className="text-ok" /> : <CircleDot size={15} className="animate-pulse text-ink-2" />}
                 <p className="text-sm font-medium">{lane.label}</p>
               </div>
               <p className="mt-1 font-mono text-[11px] text-ink-2">{lane.sub} · {s.text}</p>
