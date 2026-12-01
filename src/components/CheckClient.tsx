@@ -7,6 +7,7 @@ import { ArrowRight, Brain, Clock, MapPin, PhoneOff, Search, Stethoscope, UserRo
 import { useEffect, useState } from "react";
 import { Stepper } from "./Stepper";
 import { StateTileMap } from "./check/StateTileMap";
+import { anonName, anonNpi } from "./anon";
 import medical from "../../public/images/listing-medical.webp";
 
 type Row = { roleId: string; name: string; npi: string | null; address: string | null; phone: string | null; undialable: boolean; recordAgeDays: number | null; acceptingPatients: string | null };
@@ -21,6 +22,7 @@ const address = (a: string) => title(a).replace(/, (\w\w) (\d{5})$/, (_, st: str
 export function CheckClient() {
   const router = useRouter();
   const sp = useSearchParams();
+  const anon = sp.has("anon");
   const [form, setForm] = useState({ specialty: sp.get("specialty") ?? "psychiatry", state: sp.get("state") ?? "", zip: sp.get("zip") ?? "", city: sp.get("city") ?? "", name: sp.get("name") ?? "" });
   const [data, setData] = useState<Resp | null>(null);
   const [loading, setLoading] = useState(false);
@@ -34,7 +36,7 @@ export function CheckClient() {
     if (!f.state) return;
     setLoading(true);
     const qs = new URLSearchParams(Object.entries(f).filter(([, v]) => v)).toString();
-    router.replace(`/check?${qs}`, { scroll: false });
+    router.replace(`/check?${qs}${anon ? "&anon=1" : ""}`, { scroll: false });
     try {
       const res = await fetch(`/api/search?${qs}&offset=${offset}`);
       const j: Resp = await res.json();
@@ -131,11 +133,11 @@ export function CheckClient() {
               <AnimatePresence initial={false}>
                 {data.rows.map((r, i) => (
                   <motion.li key={r.roleId} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: Math.min(i % 40, 10) * 0.03, ease }}>
-                    <Link href={`/listing/${encodeURIComponent(r.roleId)}?sp=${form.specialty}&st=${form.state}`} className="group grid items-center gap-3 px-5 py-4 transition-colors hover:bg-paper-2 sm:grid-cols-[2.5rem_minmax(0,1.3fr)_minmax(0,1.3fr)_minmax(0,1fr)_1.5rem]">
+                    <Link href={`/listing/${encodeURIComponent(r.roleId)}?sp=${form.specialty}&st=${form.state}${anon ? "&anon=1" : ""}`} className="group grid items-center gap-3 px-5 py-4 transition-colors hover:bg-paper-2 sm:grid-cols-[2.5rem_minmax(0,1.3fr)_minmax(0,1.3fr)_minmax(0,1fr)_1.5rem]">
                       <span className="hidden h-10 w-10 items-center justify-center rounded-full bg-paper-2 font-serif text-lg transition-colors group-hover:bg-ink group-hover:text-paper sm:flex">{initials(r.name || "?")}</span>
                       <span>
-                        <span className="block font-medium">{r.name ? title(r.name) : "Name not listed"}</span>
-                        <span className="font-mono text-xs text-ink-2">NPI {r.npi ?? "none"}</span>
+                        <span className="block font-medium">{r.name ? (anon ? anonName(title(r.name)) : title(r.name)) : "Name not listed"}</span>
+                        <span className="font-mono text-xs text-ink-2">NPI {anon ? anonNpi(r.npi) : r.npi ?? "none"}</span>
                       </span>
                       <span className="text-sm text-ink-2">{r.address ? address(r.address) : ""}</span>
                       <span className="flex flex-wrap gap-1.5">

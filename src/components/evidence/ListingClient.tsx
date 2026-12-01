@@ -8,6 +8,7 @@ import type { CheckResult } from "@/core/check.ts";
 import type { Signal, SignalLevel } from "@/core/types.ts";
 import { checkUsPhone, listingPhones } from "@/core/phone.ts";
 import { labelFor } from "@/core/taxonomy.ts";
+import { isAnon, scrubber } from "@/components/anon";
 
 type Resp = CheckResult & { overallCopy: { label: string; line: string }; error?: string };
 
@@ -54,7 +55,9 @@ export function ListingClient({ roleId }: { roleId: string }) {
   };
 
   const l = data?.listing;
-  const name = l?.practitionerName?.text ?? [...(l?.practitionerName?.given ?? []), l?.practitionerName?.family].filter(Boolean).join(" ");
+  const fullName = l?.practitionerName?.text ?? [...(l?.practitionerName?.given ?? []), l?.practitionerName?.family].filter(Boolean).join(" ");
+  const sc = scrubber(isAnon(), [fullName, data?.registry?.status === "found" ? data.registry.record.name : null], l?.npi);
+  const name = sc(fullName);
   const sorted = data ? [...data.signals].sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)) : [];
   const dialable = (l ? listingPhones(l) : []).map(checkUsPhone).filter((p) => p.dialable) ?? [];
 
@@ -84,7 +87,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}>
           <section className="mt-8">
             <h1 className="font-serif text-4xl leading-[1.05] tracking-tight break-words sm:text-5xl">{name || "Name not listed"}</h1>
-            <p className="mt-2 font-mono text-sm text-ink-2 break-words">NPI {l.npi ?? "none"} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
+            <p className="mt-2 font-mono text-sm text-ink-2 break-words">NPI {sc(l.npi ?? "none")} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
             <ul className="mt-4 space-y-1 text-sm text-ink-2">
               {l.locations.map((x) => <li key={x.id}>{x.line.join(" ")}, {x.city}, {x.state} {x.postalCode}</li>)}
               {l.networks && l.networks.length > 0 && <li className="flex items-start gap-1.5 pt-1"><Network size={14} className="mt-0.5 shrink-0" /> Listed in Cigna network{l.networks.length > 1 ? "s" : ""}: {l.networks.join(", ")}. Confirm this matches your plan.</li>}
@@ -111,8 +114,8 @@ export function ListingClient({ roleId }: { roleId: string }) {
                     <div className="flex items-start gap-3">
                       <L.icon size={18} className={`mt-0.5 shrink-0 ${L.cls}`} />
                       <div className="min-w-0">
-                        <p className="font-medium"><span className={`mr-2 font-mono text-[11px] uppercase tracking-wider ${L.cls}`}>{L.name}</span>{s.title}</p>
-                        <p className="mt-1 text-sm text-ink-2">{s.detail}</p>
+                        <p className="font-medium"><span className={`mr-2 font-mono text-[11px] uppercase tracking-wider ${L.cls}`}>{L.name}</span>{sc(s.title)}</p>
+                        <p className="mt-1 text-sm text-ink-2">{sc(s.detail)}</p>
                         {s.sources.length > 0 && (
                           <p className="mt-2 flex flex-wrap gap-3 text-xs">
                             {s.sources.map((src) => (
@@ -157,7 +160,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
                 <thead className="bg-paper-2 text-ink-2"><tr><th className="px-3 py-2 font-medium">Source</th><th className="px-3 py-2 font-medium">Retrieved</th><th className="px-3 py-2 font-medium">SHA-256</th></tr></thead>
                 <tbody className="divide-y divide-rule font-mono">
                   {[data.directoryProvenance, data.registry && data.registry.status !== "error" ? data.registry.provenance : null].filter(Boolean).map((p) => (
-                    <tr key={p!.url}><td className="px-3 py-2"><a href={p!.url} target="_blank" rel="noreferrer" className="underline decoration-rule underline-offset-2">{p!.source}</a></td><td className="px-3 py-2">{p!.retrievedAt}</td><td className="px-3 py-2 break-all">{p!.sha256}</td></tr>
+                    <tr key={p!.url}><td className="px-3 py-2"><a href={p!.url} target="_blank" rel="noreferrer" className="underline decoration-rule underline-offset-2">{sc(p!.source)}</a></td><td className="px-3 py-2">{p!.retrievedAt}</td><td className="px-3 py-2 break-all">{p!.sha256}</td></tr>
                   ))}
                   {data.snapshot && <tr><td className="px-3 py-2">Search snapshot</td><td className="px-3 py-2">{data.snapshot.finishedAt}</td><td className="px-3 py-2 text-ink-2">per-page hashes in manifest.json</td></tr>}
                 </tbody>

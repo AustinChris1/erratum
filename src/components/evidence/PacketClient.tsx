@@ -4,6 +4,7 @@ import { Fragment, useEffect, useState } from "react";
 import type { EvidencePacket } from "@/core/packet.ts";
 import { Mark } from "@/components/brand/Mark";
 import { listingPhones } from "@/core/phone.ts";
+import { isAnon, scrubber } from "@/components/anon";
 import { Stepper } from "@/components/Stepper";
 
 const LEVEL_NAME = { problem: "Conflict", caution: "Confirm", info: "Note", ok: "Matches" } as const;
@@ -26,7 +27,9 @@ export function PacketClient({ roleId }: { roleId: string }) {
   if (!p) return <p className="mx-auto max-w-3xl px-6 pt-12 text-ink-2">Re-checking every source for the packet</p>;
 
   const l = p.listing;
-  const name = l.practitionerName?.text ?? [...(l.practitionerName?.given ?? []), l.practitionerName?.family].filter(Boolean).join(" ");
+  const fullName = l.practitionerName?.text ?? [...(l.practitionerName?.given ?? []), l.practitionerName?.family].filter(Boolean).join(" ");
+  const sc = scrubber(isAnon(), [fullName, p.registry?.status === "found" ? p.registry.record.name : null], l.npi);
+  const name = sc(fullName);
   const prov = [p.provenance.directory, p.provenance.registry, p.provenance.exclusions].filter(Boolean) as { source: string; url: string; retrievedAt: string; sha256: string }[];
 
   return (
@@ -44,7 +47,7 @@ export function PacketClient({ roleId }: { roleId: string }) {
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-2">Directory evidence packet</p>
             <h1 className="mt-1 font-serif text-4xl leading-tight">{name || "Name not listed"}</h1>
-            <p className="mt-1 font-mono text-xs text-ink-2">NPI {l.npi ?? "none"} · {p.payer} directory listing {l.roleId}</p>
+            <p className="mt-1 font-mono text-xs text-ink-2">NPI {sc(l.npi ?? "none")} · {p.payer} directory listing {l.roleId}</p>
           </div>
           <Mark size={34} />
         </header>
@@ -78,7 +81,7 @@ export function PacketClient({ roleId }: { roleId: string }) {
               {p.signals.map((s) => (
                 <tr key={s.id} className="align-top">
                   <td className="w-24 py-2 pr-3 font-mono text-[11px] uppercase tracking-wider text-ink-2">{LEVEL_NAME[s.level]}</td>
-                  <td className="py-2"><p className="font-medium">{s.title}</p><p className="text-ink-2">{s.detail}</p><p className="mt-0.5 break-all font-mono text-[10px] text-ink-2">{s.sources.map((x) => x.url).join("  ")}</p></td>
+                  <td className="py-2"><p className="font-medium">{sc(s.title)}</p><p className="text-ink-2">{sc(s.detail)}</p><p className="mt-0.5 break-all font-mono text-[10px] text-ink-2">{sc(s.sources.map((x) => x.url).join("  "))}</p></td>
                 </tr>
               ))}
             </tbody>
@@ -88,7 +91,7 @@ export function PacketClient({ roleId }: { roleId: string }) {
         <section className="mt-6">
           <h2 className="text-sm font-semibold uppercase tracking-wider text-ink-2">Sources and hashes</h2>
           <ul className="mt-2 space-y-2 font-mono text-[11px]">
-            {prov.map((x) => (<li key={x.url}><span className="font-sans text-xs font-medium">{x.source}</span><br /><span className="break-all">{x.url}</span><br />retrieved {x.retrievedAt} · sha256 <span className="break-all">{x.sha256}</span></li>))}
+            {prov.map((x) => (<li key={x.url}><span className="font-sans text-xs font-medium">{x.source}</span><br /><span className="break-all">{sc(x.url)}</span><br />retrieved {x.retrievedAt} · sha256 <span className="break-all">{x.sha256}</span></li>))}
             {p.provenance.snapshot && <li><span className="font-sans text-xs font-medium">Search snapshot</span><br /><span className="break-all">{p.provenance.snapshot.query}</span><br />finished {p.provenance.snapshot.finishedAt}</li>}
           </ul>
         </section>
