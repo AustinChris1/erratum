@@ -26,7 +26,7 @@ function demoRows(): DemoRow[] {
   if (!s) return [];
   const e = s.examples;
   const rows: DemoRow[] = [];
-  if (e.noDialablePhone) rows.push({ label: `Listing in ${where(e.noDialablePhone.roleId)}`, sub: `phone "${(e.noDialablePhone.phones as string[])[0] ?? ""}"`, finding: "No listed number can be dialed", level: "problem" });
+  if (e.noDialablePhone) rows.push({ label: `Listing in ${where(e.noDialablePhone.roleId)}`, sub: (e.noDialablePhone.phones as string[])[0] ? `phone "${(e.noDialablePhone.phones as string[])[0]}"` : "no phone number in the record", finding: (e.noDialablePhone.phones as string[]).length ? "No listed number can be dialed" : "No phone number listed", level: "problem" });
   if (e.nonMentalHealth) rows.push({ label: `Listing in ${where(e.nonMentalHealth.roleId)}`, sub: `registry: ${e.nonMentalHealth.primaryTaxonomy}`, finding: "Registry specialty differs", level: "caution" });
   if (e.old) rows.push({ label: `Listing in ${where(e.old.roleId)}`, sub: `record changed ${String(e.old.lastUpdated).slice(0, 10)}`, finding: `${e.old.days} days since change`, level: "caution" });
   const line = s.topSharedLines[0];
@@ -40,7 +40,7 @@ function sceneExample(): SceneExample | null {
   if (!e) return null;
   const phones = e.phones as string[];
   const reasons = (e.reasons as (string | null)[]).filter(Boolean);
-  return { place: where(e.roleId), specialty: "Psychiatry", phone: `listed phone "${phones[0] ?? "none"}"`, finding: "No listed number can be dialed", detail: reasons[0] ?? "The directory record has no phone number to call." };
+  return { place: where(e.roleId), specialty: "Psychiatry", phone: phones[0] ? `listed phone "${phones[0]}"` : "no phone number in the record", finding: phones.length ? "No listed number can be dialed" : "No phone number listed", detail: reasons[0] ?? "The directory record has no phone number to call." };
 }
 
 export default function Home() {
@@ -68,15 +68,17 @@ export default function Home() {
       {s && (
         <section className="mx-auto max-w-6xl px-6 pb-24">
           <h2 className={H2}>What Cigna&apos;s public file shows</h2>
-          <p className="mt-4 max-w-2xl text-ink-2">{s.counts.listings.toLocaleString()} psychiatry listings, crawled {new Date(s.snapshot.finishedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. These describe directory records, not clinicians.</p>
+          <p className="mt-4 max-w-2xl text-ink-2">{s.counts.listings.toLocaleString()} psychiatry listings ({s.counts.uniqueNpis.toLocaleString()} clinicians), {s.snapshot.complete ? "crawled" : `the first ${s.snapshot.pageCount} pages of a crawl still running on`} {new Date(s.snapshot.finishedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. These describe directory records, not clinicians.</p>
           <FileBars
             rows={[
+              { label: "Listing says the office accepts new patients", value: pct(s.counts.acceptingNew, s.counts.listings), note: "the directory's own claim, beside 12.4% of calls that booked" },
               { label: "Record unchanged for more than a year", value: pct(s.counts.olderThan365, s.counts.listings), note: `${s.counts.olderThan365.toLocaleString()} listings` },
-              { label: "Number shared by 10 or more clinicians", value: pct(s.counts.onSharedLine10, s.counts.listings), note: "central scheduling lines" },
+              { label: "Number shared by 10 or more clinicians", value: pct(s.counts.onSharedLine10, s.counts.listings), note: s.topSharedLines[0] ? `one number is listed for ${s.topSharedLines[0].clinicians.toLocaleString()} psychiatrists` : "central scheduling lines" },
               { label: "Registered outside mental health", value: pct(s.sample.nonMentalHealth, s.sample.size), note: `seeded sample of ${s.sample.size} NPIs` },
               { label: "No listed number can be dialed", value: pct(s.counts.noDialablePhone, s.counts.listings), note: `${s.counts.noDialablePhone.toLocaleString()} listings` },
             ]}
           />
+          {s.counts.leieMatches > 0 && <p className="mt-6 max-w-2xl text-ink-2"><span className="font-serif text-2xl text-ink">{s.counts.leieMatches}</span> listings carry an NPI that appears on the HHS OIG exclusion list of providers barred from federal health programs. Erratum flags this on the listing and links to the official search.</p>}
           <Link href="/method" className="mt-6 inline-flex items-center gap-1.5 text-sm underline decoration-rule hover:decoration-ink">Query, hashes and raw sample rows <ArrowRight size={14} /></Link>
         </section>
       )}

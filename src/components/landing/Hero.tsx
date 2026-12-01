@@ -51,7 +51,7 @@ export function Hero({ rows }: { rows: DemoRow[] }) {
           <figcaption className="absolute bottom-3 right-3 rounded-full bg-paper/85 px-3 py-1 text-[11px] text-ink-2 backdrop-blur">Bell System switchboard. U.S. National Archives</figcaption>
         </motion.figure>
         {rows.length > 0 && (
-          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.45, ease }} className="hero-card relative z-10 -mt-24 ml-auto w-[92%] sm:-mt-32 lg:-ml-16 lg:mr-auto">
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.45, ease }} className="hero-card relative z-10 -mt-24 ml-auto w-[92%] sm:-mt-32 lg:ml-8 lg:mr-0 lg:w-[94%]">
             <DirectoryDemo rows={rows} />
           </motion.div>
         )}
