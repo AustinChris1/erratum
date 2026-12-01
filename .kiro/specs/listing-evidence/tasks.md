@@ -1,0 +1,22 @@
+# Tasks: listing evidence
+
+- [x] 1. Snapshot crawler for Cigna Plan-Net by NUCC specialty, with manifest and per-page SHA-256
+  - _Requirements: 1.1, 1.3_
+- [x] 2. Core checks in `src/core/signals.ts`: NPI check digit, NPPES status and taxonomy, NANP dialability, shared line, record age, OIG LEIE, accepting-patients claim
+  - _Requirements: 2.3 to 2.9_
+- [x] 3. Property tests for correctness properties 1 to 8 in `tests/properties.test.ts`
+  - _Requirements: 2.3, 2.5, 2.6, 2.8, 2.9, 3.2, 3.3, 3.4_
+- [x] 4. Live single-listing re-fetch with provenance, snapshot fallback
+  - _Requirements: 2.1, 2.2_
+- [x] 5. Evidence packet builder and No Surprises Act checklist
+  - _Requirements: 4.1 to 4.4_
+- [x] 6. MCP server exposing search, check, packet, NPPES and OIG tools over `src/core`
+  - _Requirements: 5.1_
+- [x] 7. Route handlers and UI: search, listing evidence, printable packet
+  - _Requirements: 1.1 to 1.4, 2.1, 4.1_
+- [ ] 8. Property: snapshot search never returns a listing without a location in the requested state, and every ZIP-filtered row has a location whose postal code starts with the prefix
+  - _Requirements: 1.1, 1.2_
+- [ ] 9. Property: when NPPES returns an error, no `nppes_status` problem signal is produced
+  - _Requirements: 2.4, design: error handling_
+- [ ] 10. Second payer adapter (UnitedHealthcare public Plan-Net at `https://flex.optum.com/fhirpublic/R4`), handling its HTTP 500 on paging past offset 150
+  - _Requirements: 1.1, 2.1_

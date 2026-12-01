@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "phantom-panel": {
+      "command": "node",
+      "args": ["src/mcp/server.ts"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": ["snapshot_info", "search_listings", "nppes_lookup", "oig_exclusion_check"]
+    }
+  }
+}

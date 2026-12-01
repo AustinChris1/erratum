@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Keep properties in step with requirements",
+      "description": "When EARS requirements change, ask the agent to update correctness properties and tests.",
+      "trigger": "PostFileSave",
+      "matcher": "\\.kiro[/\\\\]specs[/\\\\].*[/\\\\]requirements\\.md$",
+      "action": {
+        "type": "agent",
+        "prompt": "The listing-evidence requirements changed. Compare requirements.md with the Correctness properties in design.md. For every requirement without a property, add one to design.md and a matching fast-check property to tests/properties.test.ts, then run pnpm test and report which properties were added."
+      }
+    }
+  ]
+}

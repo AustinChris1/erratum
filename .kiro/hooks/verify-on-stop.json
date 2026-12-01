@@ -1,0 +1,11 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Typecheck, test and wording check before the agent stops",
+      "trigger": "Stop",
+      "action": { "type": "command", "command": "pnpm exec tsc --noEmit && pnpm exec vitest run --reporter=dot && node scripts/check-wording.mjs" },
+      "timeout": 180
+    }
+  ]
+}
