@@ -3,6 +3,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { gzipSync } from "node:zlib";
 import { normalizeRole, PAYERS } from "../src/core/sources.ts";
 
 const [payer = "cigna", taxonomy = "2084P0800X", maxPagesArg = "100000"] = process.argv.slice(2);
@@ -33,7 +34,8 @@ async function fetchPage(url) {
 }
 
 let state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : { next: query, page: 0, done: false };
-while (state.next && !state.done && state.page < maxPages) {
+// ASSEMBLE_ONLY=1 rebuilds the output from pages already saved, without fetching.
+while (!process.env.ASSEMBLE_ONLY && state.next && !state.done && state.page < maxPages) {
   const got = await fetchPage(state.next);
   if (!got) {
     console.error(`stopped at page ${state.page}; rerun the same command to resume`);
@@ -74,7 +76,7 @@ for (const l of byRole.values()) {
 }
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
-for (const [s, list] of Object.entries(byState)) writeFileSync(join(outDir, `${s}.json`), JSON.stringify(list));
+for (const [s, list] of Object.entries(byState)) writeFileSync(join(outDir, `${s}.json.gz`), gzipSync(JSON.stringify(list), { level: 9 }));
 const manifest = {
   payer, base, taxonomy, query,
   startedAt: pages[0]?.retrievedAt,

@@ -2,6 +2,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 import { checkUsPhone } from "../src/core/phone.ts";
 import { isValidNpi } from "../src/core/npi.ts";
 import { isMentalHealthCode, specialtyFamily } from "../src/core/taxonomy.ts";
@@ -13,8 +14,9 @@ const day = readdirSync(root).filter((d) => existsSync(join(root, d, "manifest.j
 const dir = join(root, day);
 const manifest = JSON.parse(readFileSync(join(dir, "manifest.json"), "utf8"));
 const seen = new Map();
-for (const f of readdirSync(dir).filter((f) => /^[A-Z]{2}\.json$|^UNKNOWN\.json$/.test(f))) {
-  for (const l of JSON.parse(readFileSync(join(dir, f), "utf8"))) seen.set(l.roleId, l);
+for (const f of readdirSync(dir).filter((f) => /^([A-Z]{2}|UNKNOWN)\.json(\.gz)?$/.test(f))) {
+  const raw = readFileSync(join(dir, f));
+  for (const l of JSON.parse((f.endsWith(".gz") ? gunzipSync(raw) : raw).toString("utf8"))) seen.set(l.roleId, l);
 }
 const listings = [...seen.values()];
 const now = new Date(manifest.finishedAt).getTime();

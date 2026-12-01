@@ -1,4 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { gunzipSync } from "node:zlib";
 import { join } from "node:path";
 import { checkUsPhone } from "./phone.ts";
 import { SPECIALTIES, type SpecialtyKey } from "./taxonomy.ts";
@@ -30,6 +31,11 @@ export function manifest(payer: PayerKey, specialty: SpecialtyKey): SnapshotMani
 export function stateListings(payer: PayerKey, specialty: SpecialtyKey, state: string): Listing[] {
   const dir = latestDir(payer, specialty);
   if (!dir || !/^[A-Z]{2}$/.test(state)) return [];
+  const gz = join(dir, `${state}.json.gz`);
+  if (existsSync(gz)) {
+    if (!cache.has(gz)) cache.set(gz, JSON.parse(gunzipSync(readFileSync(gz)).toString("utf8")));
+    return cache.get(gz) as Listing[];
+  }
   const f = join(dir, `${state}.json`);
   return existsSync(f) ? readJson<Listing[]>(f) : [];
 }

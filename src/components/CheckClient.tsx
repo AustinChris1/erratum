@@ -94,7 +94,7 @@ export function CheckClient() {
 
       {data?.snapshot && (
         <p className="mt-6 break-all font-mono text-[11px] leading-relaxed text-ink-2">
-          Snapshot finished {new Date(data.snapshot.finishedAt).toLocaleString()} · {data.snapshot.listingCount.toLocaleString()} listings · {data.snapshot.query}
+          {data.snapshot.complete ? "Snapshot finished" : "Partial snapshot, crawl still running, last page"} {new Date(data.snapshot.finishedAt).toLocaleString()} · {data.snapshot.listingCount.toLocaleString()} listings · {data.snapshot.query}
         </p>
       )}
 
