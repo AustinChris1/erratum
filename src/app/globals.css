@@ -105,6 +105,7 @@ a {
 }
 
 .paper-slip {
-  background: color-mix(in oklab, var(--card) 92%, #f5e9c8);
+  background: #f6efdc;
+  color: #2a2620;
   box-shadow: 0 1px 0 color-mix(in oklab, var(--rule) 80%, transparent), 0 18px 32px -18px rgba(20, 18, 12, 0.45);
 }

@@ -7,7 +7,7 @@ import { ArrowRight, Brain, Clock, MapPin, PhoneOff, Search, Stethoscope, UserRo
 import { useEffect, useState } from "react";
 import { Stepper } from "./Stepper";
 import { StateTileMap } from "./check/StateTileMap";
-import { anonName, anonNpi } from "./anon";
+import { anonName, anonNpi, isAnon } from "./anon";
 import medical from "../../public/images/listing-medical.webp";
 
 type Row = { roleId: string; name: string; npi: string | null; address: string | null; phone: string | null; undialable: boolean; recordAgeDays: number | null; acceptingPatients: string | null };
@@ -22,7 +22,8 @@ const address = (a: string) => title(a).replace(/, (\w\w) (\d{5})$/, (_, st: str
 export function CheckClient() {
   const router = useRouter();
   const sp = useSearchParams();
-  const anon = sp.has("anon");
+  const [anon, setAnon] = useState(sp.has("anon"));
+  useEffect(() => setAnon(isAnon()), []);
   const [form, setForm] = useState({ payer: sp.get("payer") ?? "cigna", specialty: sp.get("specialty") ?? "psychiatry", state: sp.get("state") ?? "", zip: sp.get("zip") ?? "", city: sp.get("city") ?? "", name: sp.get("name") ?? "" });
   const [data, setData] = useState<Resp | null>(null);
   const [loading, setLoading] = useState(false);

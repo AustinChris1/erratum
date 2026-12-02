@@ -3,10 +3,14 @@ import Link from "next/link";
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Wordmark } from "./brand/Mark";
+import { isAnon } from "./anon";
 
 export function SiteHeader() {
   const [dark, setDark] = useState(false);
-  useEffect(() => setDark(document.documentElement.classList.contains("dark")), []);
+  useEffect(() => {
+    setDark(document.documentElement.classList.contains("dark"));
+    isAnon();
+  }, []);
   const toggle = () => {
     const next = !dark;
     setDark(next);
