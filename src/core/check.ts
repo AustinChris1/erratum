@@ -31,7 +31,7 @@ export async function checkListing(payer: PayerKey, roleId: string, now = new Da
   const ex = leie();
   const signals = assess({
     listing,
-    nppes: registry && registry.status !== "error" ? registry : null,
+    nppes: registry,
     excluded: ex && listing.npi ? ex.has(listing.npi) : null,
     phoneShareCount: share,
     directoryUrl: roleUrl(payer, roleId),

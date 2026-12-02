@@ -11,8 +11,8 @@ import { anonName, anonNpi } from "./anon";
 import medical from "../../public/images/listing-medical.webp";
 
 type Row = { roleId: string; name: string; npi: string | null; address: string | null; phone: string | null; undialable: boolean; recordAgeDays: number | null; acceptingPatients: string | null };
-type Resp = { total: number; offset: number; rows: Row[]; snapshot: { query: string; finishedAt: string; complete: boolean; listingCount: number } | null; error?: string };
-type Snap = { psychiatry: { states: Record<string, number> } | null; psychology: { states: Record<string, number> } | null };
+type Resp = { total: number; offset: number; rows: Row[]; snapshot: { query: string; finishedAt: string; complete: boolean; listingCount: number; truncation: { reason: string; offset: number; status: number } | null } | null; error?: string };
+type Snap = { psychiatry: { states: Record<string, number> } | null; psychology: { states: Record<string, number> } | null; available: string[] };
 
 const ease = [0.16, 1, 0.3, 1] as const;
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("");
@@ -23,14 +23,15 @@ export function CheckClient() {
   const router = useRouter();
   const sp = useSearchParams();
   const anon = sp.has("anon");
-  const [form, setForm] = useState({ specialty: sp.get("specialty") ?? "psychiatry", state: sp.get("state") ?? "", zip: sp.get("zip") ?? "", city: sp.get("city") ?? "", name: sp.get("name") ?? "" });
+  const [form, setForm] = useState({ payer: sp.get("payer") ?? "cigna", specialty: sp.get("specialty") ?? "psychiatry", state: sp.get("state") ?? "", zip: sp.get("zip") ?? "", city: sp.get("city") ?? "", name: sp.get("name") ?? "" });
   const [data, setData] = useState<Resp | null>(null);
   const [loading, setLoading] = useState(false);
   const [snap, setSnap] = useState<Snap | null>(null);
 
   useEffect(() => {
-    fetch("/api/snapshot").then((r) => r.json()).then(setSnap).catch(() => {});
-  }, []);
+    fetch(`/api/snapshot?payer=${form.payer}`).then((r) => r.json()).then(setSnap).catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [form.payer]);
 
   const run = async (f = form, offset = 0) => {
     if (!f.state) return;
@@ -56,6 +57,7 @@ export function CheckClient() {
   const pick = (patch: Partial<typeof form>) => {
     const next = { ...form, ...patch };
     setForm(next);
+    if (patch.payer) setData(null);
     if (next.state) run(next);
   };
 
@@ -63,10 +65,17 @@ export function CheckClient() {
     <div className="mx-auto max-w-6xl px-6 pt-10">
       <Stepper current={0} />
       <h1 className="mt-8 font-serif text-[clamp(2.6rem,5vw,4.2rem)] leading-none tracking-[-0.02em]">Find the listing you saw</h1>
-      <p className="mt-3 max-w-2xl text-ink-2">Search a dated copy of Cigna&apos;s public directory. Opening a listing checks it again, live, and shows which Cigna networks it is listed in.</p>
+      <p className="mt-3 max-w-2xl text-ink-2">Search a dated copy of {form.payer === "uhc" ? "UnitedHealthcare's" : "Cigna's"} public directory. Opening a listing checks it again, live, and shows which networks it is listed in.</p>
 
       <form onSubmit={(e) => { e.preventDefault(); run(); }} className="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr]">
         <div>
+          <div className="mb-5 inline-flex rounded-full border border-rule bg-card p-1" role="radiogroup" aria-label="Insurance directory">
+            {([["cigna", "Cigna"], ["uhc", "UnitedHealthcare"]] as const).map(([k, label]) => (
+              <button type="button" key={k} role="radio" aria-checked={form.payer === k} onClick={() => pick({ payer: k })} className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm ${form.payer === k ? "bg-ink text-paper" : "text-ink-2"}`}>
+                {label}{snap && !snap.available.includes(k) ? " (no snapshot yet)" : ""}
+              </button>
+            ))}
+          </div>
           <div className="mb-5 inline-flex rounded-full border border-rule bg-card p-1" role="radiogroup" aria-label="Specialty">
             {([["psychiatry", "Psychiatrist", Stethoscope], ["psychology", "Psychologist", Brain]] as const).map(([k, label, Icon]) => (
               <button type="button" key={k} role="radio" aria-checked={form.specialty === k} onClick={() => pick({ specialty: k })} className="relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm">
@@ -97,7 +106,11 @@ export function CheckClient() {
 
       {data?.snapshot && (
         <p className="mt-6 break-all font-mono text-[11px] leading-relaxed text-ink-2">
-          {data.snapshot.complete ? "Snapshot finished" : "Partial snapshot, crawl still running, last page"} {new Date(data.snapshot.finishedAt).toLocaleString()} · {data.snapshot.listingCount.toLocaleString()} listings · {data.snapshot.query}
+          {data.snapshot.complete
+            ? "Snapshot finished"
+            : data.snapshot.truncation
+              ? `Partial snapshot: the directory stopped paging (HTTP ${data.snapshot.truncation.status ?? 500} past offset ${data.snapshot.truncation.offset}), last page`
+              : "Partial snapshot, crawl still running, last page"} {new Date(data.snapshot.finishedAt).toLocaleString()} · {data.snapshot.listingCount.toLocaleString()} listings · {data.snapshot.query}
         </p>
       )}
 
@@ -108,7 +121,7 @@ export function CheckClient() {
               <Image src={medical} alt="A 1952 telephone directory listing" placeholder="blur" className="h-auto w-full mix-blend-multiply" sizes="400px" />
             </div>
             <figcaption>
-              <p className="font-serif text-3xl leading-tight">Start with a listing from Cigna&apos;s directory.</p>
+              <p className="font-serif text-3xl leading-tight">Start with a listing from {form.payer === "uhc" ? "UnitedHealthcare's" : "Cigna's"} directory.</p>
               <p className="mt-2 text-ink-2">Pick a state on the map. Add a ZIP or a name to narrow it down.</p>
             </figcaption>
           </motion.figure>
@@ -133,7 +146,7 @@ export function CheckClient() {
               <AnimatePresence initial={false}>
                 {data.rows.map((r, i) => (
                   <motion.li key={r.roleId} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: Math.min(i % 40, 10) * 0.03, ease }}>
-                    <Link href={`/listing/${encodeURIComponent(r.roleId)}?sp=${form.specialty}&st=${form.state}${anon ? "&anon=1" : ""}`} className="group grid items-center gap-3 px-5 py-4 transition-colors hover:bg-paper-2 sm:grid-cols-[2.5rem_minmax(0,1.3fr)_minmax(0,1.3fr)_minmax(0,1fr)_1.5rem]">
+                    <Link href={`/listing/${encodeURIComponent(r.roleId)}?sp=${form.specialty}&st=${form.state}&payer=${form.payer}${anon ? "&anon=1" : ""}`} className="group grid items-center gap-3 px-5 py-4 transition-colors hover:bg-paper-2 sm:grid-cols-[2.5rem_minmax(0,1.3fr)_minmax(0,1.3fr)_minmax(0,1fr)_1.5rem]">
                       <span className="hidden h-10 w-10 items-center justify-center rounded-full bg-paper-2 font-serif text-lg transition-colors group-hover:bg-ink group-hover:text-paper sm:flex">{initials(r.name || "?")}</span>
                       <span>
                         <span className="block font-medium">{r.name ? (anon ? anonName(title(r.name)) : title(r.name)) : "Name not listed"}</span>

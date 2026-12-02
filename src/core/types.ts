@@ -44,6 +44,7 @@ export type SignalLevel = "ok" | "info" | "caution" | "problem";
 export type SignalId =
   | "npi_check_digit"
   | "nppes_status"
+  | "nppes_unavailable"
   | "nppes_specialty"
   | "phone_dialable"
   | "phone_in_registry"

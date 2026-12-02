@@ -28,7 +28,11 @@ export function assess(input: AssessInput): Signal[] {
     out.push({ id: "npi_check_digit", level: "ok", title: "NPI is well formed", detail: `NPI ${npi} passes the federal check digit.`, sources: [dir] });
   }
 
-  if (npi && nppes) {
+  if (npi && nppes && nppes.status === "error") {
+    // A transport failure is not evidence about the listing; it never becomes a "not found".
+    const src = { label: "NPPES NPI Registry", url: npi ? NPPES_UI(npi) : "https://npiregistry.cms.hhs.gov/" };
+    out.push({ id: "nppes_unavailable", level: "info", title: "Registry was unavailable", detail: "The federal NPI registry could not be reached, so its check did not run. Try again later; this says nothing about the listing.", sources: [src] });
+  } else if (npi && nppes) {
     const reg = { label: "NPPES NPI Registry", url: NPPES_UI(npi) };
     if (nppes.status === "not_found") {
       out.push({ id: "nppes_status", level: "problem", title: "No active record in the federal NPI registry", detail: "The registry API returns active NPIs only. A missing record usually means the NPI was deactivated.", sources: [reg] });

@@ -38,7 +38,7 @@ export function PacketClient({ roleId }: { roleId: string }) {
         <Stepper current={2} hrefs={{ 0: "/check", 1: `/listing/${encodeURIComponent(roleId)}` }} />
         <div className="flex gap-2">
           <button onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-sm text-paper"><Printer size={14} /> Print or save as PDF</button>
-          <a href={`/api/packet/${encodeURIComponent(roleId)}?download=1`} className="inline-flex items-center gap-2 rounded-md border border-rule px-4 py-2 text-sm"><Download size={14} /> JSON</a>
+          <a href={`/api/packet/${encodeURIComponent(roleId)}${(() => { if (typeof window === "undefined") return "?download=1"; const q = window.location.search; return `${q}${q ? "&" : "?"}download=1`; })()}`} className="inline-flex items-center gap-2 rounded-md border border-rule px-4 py-2 text-sm"><Download size={14} /> JSON</a>
         </div>
       </div>
 

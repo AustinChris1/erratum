@@ -1,0 +1,556 @@
+{
+ "resourceType": "Bundle",
+ "id": "26e288d55a7e4b279cf8952344404829",
+ "meta": {
+  "lastUpdated": "2026-12-01T23:23:46.865+00:00"
+ },
+ "type": "searchset",
+ "total": 1,
+ "link": [
+  {
+   "relation": "self",
+   "url": "https://flex.optum.com/fhirpublic/R4/PractitionerRole?_id=PXRDD0ceGVg754YTWBXF7GQFTi934hE0vOcJHDGRVHh&_include=PractitionerRole%3Apractitioner&_include=PractitionerRole%3Alocation&_include=PractitionerRole%3Anetwork"
+  }
+ ],
+ "entry": [
+  {
+   "fullUrl": "https://flex.optum.com/fhirpublic/R4/PractitionerRole/PXRDD0ceGVg754YTWBXF7GQFTi934hE0vOcJHDGRVHh",
+   "resource": {
+    "resourceType": "PractitionerRole",
+    "id": "PXRDD0ceGVg754YTWBXF7GQFTi934hE0vOcJHDGRVHh",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/davinci-pdex-plan-net/STU1.1/StructureDefinition-plannet-PractitionerRole.html"
+     ],
+     "tag": [
+      {
+       "system": "http://optum.com/fhir/wm/system/2021/07/resourceid",
+       "code": "gvFGMUmavsfJkCsmKqzYs4/GGiJmVALJDNkEWBydz0eWZ64M5NLPzSYSgkt9rVNRBEWrZTioG+MPPvNXpg1aL3WDEPsAjTsWqyh+Ft5yEHI/Nrzz+FNQmdmKzcvmSiKE/hdBVHQFx9nL8SOvZudy"
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/newpatients",
+      "extension": [
+       {
+        "url": "acceptingPatients",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/AcceptingPatientsCS",
+           "code": "newpt",
+           "display": "Accepting"
+          }
+         ],
+         "text": "Accepting patients"
+        }
+       }
+      ]
+     },
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+      "valueReference": {
+       "reference": "Organization/lQ8n5dX9UN2yFBEJa0ZhzjWj3d9puNXPLiT7X7bcZay"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+      "valueReference": {
+       "reference": "Organization/abvCLXqnTmKZc42o7McMYNm5Td7RJ9UEMEHOyUFvz0O"
+      }
+     },
+     {
+      "url": "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/network-reference",
+      "valueReference": {
+       "reference": "Organization/9yOQLhryC8fCt1Dat2GDtJUzomLMhfOKzjs7Q4V31NR"
+      }
+     }
+    ],
+    "active": true,
+    "period": {
+     "start": "0001-01-01",
+     "end": "9999-12-31"
+    },
+    "practitioner": {
+     "reference": "Practitioner/Rj1Wc3N8AwFToYkBvlTxU7SV1Pq6RuXBgzAshsf29OL"
+    },
+    "specialty": [
+     {
+      "extension": [
+       {
+        "url": "https://pesproviderfhir.optum.com/output/StructureDefinition-specialtyBoardCertified.html",
+        "valueString": "NO"
+       }
+      ],
+      "coding": [
+       {
+        "system": "https://taxonomy.nucc.org",
+        "code": "2084P0800X",
+        "display": "Psychiatry Physician"
+       }
+      ],
+      "text": "Psychiatry Physician"
+     },
+     {
+      "extension": [
+       {
+        "url": "https://pesproviderfhir.optum.com/output/StructureDefinition-specialtyBoardCertified.html",
+        "valueString": "NO"
+       }
+      ],
+      "coding": [
+       {
+        "system": "https://taxonomy.nucc.org",
+        "code": "207Q00000X",
+        "display": "Family Medicine Physician"
+       }
+      ],
+      "text": "Family Medicine Physician"
+     },
+     {
+      "extension": [
+       {
+        "url": "https://pesproviderfhir.optum.com/output/StructureDefinition-specialtyBoardCertified.html",
+        "valueString": "NO"
+       }
+      ],
+      "coding": [
+       {
+        "system": "https://taxonomy.nucc.org",
+        "code": "207RI0200X",
+        "display": "Infectious Disease Physician"
+       }
+      ],
+      "text": "Infectious Disease Physician"
+     },
+     {
+      "extension": [
+       {
+        "url": "https://pesproviderfhir.optum.com/output/StructureDefinition-specialtyBoardCertified.html",
+        "valueString": "NO"
+       }
+      ],
+      "coding": [
+       {
+        "system": "https://taxonomy.nucc.org",
+        "code": "207R00000X",
+        "display": "Internal Medicine Physician"
+       }
+      ],
+      "text": "Internal Medicine Physician"
+     },
+     {
+      "extension": [
+       {
+        "url": "https://pesproviderfhir.optum.com/output/StructureDefinition-specialtyBoardCertified.html",
+        "valueString": "NO"
+       }
+      ],
+      "coding": [
+       {
+        "system": "https://taxonomy.nucc.org",
+        "code": "208D00000X",
+        "display": "General Practice Physician"
+       }
+      ],
+      "text": "General Practice Physician"
+     }
+    ],
+    "location": [
+     {
+      "reference": "Location/DgVBXuseuZ79bJ5DStbg8xxzoAlVggpGF7r4EJytoHb"
+     }
+    ],
+    "healthcareService": [
+     {
+      "reference": "HealthcareService/WbjAy258i7AC3YfP6yj61UwsAmI4dnzYuH3sPpShAYt"
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "1-702-591000",
+      "use": "work"
+     }
+    ],
+    "availableTime": [
+     {
+      "daysOfWeek": [
+       "thu",
+       "tue",
+       "wed",
+       "fri",
+       "mon"
+      ],
+      "availableStartTime": "08:00:00",
+      "availableEndTime": "16:30:00"
+     },
+     {
+      "daysOfWeek": [
+       "fri",
+       "thu",
+       "tue",
+       "wed",
+       "mon"
+      ],
+      "availableStartTime": "08:00:00",
+      "availableEndTime": "17:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "wed",
+       "fri",
+       "tue",
+       "mon",
+       "thu"
+      ],
+      "availableStartTime": "09:00:00",
+      "availableEndTime": "18:00:00"
+     },
+     {
+      "daysOfWeek": [
+       "fri",
+       "sat"
+      ],
+      "availableStartTime": "07:30:00",
+      "availableEndTime": "16:30:00"
+     },
+     {
+      "daysOfWeek": [
+       "wed",
+       "thu"
+      ],
+      "availableStartTime": "10:00:00",
+      "availableEndTime": "19:00:00"
+     }
+    ]
+   },
+   "search": {
+    "mode": "match"
+   }
+  },
+  {
+   "fullUrl": "https://flex.optum.com/fhirpublic/R4/Location/DgVBXuseuZ79bJ5DStbg8xxzoAlVggpGF7r4EJytoHb",
+   "resource": {
+    "resourceType": "Location",
+    "id": "DgVBXuseuZ79bJ5DStbg8xxzoAlVggpGF7r4EJytoHb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/plannet-Location"
+     ],
+     "tag": [
+      {
+       "system": "http://optum.com/fhir/wm/system/2021/07/resourceid",
+       "code": "gvFGMUmavsfJkCsmKqzYs4/GGiJmVALJDNkEWBydz0eWZ64M5NLPzSYSgkt9rVNRBEWrZTioG+MPPvNXpg1aL3WDEPsAjTsWqyh+Ft5yEHI/Nrzz+FNQmdmKzcvmSiKE/hdBVHQFx9nL8SOvZudy"
+      }
+     ]
+    },
+    "status": "active",
+    "name": "2830 Fremont St Las Vegas Nv 89104-2206-891042206",
+    "address": {
+     "use": "work",
+     "type": "physical",
+     "text": "2830 Fremont St Las Vegas NV 89104-2206",
+     "line": [
+      "2830 Fremont St"
+     ],
+     "city": "Las Vegas",
+     "state": "NV",
+     "postalCode": "89104-2206",
+     "country": "USA"
+    },
+    "position": {
+     "longitude": -115.111102366406,
+     "latitude": 36.154065591355
+    },
+    "partOf": {
+     "reference": "Location/provDgVBXuseuZ79bJ5DStbg8xxzoAlVggpGF7r4EJytoHb"
+    }
+   },
+   "search": {
+    "mode": "include"
+   }
+  },
+  {
+   "fullUrl": "https://flex.optum.com/fhirpublic/R4/Organization/abvCLXqnTmKZc42o7McMYNm5Td7RJ9UEMEHOyUFvz0O",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "abvCLXqnTmKZc42o7McMYNm5Td7RJ9UEMEHOyUFvz0O",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/plannet-Network"
+     ],
+     "tag": [
+      {
+       "system": "http://optum.com/fhir/wm/system/2021/07/resourceid",
+       "code": "gvFGMUmavsfJkCsmKqzYs4/GGiJmVALJDNkEWBydz0eWZ64M5NLPzSYSgkt9rVNRBEWrZTioG+MPPvNXpg1aL3WDEPsAjTsWqyh+Ft5yEHI/Nrzz+FNQmdmKzcvmSiKE/hdBVHQFx9nL8SOvZudy"
+      }
+     ]
+    },
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/OrgTypeCS",
+        "code": "ntwk",
+        "display": "Network"
+       }
+      ],
+      "text": "A healthcare provider insurance network"
+     }
+    ],
+    "name": "HPN On Exchange - Southern Nevada Select Network",
+    "partOf": {
+     "reference": "Organization/UHC"
+    }
+   },
+   "search": {
+    "mode": "include"
+   }
+  },
+  {
+   "fullUrl": "https://flex.optum.com/fhirpublic/R4/Organization/9yOQLhryC8fCt1Dat2GDtJUzomLMhfOKzjs7Q4V31NR",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "9yOQLhryC8fCt1Dat2GDtJUzomLMhfOKzjs7Q4V31NR",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/plannet-Network"
+     ],
+     "tag": [
+      {
+       "system": "http://optum.com/fhir/wm/system/2021/07/resourceid",
+       "code": "gvFGMUmavsfJkCsmKqzYs4/GGiJmVALJDNkEWBydz0eWZ64M5NLPzSYSgkt9rVNRBEWrZTioG+MPPvNXpg1aL3WDEPsAjTsWqyh+Ft5yEHI/Nrzz+FNQmdmKzcvmSiKE/hdBVHQFx9nL8SOvZudy"
+      }
+     ]
+    },
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/OrgTypeCS",
+        "code": "ntwk",
+        "display": "Network"
+       }
+      ],
+      "text": "A healthcare provider insurance network"
+     }
+    ],
+    "name": "Health Plan of Nevada Medicaid",
+    "partOf": {
+     "reference": "Organization/UHC"
+    }
+   },
+   "search": {
+    "mode": "include"
+   }
+  },
+  {
+   "fullUrl": "https://flex.optum.com/fhirpublic/R4/Organization/lQ8n5dX9UN2yFBEJa0ZhzjWj3d9puNXPLiT7X7bcZay",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "lQ8n5dX9UN2yFBEJa0ZhzjWj3d9puNXPLiT7X7bcZay",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/plannet-Network"
+     ],
+     "tag": [
+      {
+       "system": "http://optum.com/fhir/wm/system/2021/07/resourceid",
+       "code": "gvFGMUmavsfJkCsmKqzYs4/GGiJmVALJDNkEWBydz0eWZ64M5NLPzSYSgkt9rVNRBEWrZTioG+MPPvNXpg1aL3WDEPsAjTsWqyh+Ft5yEHI/Nrzz+FNQmdmKzcvmSiKE/hdBVHQFx9nL8SOvZudy"
+      }
+     ]
+    },
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/us/davinci-pdex-plan-net/CodeSystem/OrgTypeCS",
+        "code": "ntwk",
+        "display": "Network"
+       }
+      ],
+      "text": "A healthcare provider insurance network"
+     }
+    ],
+    "name": "HPN Off Exchange - Southern Nevada",
+    "partOf": {
+     "reference": "Organization/UHC"
+    }
+   },
+   "search": {
+    "mode": "include"
+   }
+  },
+  {
+   "fullUrl": "https://flex.optum.com/fhirpublic/R4/Practitioner/Rj1Wc3N8AwFToYkBvlTxU7SV1Pq6RuXBgzAshsf29OL",
+   "resource": {
+    "resourceType": "Practitioner",
+    "id": "Rj1Wc3N8AwFToYkBvlTxU7SV1Pq6RuXBgzAshsf29OL",
+    "meta": {
+     "lastUpdated": "2026-12-01T23:23:47.773+00:00",
+     "profile": [
+      "http://hl7.org/fhir/us/davinci-pdex-plan-net/StructureDefinition/plannet-Practitioner"
+     ],
+     "tag": [
+      {
+       "system": "http://optum.com/fhir/wm/system/2021/07/resourceid",
+       "code": "gvFGMUmavsfJkCsmKqzYs4/GGiJmVALJDNkEWBydz0eWZ64M5NLPzSYSgkt9rVNRBEWrZTioG+MPPvNXpg1aL3WDEPsAjTsWqyh+Ft5yEHI/Nrzz+FNQmdmKzcvmSiKE/hdBVHQFx9nL8SOvZudy"
+      }
+     ]
+    },
+    "identifier": [
+     {
+      "use": "official",
+      "system": "http://hl7.org/fhir/sid/us-npi",
+      "value": "1346311354"
+     }
+    ],
+    "active": true,
+    "name": [
+     {
+      "use": "official",
+      "text": "Jerry Cade",
+      "family": "Cade",
+      "given": [
+       "Jerry"
+      ]
+     }
+    ],
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "1-702-591000",
+      "use": "work"
+     },
+     {
+      "system": "phone",
+      "value": "1-702-025432",
+      "use": "work"
+     },
+     {
+      "system": "phone",
+      "value": "1-702-026647",
+      "use": "work"
+     }
+    ],
+    "gender": "male",
+    "qualification": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://taxonomy.nucc.org",
+         "code": "208D00000X",
+         "display": "General Practice Physician"
+        }
+       ],
+       "text": "General Practice Physician"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://taxonomy.nucc.org",
+         "code": "2084P0800X",
+         "display": "Psychiatry Physician"
+        }
+       ],
+       "text": "Psychiatry Physician"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://taxonomy.nucc.org",
+         "code": "207R00000X",
+         "display": "Internal Medicine Physician"
+        }
+       ],
+       "text": "Internal Medicine Physician"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://taxonomy.nucc.org",
+         "code": "207Q00000X",
+         "display": "Family Medicine Physician"
+        }
+       ],
+       "text": "Family Medicine Physician"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://taxonomy.nucc.org",
+         "code": "207RI0200X",
+         "display": "Infectious Disease Physician"
+        }
+       ],
+       "text": "Infectious Disease Physician"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "code": "cultcomp​​",
+         "display": "Cultural competence"
+        }
+       ],
+       "text": "Cultural competence"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "code": "MD",
+         "display": "Degree-MD"
+        }
+       ]
+      }
+     }
+    ],
+    "communication": [
+     {
+      "coding": [
+       {
+        "system": "urn:ietf:bcp:47"
+       }
+      ]
+     },
+     {
+      "coding": [
+       {
+        "system": "urn:ietf:bcp:47",
+        "display": "Spanish"
+       }
+      ]
+     },
+     {
+      "coding": [
+       {
+        "system": "urn:ietf:bcp:47",
+        "display": "American sign language"
+       }
+      ]
+     }
+    ]
+   },
+   "search": {
+    "mode": "include"
+   }
+  }
+ ]
+}

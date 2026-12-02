@@ -8,7 +8,10 @@ import type { Listing } from "./types.ts";
 
 const DATA = join(process.cwd(), "data");
 
-export type SnapshotManifest = { payer: string; base: string; taxonomy: string; query: string; startedAt: string; finishedAt: string; complete: boolean; pageCount: number; listingCount: number; states: Record<string, number> };
+export type SnapshotPage = { page: number; url: string; status: number; retrievedAt: string; sha256: string; entries: number };
+export type SnapshotTruncation = { status: number; offset: number; reason: string; note: string };
+
+export type SnapshotManifest = { payer: string; base: string; taxonomy: string; query: string; startedAt: string; finishedAt: string; complete: boolean; pageCount: number; listingCount: number; states: Record<string, number>; truncation?: SnapshotTruncation | null; pages?: SnapshotPage[] };
 
 function latestDir(payer: PayerKey, specialty: SpecialtyKey): string | null {
   const root = join(DATA, "snapshots", payer, SPECIALTIES[specialty].code);
@@ -55,13 +58,17 @@ export function phoneShareCounter(listings: Listing[]): (digits: string) => numb
 
 export type SearchQuery = { state: string; zip?: string; city?: string; name?: string };
 
-export function searchListings(payer: PayerKey, specialty: SpecialtyKey, q: SearchQuery): Listing[] {
+// Pure filter over one state's listings. Every row kept has at least one location in the state, and the ZIP and city filters only look at those in-state locations.
+export function filterListings(listings: Listing[], q: SearchQuery): Listing[] {
+  const state = (q.state ?? "").trim().toUpperCase();
+  if (!/^[A-Z]{2}$/.test(state)) return [];
   const zip = (q.zip ?? "").replace(/\D/g, "").slice(0, 5);
   const city = (q.city ?? "").trim().toUpperCase();
   const name = (q.name ?? "").trim().toUpperCase();
-  return stateListings(payer, specialty, q.state).filter((l) => {
-    const locs = l.locations.filter((x) => x.state === q.state);
-    if (zip && !locs.some((x) => (x.postalCode ?? "").startsWith(zip))) return false;
+  return listings.filter((l) => {
+    const locs = l.locations.filter((x) => (x.state ?? "").toUpperCase() === state);
+    if (locs.length === 0) return false;
+    if (zip && !locs.some((x) => (x.postalCode ?? "").replace(/\D/g, "").slice(0, 5).startsWith(zip))) return false;
     if (city && !locs.some((x) => (x.city ?? "").toUpperCase().includes(city))) return false;
     if (name) {
       const full = [l.practitionerName?.text, ...(l.practitionerName?.given ?? []), l.practitionerName?.family].join(" ").toUpperCase();
@@ -69,6 +76,10 @@ export function searchListings(payer: PayerKey, specialty: SpecialtyKey, q: Sear
     }
     return true;
   });
+}
+
+export function searchListings(payer: PayerKey, specialty: SpecialtyKey, q: SearchQuery): Listing[] {
+  return filterListings(stateListings(payer, specialty, q.state), q);
 }
 
 export function findInSnapshots(payer: PayerKey, roleId: string, hint?: { specialty?: string | null; state?: string | null }): { listing: Listing; specialty: SpecialtyKey; state: string } | null {

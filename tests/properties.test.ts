@@ -40,7 +40,7 @@ const run = (l: Listing, n: NppesLookup | null, excluded: boolean | null, share 
 
 const levels: SignalLevel[] = ["ok", "info", "caution", "problem"];
 const signalArb: fc.Arbitrary<Signal> = fc.record({
-  id: fc.constantFrom<SignalId>("npi_check_digit", "nppes_status", "nppes_specialty", "phone_dialable", "phone_in_registry", "shared_phone", "record_age", "oig_exclusion", "accepting_patients"),
+  id: fc.constantFrom<SignalId>("npi_check_digit", "nppes_status", "nppes_unavailable", "nppes_specialty", "phone_dialable", "phone_in_registry", "shared_phone", "record_age", "oig_exclusion", "accepting_patients"),
   level: fc.constantFrom(...levels),
   title: fc.string(),
   detail: fc.string(),
@@ -110,5 +110,158 @@ describe("Assessment invariants", () => {
     }));
     const fixed = [...Object.values(OVERALL_COPY).flatMap((o) => [o.label, o.line]), ...CHECKLIST.map((c) => c.text)].join(" ");
     expect(BANNED.test(fixed)).toBe(false);
+  });
+});
+
+import { filterListings } from "../src/core/store.ts";
+import type { ListingLocation } from "../src/core/types.ts";
+
+const statePool = ["CA", "NY", "TX", "ca", "Wa", "12", "", "ZZ"];
+const postalArb = fc.oneof(
+  fc.stringMatching(/^\d{5}$/),
+  fc.stringMatching(/^\d{5}-\d{4}$/),
+  fc.constantFrom("", "00000", "92A21", "9212", "123456789"),
+  fc.option(fc.stringMatching(/^\d{5}$/), { nil: null }),
+);
+
+const locArb: fc.Arbitrary<ListingLocation> = fc.record({
+  id: fc.uuid(),
+  name: fc.constant(null),
+  line: fc.constant([]),
+  city: fc.oneof(fc.constantFrom("SAN DIEGO", "AUSTIN", "BUFFALO", "san diego", null), fc.string({ maxLength: 10 })),
+  state: fc.constantFrom(...statePool),
+  postalCode: postalArb,
+  phones: fc.array(fc.stringMatching(/^[2-9]\d{2}[2-9]\d{6}$/), { maxLength: 2 }),
+});
+
+const searchListingArb: fc.Arbitrary<Listing> = fc.record({
+  roleId: fc.uuid(),
+  practitionerRef: fc.constant(null),
+  npi: fc.constant(null),
+  practitionerName: fc.record({
+    family: fc.constantFrom("DOE", "RAO", null),
+    given: fc.constant(["ALEX"]),
+    text: fc.constant("ALEX DOE"),
+  }),
+  specialties: fc.constant(["2084P0800X"]),
+  phones: fc.constant([]),
+  acceptingPatients: fc.constant(null),
+  active: fc.constant(true),
+  lastUpdated: fc.constant(null),
+  locations: fc.array(locArb, { maxLength: 4 }),
+});
+
+const zipArb = fc.option(fc.oneof(fc.stringMatching(/^\d{1,5}$/), fc.constantFrom("92121-4", " 92 ", "abc")), { nil: undefined });
+const queryArb = fc.record({
+  state: fc.oneof(fc.constantFrom(...statePool), fc.stringMatching(/^[A-Za-z]{2}$/)),
+  zip: zipArb,
+  city: fc.option(fc.oneof(fc.constantFrom("san diego", "AUSTIN", "ZZ"), fc.string({ maxLength: 8 })), { nil: undefined }),
+  name: fc.option(fc.oneof(fc.constantFrom("doe", "ALEX", "ZZ"), fc.string({ maxLength: 8 })), { nil: undefined }),
+});
+
+const postalZip = (l: ListingLocation) => (l.postalCode ?? "").replace(/\D/g, "").slice(0, 5);
+
+describe("Snapshot search filters", () => {
+  it("never returns a listing without a location in the requested state, whatever the other filters. **Validates: Requirements 1.1**", () => {
+    fc.assert(fc.property(fc.array(searchListingArb, { maxLength: 30 }), queryArb, (listings, q) => {
+      const out = filterListings(listings, q);
+      const want = (q.state ?? "").trim().toUpperCase();
+      return out.every((l) => l.locations.some((x) => (x.state ?? "").trim().toUpperCase() === want));
+    }));
+  });
+
+  it("every ZIP-filtered row has a location in the requested state whose postal code starts with the prefix. **Validates: Requirements 1.1, 1.2**", () => {
+    fc.assert(fc.property(fc.array(searchListingArb, { maxLength: 30 }), queryArb, (listings, q) => {
+      const zip = (q.zip ?? "").replace(/\D/g, "").slice(0, 5);
+      const out = filterListings(listings, q);
+      const want = (q.state ?? "").trim().toUpperCase();
+      return out.every((l) => zip === "" || l.locations.some((x) => (x.state ?? "").trim().toUpperCase() === want && postalZip(x).startsWith(zip)));
+    }));
+  });
+
+  it("a listing with all locations outside the requested state is never returned, even with no other filters", () => {
+    const l: Listing = {
+      roleId: "r", practitionerRef: null, npi: null,
+      practitionerName: { family: "DOE", given: ["ALEX"], text: "ALEX DOE" },
+      specialties: ["2084P0800X"], phones: [], acceptingPatients: null, active: true, lastUpdated: null,
+      locations: [{ id: "x", name: null, line: [], city: "RENO", state: "NV", postalCode: "89501", phones: [] }],
+    };
+    expect(filterListings([l], { state: "CA" })).toHaveLength(0);
+    expect(filterListings([l], { state: "NV" })).toHaveLength(1);
+  });
+
+  it("a ZIP prefix matches the first five postal digits only, never through the +4 suffix", () => {
+    const l: Listing = {
+      roleId: "r", practitionerRef: null, npi: null, practitionerName: null,
+      specialties: ["2084P0800X"], phones: [], acceptingPatients: null, active: true, lastUpdated: null,
+      locations: [{ id: "x", name: null, line: [], city: "SAN DIEGO", state: "CA", postalCode: "92121-1234", phones: [] }],
+    };
+    expect(filterListings([l], { state: "CA", zip: "92121" })).toHaveLength(1);
+    expect(filterListings([l], { state: "CA", zip: "92120" })).toHaveLength(0);
+    expect(filterListings([l], { state: "CA", zip: "92121-4" })).toHaveLength(1);
+    expect(filterListings([l], { state: "CA", zip: "92" })).toHaveLength(1);
+  });
+});
+
+// Simulated NPPES failure outcomes: network failure, non-200 status, malformed body.
+const nppesErrorArb: fc.Arbitrary<NppesLookup> = fc
+  .oneof(
+    fc.constantFrom("fetch failed", "ENOTFOUND npiregistry.cms.hhs.gov", "This operation was aborted due to timeout"),
+    fc.integer({ min: 400, max: 599 }).map((c) => `NPPES HTTP ${c}`),
+    fc.constant("Unexpected token < in JSON at position 0"),
+    fc.string({ minLength: 1, maxLength: 60 }),
+  )
+  .map((message) => ({ status: "error", message }) as NppesLookup);
+
+describe("NPPES error handling", () => {
+  it("a registry error produces no nppes_status problem and instead reports the registry as unavailable. **Validates: Requirements 2.4**", () => {
+    fc.assert(
+      fc.property(listingArb.filter((l) => !!l.npi && isValidNpi(l.npi as string)), nppesErrorArb, (l, e) => {
+        const signals = run(l, e, null);
+        const registryIds = new Set(["nppes_status", "nppes_specialty", "phone_in_registry"]);
+        if (signals.some((s) => registryIds.has(s.id))) return false;
+        const un = signals.filter((s) => s.id === "nppes_unavailable");
+        if (un.length !== 1) return false;
+        if (un[0].level !== "info" || un[0].sources.length === 0) return false;
+        return !/no active record|deactivated/i.test(un[0].detail);
+      }),
+    );
+  });
+
+  it("each real failure mode (network, HTTP 503, malformed body) yields the unavailable signal, not a problem", () => {
+    const l: Listing = {
+      roleId: "r", practitionerRef: null, npi: "1962507954",
+      practitionerName: { family: "DOE", given: ["ALEX"], text: "ALEX DOE" },
+      specialties: ["2084P0800X"], phones: ["6195551234"], acceptingPatients: null, active: true, lastUpdated: null,
+      locations: [{ id: "x", name: null, line: [], city: "SAN DIEGO", state: "CA", postalCode: "92121", phones: [] }],
+    };
+    for (const message of ["fetch failed", "NPPES HTTP 503", "Unexpected token < in JSON at position 0"]) {
+      const signals = run(l, { status: "error", message }, null);
+      expect(signals.some((s) => s.id === "nppes_status")).toBe(false);
+      const un = signals.find((s) => s.id === "nppes_unavailable");
+      expect(un?.level).toBe("info");
+      expect(un?.sources.length ?? 0).toBeGreaterThan(0);
+    }
+  });
+
+  it("an unreachable registry leaves the overall status driven only by the remaining signals", () => {
+    fc.assert(
+      fc.property(listingArb.filter((l) => !!l.npi && isValidNpi(l.npi as string)), nppesErrorArb, (l, e) => {
+        const withErr = run(l, e, null);
+        const without = run(l, null, null);
+        return overallRank(overall(withErr)) >= overallRank(overall(without));
+      }),
+    );
+  });
+
+  it("a reachable registry with an empty result is still a not_found problem, never conflated with an error", () => {
+    fc.assert(
+      fc.property(listingArb.filter((l) => !!l.npi && isValidNpi(l.npi as string)), (l) => {
+        const signals = run(l, { status: "not_found", provenance: { source: "t", url: "u", retrievedAt: "r", sha256: "h" } }, null);
+        const st = signals.find((s) => s.id === "nppes_status");
+        expect(st?.level).toBe("problem");
+        expect(signals.some((s) => s.id === "nppes_unavailable")).toBe(false);
+      }),
+    );
   });
 });

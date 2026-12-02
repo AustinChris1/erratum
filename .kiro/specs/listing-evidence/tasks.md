@@ -14,9 +14,9 @@
   - _Requirements: 5.1_
 - [x] 7. Route handlers and UI: search, listing evidence, printable packet
   - _Requirements: 1.1 to 1.4, 2.1, 4.1_
-- [ ] 8. Property: snapshot search never returns a listing without a location in the requested state, and every ZIP-filtered row has a location whose postal code starts with the prefix
+- [x] 8. Property: snapshot search never returns a listing without a location in the requested state, and every ZIP-filtered row has a location whose postal code starts with the prefix
   - _Requirements: 1.1, 1.2_
-- [ ] 9. Property: when NPPES returns an error, no `nppes_status` problem signal is produced
+- [x] 9. Property: when NPPES returns an error, no `nppes_status` problem signal is produced
   - _Requirements: 2.4, design: error handling_
-- [ ] 10. Second payer adapter (UnitedHealthcare public Plan-Net at `https://flex.optum.com/fhirpublic/R4`), handling its HTTP 500 on paging past offset 150
+- [-] 10. Second payer adapter (UnitedHealthcare public Plan-Net at `https://flex.optum.com/fhirpublic/R4`), handling its HTTP 500 on paging past offset 150
   - _Requirements: 1.1, 2.1_

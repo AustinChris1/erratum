@@ -1,0 +1,46 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "8. Property: snapshot search never returns a listing without a location in the requested state, and every ZIP-filtered row has a location whose postal code starts with the prefix": [
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166134251
+      },
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166141101
+      },
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166352283
+      }
+    ],
+    "9. Property: when NPPES returns an error, no `nppes_status` problem signal is produced": [
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166134439
+      },
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166356528
+      }
+    ],
+    "10. Second payer adapter (UnitedHealthcare public Plan-Net at `https://flex.optum.com/fhirpublic/R4`), handling its HTTP 500 on paging past offset 150": [
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166134587
+      },
+      {
+        "executionId": "dec011dd-782a-47df-97c5-5d887e3e7f4e",
+        "chatSessionId": "sess_ab947e39-5c90-4cae-a80d-88e03edcac13",
+        "timestamp": 1796166533628
+      }
+    ]
+  }
+}

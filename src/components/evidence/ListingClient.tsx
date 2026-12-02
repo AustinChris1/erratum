@@ -22,7 +22,7 @@ const ORDER: SignalLevel[] = ["problem", "caution", "info", "ok"];
 const STAMP = { contradicted: { cls: "border-[#b0301c] text-[#b0301c]", word: "Contradicted" }, call_first: { cls: "border-[#9a5f05] text-[#9a5f05]", word: "Call first" }, clear: { cls: "border-[#2f6b4f] text-[#2f6b4f]", word: "No conflicts" } } as const;
 
 const LANES = [
-  { key: "directory", label: "Cigna directory, live", sub: "FHIR PractitionerRole by id" },
+  { key: "directory", label: "Insurer directory, live", sub: "FHIR PractitionerRole by id" },
   { key: "registry", label: "NPPES NPI Registry", sub: "CMS API v2.1" },
   { key: "exclusions", label: "OIG exclusion list", sub: "HHS LEIE" },
 ] as const;
@@ -90,7 +90,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
             <p className="mt-2 font-mono text-sm text-ink-2 break-words">NPI {sc(l.npi ?? "none")} · listed as {l.specialties.map(labelFor).join(", ")} · {data.payer}</p>
             <ul className="mt-4 space-y-1 text-sm text-ink-2">
               {l.locations.map((x) => <li key={x.id}>{x.line.join(" ")}, {x.city}, {x.state} {x.postalCode}</li>)}
-              {l.networks && l.networks.length > 0 && <li className="flex items-start gap-1.5 pt-1"><Network size={14} className="mt-0.5 shrink-0" /> Listed in Cigna network{l.networks.length > 1 ? "s" : ""}: {l.networks.join(", ")}. Confirm this matches your plan.</li>}
+              {l.networks && l.networks.length > 0 && <li className="flex items-start gap-1.5 pt-1"><Network size={14} className="mt-0.5 shrink-0" /> Listed in {data.payer} network{l.networks.length > 1 ? "s" : ""}: {l.networks.join(", ")}. Confirm this matches your plan.</li>}
             </ul>
             {!data.live && <p className="mt-3 text-sm text-caution">The live directory did not return this listing ({data.liveError}). Showing the snapshot row.</p>}
           </section>
@@ -137,7 +137,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
               <p className="mt-1 text-sm text-ink-2">{dialable.length ? `Listed: ${dialable.map((d) => d.display).join(", ")}` : "No dialable number is listed."}</p>
               <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm">
                 <li>Is {name || "this clinician"} seeing patients at this address?</li>
-                <li>Are they in network for my exact Cigna plan?</li>
+                <li>Are they in network for my exact {data.payer} plan?</li>
                 <li>Are they accepting new patients, and what is the first opening?</li>
                 <li>May I have your name and a reference number?</li>
               </ol>
@@ -148,7 +148,7 @@ export function ListingClient({ roleId }: { roleId: string }) {
               <p className="mt-1 text-sm text-ink-2">A printable packet with the directory row, registry result, retrieval times, SHA-256 hashes and a checklist of what the No Surprises Act covers.</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 <Link href={`/packet/${encodeURIComponent(roleId)}${typeof window === "undefined" ? "" : window.location.search}`} className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-sm text-paper active:scale-[0.98]">Open evidence packet</Link>
-                <a href={`/api/packet/${encodeURIComponent(roleId)}?download=1`} className="inline-flex items-center gap-2 rounded-md border border-rule px-4 py-2 text-sm hover:border-ink-2"><Download size={14} /> JSON</a>
+                <a href={`/api/packet/${encodeURIComponent(roleId)}${(() => { if (typeof window === "undefined") return "?download=1"; const q = window.location.search; return `${q}${q ? "&" : "?"}download=1`; })()}`} className="inline-flex items-center gap-2 rounded-md border border-rule px-4 py-2 text-sm hover:border-ink-2"><Download size={14} /> JSON</a>
               </div>
             </div>
           </section>

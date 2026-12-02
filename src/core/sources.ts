@@ -2,9 +2,23 @@ import { createHash } from "node:crypto";
 import type { Listing, ListingLocation, NppesLookup, NppesRecord, Provenance } from "./types.ts";
 
 export const PAYERS = {
-  cigna: { name: "Cigna", base: "https://p-hi2.digitaledge.cigna.com/ProviderDirectory/v1" },
+  // crawlPage: page size for the snapshot crawl; offsetLimit: where this directory's paging session ends with HTTP 500 (null: no known limit).
+  cigna: { name: "Cigna", base: "https://p-hi2.digitaledge.cigna.com/ProviderDirectory/v1", crawlCount: 100, offsetLimit: null },
+  uhc: { name: "UnitedHealthcare", base: "https://flex.optum.com/fhirpublic/R4", crawlCount: 50, offsetLimit: 150 },
 } as const;
 export type PayerKey = keyof typeof PAYERS;
+
+export const PAYER_KEYS = Object.keys(PAYERS) as PayerKey[];
+
+export function asPayer(s: string | null | undefined): PayerKey | null {
+  return s && (s in PAYERS) ? (s as PayerKey) : null;
+}
+
+// The first page of the crawl query; later pages come from the bundle's next link.
+export function crawlQuery(payer: PayerKey, taxonomy: string): string {
+  const c = PAYERS[payer].crawlCount;
+  return `${PAYERS[payer].base}/PractitionerRole?specialty=${taxonomy}&_count=${c}&_include=PractitionerRole:practitioner&_include=PractitionerRole:location`;
+}
 
 export const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");
 const UA = "erratum/0.1 (open-source directory checker)";
