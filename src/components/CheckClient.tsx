@@ -69,13 +69,15 @@ export function CheckClient() {
 
       <form onSubmit={(e) => { e.preventDefault(); run(); }} className="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr]">
         <div>
+          {(snap?.available?.length ?? 0) > 1 && (
           <div className="mb-5 inline-flex rounded-full border border-rule bg-card p-1" role="radiogroup" aria-label="Insurance directory">
-            {([["cigna", "Cigna"], ["uhc", "UnitedHealthcare"]] as const).map(([k, label]) => (
+            {([["cigna", "Cigna"], ["uhc", "UnitedHealthcare"]] as const).filter(([k]) => snap?.available.includes(k)).map(([k, label]) => (
               <button type="button" key={k} role="radio" aria-checked={form.payer === k} onClick={() => pick({ payer: k })} className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm ${form.payer === k ? "bg-ink text-paper" : "text-ink-2"}`}>
-                {label}{snap && !snap.available.includes(k) ? " (no snapshot yet)" : ""}
+                {label}
               </button>
             ))}
           </div>
+          )}
           <div className="mb-5 inline-flex rounded-full border border-rule bg-card p-1" role="radiogroup" aria-label="Specialty">
             {([["psychiatry", "Psychiatrist", Stethoscope], ["psychology", "Psychologist", Brain]] as const).map(([k, label, Icon]) => (
               <button type="button" key={k} role="radio" aria-checked={form.specialty === k} onClick={() => pick({ specialty: k })} className="relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm">
