@@ -23,6 +23,7 @@ export function SiteHeader() {
         </Link>
         <nav className="flex items-center gap-1 text-sm">
           <Link href="/check" className="whitespace-nowrap rounded-md px-2 py-2 sm:px-3 text-ink-2 hover:bg-paper-2 hover:text-ink transition-colors">Check a listing</Link>
+          <Link href="/docs" className="whitespace-nowrap rounded-md px-2 py-2 sm:px-3 text-ink-2 hover:bg-paper-2 hover:text-ink transition-colors">Docs</Link>
           <Link href="/method" className="hidden sm:inline-block rounded-md px-3 py-2 text-ink-2 hover:bg-paper-2 hover:text-ink transition-colors">Method</Link>
           <button onClick={toggle} aria-label="Toggle dark mode" className="ml-1 rounded-md p-2 text-ink-2 hover:bg-paper-2 hover:text-ink transition-colors">
             {dark ? <Sun size={17} /> : <Moon size={17} />}
